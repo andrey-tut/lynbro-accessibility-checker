@@ -248,7 +248,7 @@ function lynbro_a11y_render_settings() {
 		<div class="lynbro-section">
 			<h2><?php esc_html_e( 'Your data', 'lynbro-accessibility-checker' ); ?></h2>
 			<p class="desc">
-				<?php esc_html_e( 'Everything this plugin knows is in your own database, and nothing is sent anywhere. The export is the whole report as a file you can keep, hand to a supplier, or send to an assessor.', 'lynbro-accessibility-checker' ); ?>
+				<?php esc_html_e( 'Everything this plugin knows is in your own database; the scan results are not sent to any outside service. The export is the whole report as a file you can keep, hand to a supplier, or send to an assessor.', 'lynbro-accessibility-checker' ); ?>
 			</p>
 			<p class="lynbro-tools-row">
 				<a class="button" href="<?php echo esc_url( wp_nonce_url( admin_url( 'admin-post.php?action=lynbro_a11y_export&format=csv' ), 'lynbro_a11y_export' ) ); ?>">

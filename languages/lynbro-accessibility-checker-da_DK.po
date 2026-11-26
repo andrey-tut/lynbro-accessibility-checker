@@ -1,0 +1,3593 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the lynbro-accessibility 0.1.0 package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# AUTO-GENERATED AI DRAFT. Legal/consent wording should be reviewed by a native speaker / legal counsel before relying on it.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: lynbro-accessibility 0.1.0\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-09-11 00:19+0200\n"
+"PO-Revision-Date: 2026-06-03 00:00+0000\n"
+"Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: da_DK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: admin/ajax.php:23
+msgid "You do not have permission to do that."
+msgstr "Du har ikke tilladelse til at gøre det."
+
+#: admin/ajax.php:71 admin/ajax.php:98 admin/dashboard.php:21
+#: admin/export.php:25 admin/fixes-page.php:22 admin/manual-page.php:20
+#: admin/report-page.php:22 admin/settings-page.php:21
+#: includes/lynbro-core/lynbro-core.php:566
+#: includes/lynbro-core/lynbro-core.php:846
+#: includes/lynbro-core/lynbro-core.php:872
+msgid "Insufficient permissions."
+msgstr "Utilstrækkelige rettigheder."
+
+#: admin/dashboard.php:31 admin/menu.php:49 admin/menu.php:65
+msgid "Accessibility"
+msgstr "Tilgængelighed"
+
+#: admin/dashboard.php:35
+msgid ""
+"PHP on this server does not have the DOM extension, so pages cannot be "
+"parsed. Ask your host to enable ext-dom — it is part of a standard PHP build."
+msgstr ""
+"PHP på denne server har ikke DOM-udvidelsen, så sider kan ikke parses. Bed "
+"din hostingudbyder om at aktivere ext-dom – det er en del af en standard PHP-"
+"installation."
+
+#: admin/dashboard.php:40
+msgid "Scan"
+msgstr "Scan"
+
+#: admin/dashboard.php:42
+msgid ""
+"Every published page, checked against WCAG 2.2 AA. There is no page limit and"
+" never will be — a scan that stops at twenty pages is a scan that hides the "
+"other four hundred."
+msgstr ""
+"Hver offentliggjort side, tjekket op imod WCAG 2.2 AA. Der er ingen grænse "
+"for antal sider og det bliver der aldrig – en scanning, der stopper ved tyve "
+"sider, er en scanning, der skjuler de andre fire hundrede."
+
+#: admin/dashboard.php:49
+msgid "Scan the site"
+msgstr "Scan webstedet"
+
+#: admin/dashboard.php:52
+msgid "Stop"
+msgstr "Stop"
+
+#: admin/dashboard.php:61
+msgid "Scan progress"
+msgstr "Scanforløb"
+
+#: admin/dashboard.php:70 admin/menu.php:162
+#, php-format
+msgid "Scanned %1$s of %2$s pages."
+msgstr "Scannede %1$s af %2$s sider."
+
+#: admin/dashboard.php:77
+#, php-format
+msgid "%s page has been scanned."
+msgid_plural "%s pages have been scanned."
+msgstr[0] "%s side er blevet scannet."
+msgstr[1] "%s sider er blevet scannet."
+
+#: admin/dashboard.php:81
+msgid "Nothing has been scanned yet."
+msgstr "Intet er blevet scannet endnu."
+
+#: admin/dashboard.php:93
+msgid "What the scan found"
+msgstr "Hvad scanningen fandt"
+
+#: admin/dashboard.php:97 admin/report-page.php:77
+msgid "Failures"
+msgstr "Fejl"
+
+#: admin/dashboard.php:98
+msgid "Provable from the markup"
+msgstr "Kan påvises ud fra markupen"
+
+#: admin/dashboard.php:102
+msgid "Likely failures"
+msgstr "Sandsynlige fejl"
+
+#: admin/dashboard.php:103
+msgid "Worth your eyes on"
+msgstr "Værd at se nærmere på"
+
+#: admin/dashboard.php:107
+msgid "Need a person"
+msgstr "Kræver et menneske"
+
+#: admin/dashboard.php:108
+msgid "A machine cannot settle these"
+msgstr "En maskine kan ikke afgøre disse"
+
+#: admin/dashboard.php:112
+msgid "Pages with no findings"
+msgstr "Sider uden fund"
+
+#: admin/dashboard.php:117
+#, php-format
+msgid "of %s scanned"
+msgstr "af %s scannede"
+
+#: admin/dashboard.php:126
+msgid ""
+"There is no percentage here on purpose. No automated scan can tell you a site"
+" is accessible — automation reaches about a third of WCAG, and anyone selling"
+" you a compliance score is selling you the thing American regulators have "
+"started fining people for. The counts are the counts; the rest is on the "
+"Manual checks tab."
+msgstr ""
+"Der er med vilje intet procenttal her. Ingen automatisk scanning kan fortælle"
+" dig, at et websted er tilgængeligt – automatisering når omkring en tredjedel"
+" af WCAG, og enhver, der sælger dig en compliance-score, sælger dig det, som "
+"amerikanske tilsynsmyndigheder er begyndt at udstede bøder for. Tallene er "
+"tallene; resten hører hjemme under fanen Manuelle kontroller."
+
+#: admin/dashboard.php:132
+msgid "Start here"
+msgstr "Start her"
+
+#: admin/dashboard.php:133
+msgid ""
+"The same fault repeated across many pages is usually one line in a theme "
+"template. These are ordered by how much they cost you."
+msgstr ""
+"Den samme fejl gentaget på mange sider er som regel én linje i en skabelon. "
+"De er sorteret efter, hvor meget de koster dig."
+
+#: admin/dashboard.php:136
+msgid "Issues grouped by rule, worst first"
+msgstr "Problemer grupperet efter regel, værst først"
+
+#: admin/dashboard.php:139 admin/export.php:71
+msgid "Problem"
+msgstr "Problem"
+
+#: admin/dashboard.php:140 admin/export.php:68
+msgid "Severity"
+msgstr "Alvorlighed"
+
+#: admin/dashboard.php:141 admin/export.php:69
+msgid "WCAG"
+msgstr "WCAG"
+
+#: admin/dashboard.php:142
+msgid "Times"
+msgstr "Gange"
+
+#: admin/dashboard.php:143 admin/report-page.php:63
+msgid "Pages"
+msgstr "Sider"
+
+#: admin/dashboard.php:161 admin/report-page.php:303
+#, php-format
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+#: admin/dashboard.php:178
+msgid "What the scan cannot see"
+msgstr "Det scanningen ikke kan se"
+
+#: admin/dashboard.php:183
+#, php-format
+msgid ""
+"Eighteen things need a person to look at them. You have answered %1$s of "
+"%2$s."
+msgstr ""
+"Atten ting kræver, at et menneske kigger på dem. Du har besvaret %1$s af "
+"%2$s."
+
+#: admin/dashboard.php:191
+msgid "Go through the manual checks"
+msgstr "Gå gennem de manuelle kontroller"
+
+#: admin/dashboard.php:197
+msgid "The European Accessibility Act, honestly"
+msgstr "Den europæiske tilgængelighedslov, helt ærligt"
+
+#: admin/dashboard.php:199
+msgid ""
+"The Act has applied since 28 June 2025. In Denmark, Erhvervsstyrelsen "
+"supervises it. But microenterprises — under 10 people and turnover at or "
+"below 2 million euro — are exempt for services, so a great many small sites "
+"are not obliged to do any of this."
+msgstr ""
+"Loven har været gældende siden 28. juni 2025. I Danmark fører "
+"Erhvervsstyrelsen tilsyn med den. Men mikrovksomheder – under 10 ansatte og "
+"med en omsætning på højst 2 millioner euro – er undtaget for tjenesteydelser,"
+" så mange små websteder er slet ikke forpligtet til at gøre noget af dette."
+
+#: admin/dashboard.php:202
+msgid ""
+"We would rather tell you that than sell you a scan you did not need. If you "
+"are over that line, the report and the manual checks are what an assessment "
+"looks like; if you are under it, everything here still makes your site work "
+"for more people, which was always the better reason."
+msgstr ""
+"Det vil vi hellere sige, end sælge dig en scanning, du ikke havde brug for. "
+"Hvis du ligger over den grænse, er rapporten og de manuelle kontroller det, "
+"en vurdering ser ud som; hvis du ligger under den, gør alt her stadig dit "
+"websted bedre for flere mennesker, og det var altid den bedste grund."
+
+#: admin/export.php:45
+msgid ""
+"Automated testing covers roughly a third of WCAG. The manual checks recorded "
+"alongside this report are the rest."
+msgstr ""
+"Automatisk test dækker omtrent en tredjedel af WCAG. De manuelle kontroller, "
+"der er registreret sammen med denne rapport, udgør resten."
+
+#: admin/export.php:66 admin/report-page.php:76 admin/report-page.php:241
+msgid "Page"
+msgstr "Side"
+
+#: admin/export.php:67
+msgid "Address"
+msgstr "Adresse"
+
+#: admin/export.php:70
+msgid "Level"
+msgstr "Niveau"
+
+#: admin/export.php:72 admin/report-page.php:243
+msgid "Detail"
+msgstr "Detalje"
+
+#: admin/export.php:73 admin/report-page.php:242
+msgid "Element"
+msgstr "Element"
+
+#: admin/export.php:74
+msgid "Markup"
+msgstr "Markup"
+
+#: admin/export.php:75 admin/report-page.php:230
+msgid "How to fix it"
+msgstr "Hvordan du retter det"
+
+#: admin/export.php:76
+msgid "First seen"
+msgstr "Først set"
+
+#: admin/fixes-page.php:37 admin/menu.php:23
+msgid "Fixes"
+msgstr "Retter"
+
+#: admin/fixes-page.php:41
+msgid "What these do"
+msgstr "Hvad disse gør"
+
+#: admin/fixes-page.php:43
+msgid ""
+"Every fix here is off until you switch it on, and switching it off puts "
+"things back exactly as they were. Nothing edits your posts, your theme or "
+"your database — the changes happen as the page is built and stop the moment "
+"you say so."
+msgstr ""
+"Hver rettelse her er slået fra, indtil du slår den til, og når du slår den "
+"fra igen, er alt præcis som før. Intet redigerer dine indlæg, dit tema eller "
+"din database – ændringerne sker, mens siden bygges, og stopper i det øjeblik,"
+" du siger til."
+
+#: admin/fixes-page.php:46
+msgid ""
+"This is not an accessibility overlay. There is no widget, no toolbar and no "
+"script sent to your visitors that claims to make the site compliant. These "
+"are ordinary corrections to your own markup, and each one only addresses the "
+"specific fault named next to it."
+msgstr ""
+"Dette er ikke et tilgængeligheds-overlay. Der er ingen widget, ingen "
+"værktøjslinje og intet script sendt til dine besøgende, som påstår at gøre "
+"siden compliant. Det er almindelige rettelser i dit eget markup, og hver af "
+"dem adresserer kun den specifikke fejl, der står ved siden af."
+
+#: admin/fixes-page.php:54
+msgid "Available fixes"
+msgstr "Tilgængelige rettelser"
+
+#: admin/fixes-page.php:85
+#, php-format
+msgid "Your last scan found %s of these."
+msgid_plural "Your last scan found %s of these."
+msgstr[0] "Din seneste scanning fandt %s af disse."
+msgstr[1] "Din seneste scanning fandt %s af disse."
+
+#: admin/fixes-page.php:91
+msgid ""
+"Your last scan found none of these, so this fix has nothing to do right now."
+msgstr ""
+"Din seneste scanning fandt ingen af disse, så denne rettelse har intet at "
+"gøre lige nu."
+
+#: admin/fixes-page.php:98
+msgid "Id of your content area"
+msgstr "Id på dit indholdsområde"
+
+#: admin/fixes-page.php:106
+msgid ""
+"Without the # — most themes use \"main\" or \"content\". The skip link needs "
+"this to point at something; if it points at nothing, it is worse than not "
+"having one."
+msgstr ""
+"Uden # – de fleste temaer bruger \"main\" eller \"content\". Springlinket "
+"skal pege på noget; hvis det peger på ingenting, er det værre end slet ikke "
+"at have et."
+
+#: admin/fixes-page.php:113
+msgid "Outline colour"
+msgstr "Konturfarve"
+
+#: admin/fixes-page.php:120
+msgid ""
+"Pick something that stands out against your background. An outline nobody can"
+" see is the problem, not the fix."
+msgstr ""
+"Vælg noget, der skiller sig ud fra din baggrund. En kontur, ingen kan se, er "
+"problemet, ikke løsningen."
+
+#: admin/fixes-page.php:128
+msgid "Save fixes"
+msgstr "Gem rettelser"
+
+#: admin/fixes-page.php:134
+msgid "What we will not do for you"
+msgstr "Hvad vi ikke gør for dig"
+
+#: admin/fixes-page.php:136
+msgid ""
+"Heading levels are not on this list, and that is deliberate. Changing an h4 "
+"to an h3 means deciding what the author meant by it, and a plugin that "
+"quietly renumbers your headings has made a decision it cannot explain to you "
+"afterwards. The same goes for writing alt text nobody wrote, and for guessing"
+" at link text. The scan tells you where those are; you make the call."
+msgstr ""
+"Overskriftsniveauer er ikke på denne liste, og det er bevidst. At ændre en h4"
+" til en h3 betyder at afgøre, hvad forfatteren mente med den, og et plugin, "
+"der stille omnummererer dine overskrifter, har truffet en beslutning, det "
+"ikke kan forklare dig bagefter. Det samme gælder for at skrive alt-tekst, som"
+" ingen har skrevet, og for at gætte linktekst. Scanningen fortæller dig, hvor"
+" de er; du tager beslutningen."
+
+#: admin/manual-page.php:34 admin/menu.php:24
+msgid "Manual checks"
+msgstr "Manuelle kontroller"
+
+#: admin/manual-page.php:38
+msgid "The half a scanner cannot do"
+msgstr "Det en halv scanner ikke kan"
+
+#: admin/manual-page.php:40
+msgid ""
+"Automated testing reaches roughly a third of WCAG. Everything below needs "
+"somebody to open the site and look — which is exactly what a tool selling you"
+" a compliance badge is not telling you."
+msgstr ""
+"Automatiseret test dækker omtrent en tredjedel af WCAG. Alt derunder kræver, "
+"at nogen åbner siden og kigger – hvilket er præcis det, et værktøj, der "
+"sælger dig et compliance-mærke, ikke fortæller dig."
+
+#: admin/manual-page.php:46
+#, php-format
+msgid "Answered %1$s of %2$s. Problems recorded: %3$s."
+msgstr "Besvaret %1$s af %2$s. Registrerede problemer: %3$s."
+
+#: admin/manual-page.php:69 admin/report-page.php:324
+#, php-format
+msgid "WCAG %1$s (%2$s)"
+msgstr "WCAG %1$s (%2$s)"
+
+#: admin/manual-page.php:94
+msgid "What you found"
+msgstr "Det du fandt"
+
+#: admin/manual-page.php:107
+#, php-format
+msgid "Answered %1$s by %2$s."
+msgstr "Besvaret %1$s af %2$s."
+
+#: admin/manual-page.php:109
+msgid "someone since removed"
+msgstr "en anden har siden fjernet"
+
+#: admin/manual-page.php:119
+msgid "Save answers"
+msgstr "Gem svar"
+
+#: admin/menu.php:21
+msgid "Overview"
+msgstr "Oversigt"
+
+#: admin/menu.php:22 admin/report-page.php:60 admin/report-page.php:141
+#: admin/report-page.php:201 lynbro-accessibility.php:159
+msgid "Report"
+msgstr "Rapport"
+
+#: admin/menu.php:25 admin/settings-page.php:46
+msgid "Settings"
+msgstr "Indstillinger"
+
+#: admin/menu.php:84
+msgid "Accessibility sections"
+msgstr "Tilgængelighedssektioner"
+
+#: admin/menu.php:157
+msgid "Starting…"
+msgstr "Starter…"
+
+#: admin/menu.php:158
+msgid "Stopped."
+msgstr "Stoppet."
+
+#: admin/menu.php:159
+msgid "Finished. Reload to see the report."
+msgstr "Færdig. Genindlæs for at se rapporten."
+
+#: admin/menu.php:160
+msgid "The scan could not continue. Reload the page to see where it got to."
+msgstr ""
+"Scanningen kunne ikke fortsætte. Genindlæs siden for at se, hvor den nåede "
+"til."
+
+#: admin/menu.php:186
+msgid "Saved."
+msgstr "Gemt."
+
+#: admin/report-page.php:66
+msgid "Nothing has been scanned yet. Start a scan on the Overview tab."
+msgstr "Intet er blevet scannet endnu. Start en scanning i fanen Oversigt."
+
+#: admin/report-page.php:69
+msgid ""
+"Open a page to see the problems found on it, with the element that causes "
+"each one. \"Check in browser\" opens the page with the contrast, focus and "
+"target-size measurements running."
+msgstr ""
+"Åbn en side for at se de problemer, der er fundet på den, med det element, "
+"der skaber hvert af dem. \"Tjek i browseren\" åbner siden med målingerne af "
+"kontrast, fokus og klikflader i gang."
+
+#: admin/report-page.php:73
+msgid "Scanned pages, worst first"
+msgstr "Scannede sider, værst først"
+
+#: admin/report-page.php:78
+msgid "Likely"
+msgstr "Sandsynlig"
+
+#: admin/report-page.php:79
+msgid "To review"
+msgstr "Til gennemgang"
+
+#: admin/report-page.php:80
+msgid "Last scanned"
+msgstr "Sidst scannet"
+
+#: admin/report-page.php:81
+msgid "Actions"
+msgstr "Handlinger"
+
+#: admin/report-page.php:104
+msgid "never"
+msgstr "aldrig"
+
+#: admin/report-page.php:110
+msgid "Check in browser"
+msgstr "Tjek i browseren"
+
+#: admin/report-page.php:111 admin/report-page.php:157
+#: admin/report-page.php:165 includes/fixes.php:385
+msgid "(opens in a new window)"
+msgstr "(åbnes i et nyt vindue)"
+
+#: admin/report-page.php:135
+msgid "That page is not in the report."
+msgstr "Den side er ikke i rapporten."
+
+#: admin/report-page.php:145 admin/report-page.php:205
+msgid "← All pages"
+msgstr "← Alle sider"
+
+#: admin/report-page.php:156
+msgid "Open this page"
+msgstr "Åbn denne side"
+
+#: admin/report-page.php:164
+msgid "Check contrast and focus in the browser"
+msgstr "Tjek kontrast og fokus i browseren"
+
+#: admin/report-page.php:171
+msgid ""
+"Contrast, focus visibility and target size are not in this page's markup — "
+"they are the result of its stylesheet. Nothing below covers them until you "
+"run the browser check."
+msgstr ""
+"Kontrast, fokus synlighed og målstørrelse findes ikke i denne sides markup – "
+"de er resultatet af dens stylesheet. Intet nedenfor dækker dem, før du kører "
+"browsertjekket."
+
+#: admin/report-page.php:176
+msgid ""
+"Nothing was found in the markup of this page. That is not the same as \"this "
+"page is accessible\" — see the Manual checks tab."
+msgstr ""
+"Der blev ikke fundet noget i denne sides markup. Det er ikke det samme som "
+"\"denne side er tilgængelig\" – se fanen Manuelle tjek."
+
+#: admin/report-page.php:218
+#, php-format
+msgid "WCAG 2.2 success criterion %1$s, level %2$s"
+msgstr "WCAG 2.2-succeskriterium %1$s, niveau %2$s"
+
+#: admin/report-page.php:227
+msgid "Why this matters"
+msgstr "Hvorfor det er vigtigt"
+
+#: admin/report-page.php:234
+msgid "This one is not on your site right now."
+msgstr "Denne er ikke på dit websted lige nu."
+
+#: admin/report-page.php:236
+msgid "Where it is"
+msgstr "Hvor den er"
+
+#: admin/report-page.php:238
+msgid "Every place this rule fires"
+msgstr "Hvert sted denne regel udløses"
+
+#: admin/report-page.php:265 admin/report-page.php:389
+msgid "Previous"
+msgstr "Forrige"
+
+#: admin/report-page.php:270 admin/report-page.php:407
+msgid "Next"
+msgstr "Næste"
+
+#: admin/report-page.php:339
+msgid "Where:"
+msgstr "Hvor:"
+
+#: admin/report-page.php:359
+msgid "Show this again"
+msgstr "Vis dette igen"
+
+#: admin/report-page.php:360
+msgid "Not a problem here — hide it"
+msgstr "Ikke et problem her – skjul det"
+
+#: admin/report-page.php:397
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr "Side %1$s af %2$s"
+
+#: admin/settings-page.php:53
+msgid "What gets scanned"
+msgstr "Hvad der scannes"
+
+#: admin/settings-page.php:58
+msgid "Post types"
+msgstr "Indholdstyper"
+
+#: admin/settings-page.php:63
+msgid ""
+"One per line. Leave empty to scan every public post type, which is what most "
+"sites want."
+msgstr ""
+"En pr. linje. Lad feltet være tomt for at scanne alle offentlige "
+"indholdstyper, hvilket er det, de fleste websteder ønsker."
+
+#: admin/settings-page.php:68
+msgid "Also include"
+msgstr "Inkluder også"
+
+#: admin/settings-page.php:71
+msgid "Other pages to include in the scan"
+msgstr "Andre sider, der skal med i scanningen"
+
+#: admin/settings-page.php:74
+msgid "The front page"
+msgstr "Forsiden"
+
+#: admin/settings-page.php:78
+msgid "Category and tag pages"
+msgstr "Kategori- og tagsider"
+
+#: admin/settings-page.php:82
+msgid "Post type archives"
+msgstr "Arkiver for indholdstyper"
+
+#: admin/settings-page.php:89
+msgid "Extra addresses"
+msgstr "Ekstra adresser"
+
+#: admin/settings-page.php:93
+msgid ""
+"One full address per line, for pages WordPress does not list — a shop "
+"checkout, say."
+msgstr ""
+"En fuld adresse pr. linje for sider, som WordPress ikke viser – f.eks. et "
+"checkout i en webshop."
+
+#: admin/settings-page.php:98
+msgid "Leave out"
+msgstr "Udelad"
+
+#: admin/settings-page.php:102
+msgid ""
+"One per line. Plain text matched anywhere in the address; * is allowed. No "
+"regular expressions — a mistyped one would silently empty the whole scan."
+msgstr ""
+"En pr. linje. Ren tekst, der matches hvor som helst i adressen; * er tilladt."
+" Ingen regulære udtryk – en fejlindtastet en ville stille tømme hele "
+"scanningen."
+
+#: admin/settings-page.php:107
+msgid "Rules to stop reporting"
+msgstr "Regler, der skal stoppe med at blive rapporteret"
+
+#: admin/settings-page.php:112
+msgid ""
+"One rule id per line. The scan still looks for them — this only hides them "
+"from the report, so putting one back shows the issues that were there all "
+"along without a rescan."
+msgstr ""
+"Ét regel-id pr. linje. Scanningen leder stadig efter dem – dette skjuler dem "
+"kun fra rapporten, så hvis du tilføjer et igen, vises de problemer, der hele "
+"tiden var der, uden en ny scanning."
+
+#: admin/settings-page.php:115
+msgid "The rule ids"
+msgstr "Regel-id'erne"
+
+#: admin/settings-page.php:129
+msgid "How hard the scan works"
+msgstr "Hvor hårdt scanningen arbejder"
+
+#: admin/settings-page.php:130
+msgid ""
+"These control how much your server does at a time, never how much of the site"
+" is scanned. A scan always covers everything; these only decide how long it "
+"takes."
+msgstr ""
+"Disse styrer, hvor meget din server laver ad gangen, aldrig hvor meget af "
+"webstedet der scannes. En scanning dækker altid alt; disse afgør kun, hvor "
+"lang tid det tager."
+
+#: admin/settings-page.php:134
+msgid "Pages per tick"
+msgstr "Sider pr. tik"
+
+#: admin/settings-page.php:137
+msgid "Lower on a small shared host, higher on a server that can take it."
+msgstr ""
+"Lavere på en lille delt hosting, højere på en server, der kan klare det."
+
+#: admin/settings-page.php:141
+msgid "Seconds per tick"
+msgstr "Sekunder pr. tik"
+
+#: admin/settings-page.php:147
+msgid "Seconds to wait for a page"
+msgstr "Sekunder til at vente på en side"
+
+#: admin/settings-page.php:153
+msgid "Pause at this much memory"
+msgstr "Pause ved denne mængde hukommelse"
+
+#: admin/settings-page.php:157
+msgid ""
+"Of the PHP memory limit. The scan pauses and carries on next tick rather than"
+" dying halfway."
+msgstr ""
+"Af PHP-hukommelsesgrænsen. Scanningen sætter på pause og fortsætter ved næste"
+" tik i stedet for at gå ned midtvejs."
+
+#: admin/settings-page.php:161
+msgid "Scan on a schedule"
+msgstr "Scan efter en tidsplan"
+
+#: admin/settings-page.php:164
+msgid "Only when I ask"
+msgstr "Kun når jeg beder om det"
+
+#: admin/settings-page.php:165
+msgid "Every day"
+msgstr "Hver dag"
+
+#: admin/settings-page.php:166
+msgid "Every week"
+msgstr "Hver uge"
+
+#: admin/settings-page.php:175
+msgid "Save settings"
+msgstr "Gem indstillinger"
+
+#: admin/settings-page.php:180
+msgid "Your data"
+msgstr "Dine data"
+
+#: admin/settings-page.php:182
+msgid ""
+"Everything this plugin knows is in your own database; the scan results are "
+"not sent to any outside service. The export is the whole report as a file you"
+" can keep, hand to a supplier, or send to an assessor."
+msgstr ""
+"Alt, hvad dette plugin ved, ligger i din egen database; scanningsresultaterne"
+" sendes ikke til nogen ekstern tjeneste. Eksporten er hele rapporten som en "
+"fil, du kan gemme, give til en leverandør eller sende til en bedømmer."
+
+#: admin/settings-page.php:186
+msgid "Export the report (CSV)"
+msgstr "Eksportér rapporten (CSV)"
+
+#: admin/settings-page.php:189
+msgid "Export the report (JSON)"
+msgstr "Eksportér rapporten (JSON)"
+
+#: admin/settings-page.php:193
+msgid "Delete every scan result? The settings are kept."
+msgstr "Slet alle scanningsresultater? Indstillingerne bevares."
+
+#: admin/settings-page.php:196
+msgid "Delete all scan results"
+msgstr "Slet alle scanningsresultater"
+
+#: includes/checks.php:137
+msgid "No lang attribute on the html element."
+msgstr "Intet lang-attribut på html-elementet."
+
+#: includes/checks.php:138
+#, php-format
+msgid "lang=\"%s\" is not a language tag."
+msgstr "lang=\"%s\" er ikke et sprogtag."
+
+#: includes/checks.php:145
+msgid "The viewport says user-scalable=no."
+msgstr "Viewport angiver user-scalable=no."
+
+#: includes/checks.php:152
+#, php-format
+msgid "The viewport caps zoom at %s."
+msgstr "Viewport begrænser zoom til %s."
+
+#: includes/checks.php:225
+#, php-format
+msgid "An h%d with no text."
+msgstr "En h%d uden tekst."
+
+#: includes/checks.php:239
+#, php-format
+msgid "h%1$d is followed by h%2$d."
+msgstr "h%1$d efterfølges af h%2$d."
+
+#: includes/checks.php:257
+#, php-format
+msgid "%d first-level heading on this page."
+msgid_plural "%d first-level headings on this page."
+msgstr[0] "%d overskrift på første niveau på denne side."
+msgstr[1] "%d overskrifter på første niveau på denne side."
+
+#: includes/checks.php:291
+msgid "The image is the only content of the link, and has no alt attribute."
+msgstr "Billedet er linkets eneste indhold og har intet alt-attribut."
+
+#: includes/checks.php:302
+msgid "The image is the only content of the link, and its alt text is empty."
+msgstr "Billedet er linkets eneste indhold, og dets alt-tekst er tom."
+
+#: includes/checks.php:311
+#, php-format
+msgid "The alt text is \"%s\"."
+msgstr "Alt-teksten er \"%s\"."
+
+#: includes/checks.php:321
+#, php-format
+msgid "The alt text is %d characters long."
+msgstr "Alt-teksten er %d tegn lang."
+
+#: includes/checks.php:469
+#, php-format
+msgid "Image: %s"
+msgstr "Billede: %s"
+
+#: includes/checks.php:506
+#, php-format
+msgid "The link points at %s."
+msgstr "Linket peger på %s."
+
+#: includes/checks.php:515 includes/checks.php:521 includes/checks.php:526
+#, php-format
+msgid "The link reads \"%s\"."
+msgstr "Linkteksten er \"%s\"."
+
+#: includes/checks.php:630
+#, php-format
+msgid "The only hint is the placeholder \"%s\"."
+msgstr "Det eneste hint er pladsholderen \"%s\"."
+
+#: includes/checks.php:646
+#, php-format
+msgid "This field asks for something autocomplete=\"%s\" would fill in."
+msgstr "Dette felt beder om noget, som autocomplete=\"%s\" ville udfylde."
+
+#: includes/checks.php:659
+#, php-format
+msgid "The label points at id \"%s\", which is not on the page."
+msgstr "Etiket peger på id \"%s\", som ikke er på siden."
+
+#: includes/checks.php:671
+#, php-format
+msgid "id=\"%1$s\" is on %2$d elements."
+msgstr "id=\"%1$s\" findes på %2$d elementer."
+
+#: includes/checks.php:692
+#, php-format
+msgid "Field name=\"%s\"."
+msgstr "Felt navn=\"%s\"."
+
+#: includes/checks.php:695
+#, php-format
+msgid "An input of type \"%s\"."
+msgstr "Et input af typen \"%s\"."
+
+#: includes/checks.php:778
+#, php-format
+msgid "A table with %d rows and no th cells."
+msgstr "En tabel med %d rækker og ingen th-celler."
+
+#: includes/checks.php:837
+#, php-format
+msgid "%d audio player on this page."
+msgid_plural "%d audio players on this page."
+msgstr[0] "%d lydafspiller på denne side."
+msgstr[1] "%d lydafspillere på denne side."
+
+#: includes/checks.php:864
+#, php-format
+msgid "The frame loads from %s."
+msgstr "Rammen indlæses fra %s."
+
+#: includes/checks.php:900
+#, php-format
+msgid "%1$s points at \"%2$s\", which is not on the page."
+msgstr "%1$s peger på \"%2$s\", som ikke er på siden."
+
+#: includes/checks.php:925
+#, php-format
+msgid "A <%s> inside aria-hidden=\"true\" can still be tabbed to."
+msgstr "En <%s> inde i aria-hidden=\"true\" kan stadig få fokus via tab."
+
+#: includes/checks.php:938
+#, php-format
+msgid "role=\"%s\" is not an ARIA role."
+msgstr "role=\"%s\" er ikke en ARIA-rolle."
+
+#: includes/checks.php:951
+#, php-format
+msgid "tabindex=\"%s\"."
+msgstr "tabindex=\"%s\"."
+
+#: includes/checks.php:1000
+#, php-format
+msgid "A <%s> element."
+msgstr "Et <%s>-element."
+
+#: includes/checks.php:1038
+#, php-format
+msgid "Contrast is %1$s:1 where %2$s:1 is needed (%3$s on %4$s)."
+msgstr "Kontrasten er %1$s:1, hvor der kræves %2$s:1 (%3$s på %4$s)."
+
+#: includes/fixes.php:36
+msgid "Fill in missing alt text from the Media Library"
+msgstr "Udfyld manglende alt-tekst fra mediebiblioteket"
+
+#: includes/fixes.php:37
+msgid ""
+"When an image in your content has no alt attribute but the same file has alt "
+"text saved in the Media Library, that text is used."
+msgstr ""
+"Når et billede i dit indhold ikke har et alt-attribut, men den samme fil har "
+"alt-tekst gemt i mediebiblioteket, bruges den tekst."
+
+#: includes/fixes.php:38
+msgid ""
+"It never invents alt text. An image with nothing saved in the library is left"
+" alone and stays in the report."
+msgstr ""
+"Den opfinder aldrig alt-tekst. Et billede uden noget gemt i biblioteket lades"
+" i fred og bliver i rapporten."
+
+#: includes/fixes.php:42
+msgid "Add a skip link"
+msgstr "Tilføj et spring-link"
+
+#: includes/fixes.php:43
+msgid ""
+"Puts a \"Skip to content\" link at the very start of the page. It is "
+"invisible until it is focused, exactly as WordPress does it in the admin."
+msgstr ""
+"Tilføjer et \"Spring til indhold\"-link helt øverst på siden. Det er "
+"usynligt, indtil det får fokus, præcis som WordPress gør det i admin."
+
+#: includes/fixes.php:44
+msgid ""
+"It needs something to skip to. Set the id of your content area below — most "
+"themes use \"main\" or \"content\"."
+msgstr ""
+"Det kræver noget at springe til. Angiv id'et på dit indholdsområde nedenfor –"
+" de fleste temaer bruger \"main\" eller \"content\"."
+
+#: includes/fixes.php:48
+msgid "Show where the keyboard is"
+msgstr "Vis hvor tastaturet er"
+
+#: includes/fixes.php:49
+msgid ""
+"Draws a visible outline around whatever has keyboard focus, for themes that "
+"remove the browser default."
+msgstr ""
+"Tegner en synlig markering omkring det, der har tastaturfokus, til temaer der"
+" fjerner browserens standard."
+
+#: includes/fixes.php:50
+msgid ""
+"Uses :focus-visible, so the outline appears for keyboard users and not on "
+"every mouse click."
+msgstr ""
+"Bruger :focus-visible, så markeringen vises for tastaturbrugere og ikke ved "
+"hvert museklik."
+
+#: includes/fixes.php:54
+msgid "Underline links inside your text"
+msgstr "Understreg links i din tekst"
+
+#: includes/fixes.php:55
+msgid ""
+"Underlines links in post and page content, so colour is not the only thing "
+"marking them."
+msgstr ""
+"Understreger links i indholdet i indlæg og sider, så farve ikke er det "
+"eneste, der markerer dem."
+
+#: includes/fixes.php:56
+msgid ""
+"Only links inside the content area. Menus, buttons and image links are left "
+"alone."
+msgstr ""
+"Kun links i indholdsområdet. Menuer, knapper og billedlinks lades i fred."
+
+#: includes/fixes.php:60
+msgid "Say when a link opens a new window"
+msgstr "Sig når et link åbner et nyt vindue"
+
+#: includes/fixes.php:61
+msgid ""
+"Adds \"(opens in a new window)\" to links in your content that open a new "
+"tab. Screen readers announce it; nothing changes on screen."
+msgstr ""
+"Tilføjer \"(åbner i et nyt vindue)\" til links i dit indhold, der åbner i en "
+"ny fane. Skærmlæsere annoncerer det; intet ændres på skærmen."
+
+#: includes/fixes.php:62
+msgid "A link that already says so in its text is left alone."
+msgstr "Et link, der allerede siger det i sin tekst, lades i fred."
+
+#: includes/fixes.php:66
+msgid "Name embedded frames"
+msgstr "Navngiv indlejrede rammer"
+
+#: includes/fixes.php:67
+msgid ""
+"Gives an untitled embed in your content a title naming what it is — \"YouTube"
+" video\", \"Google Maps map\" and so on."
+msgstr ""
+"Giver en indlejret visning uden titel i dit indhold en titel, der navngiver "
+"hvad det er – \"YouTube-video\", \"Google Maps-kort\" og så videre."
+
+#: includes/fixes.php:68
+msgid ""
+"A generic name is better than none, and worse than one you write yourself. "
+"Frames it does not recognise keep no title and stay in the report."
+msgstr ""
+"Et generisk navn er bedre end intet og dårligere end et, du selv skriver. "
+"Rammer, den ikke genkender, beholder ingen titel og bliver i rapporten."
+
+#: includes/fixes.php:72
+msgid "Label the WordPress search and comment fields"
+msgstr "Giv WordPress' søge- og kommentarfelter en label"
+
+#: includes/fixes.php:73
+msgid ""
+"Adds proper labels to the search field and the comment form fields when your "
+"theme ships them without."
+msgstr ""
+"Tilføjer korrekte labels til søgefeltet og kommentarfelterne, når dit tema "
+"leverer dem uden."
+
+#: includes/fixes.php:74
+msgid ""
+"Only touches the forms WordPress itself renders. Fields from a form plugin "
+"are that plugin's to fix."
+msgstr ""
+"Rører kun de formularer, som WordPress selv gengiver. Felter fra et formular-"
+"plugin er det plugins opgave at rette."
+
+#: includes/fixes.php:78
+msgid "Set the page language when the theme forgets"
+msgstr "Angiv sidens sprog, når temaet glemmer det"
+
+#: includes/fixes.php:79
+msgid ""
+"Adds the site language and text direction to the html element if they are "
+"missing."
+msgstr ""
+"Tilføjer webstedets sprog og tekstretning til html-elementet, hvis de "
+"mangler."
+
+#: includes/fixes.php:80
+msgid ""
+"Runs in the browser, because by the time WordPress knows the theme skipped it"
+" the tag has already been sent."
+msgstr ""
+"Kører i browseren, fordi når WordPress opdager, at temaet sprang det over, er"
+" tagget allerede sendt."
+
+#: includes/fixes.php:84
+msgid "Let people zoom on a phone"
+msgstr "Lad folk zoome på en telefon"
+
+#: includes/fixes.php:85
+msgid ""
+"Removes user-scalable=no and any maximum-scale below 2 from the viewport tag."
+msgstr ""
+"Fjerner user-scalable=no og enhver maximum-scale under 2 fra viewport-tagget."
+
+#: includes/fixes.php:86
+msgid ""
+"Some themes set this on purpose to stop a layout shifting. If yours does, "
+"check the layout after switching this on."
+msgstr ""
+"Nogle temaer sætter dette med vilje for at forhindre layoutet i at flytte "
+"sig. Hvis dit gør, så tjek layoutet efter at have slået dette til."
+
+#: includes/fixes.php:90
+msgid "Undo forced tab order"
+msgstr "Fortryd tvungen tab-rækkefølge"
+
+#: includes/fixes.php:91
+msgid ""
+"Turns tabindex=\"1\" and higher into tabindex=\"0\", so the keyboard follows "
+"the page instead of jumping."
+msgstr ""
+"Ændrer tabindex=\"1\" og højere til tabindex=\"0\", så tastaturet følger "
+"siden i stedet for at springe rundt."
+
+#: includes/fixes.php:92
+msgid ""
+"The element stays focusable — it just stops queue-jumping the whole page."
+msgstr ""
+"Elementet kan stadig få fokus – det holder bare op med at springe køen over "
+"på hele siden."
+
+#: includes/fixes.php:231
+msgid "Skip to content"
+msgstr "Spring til indhold"
+
+#: includes/fixes.php:439 includes/fixes.php:440 includes/fixes.php:441
+msgid "YouTube video"
+msgstr "YouTube-video"
+
+#: includes/fixes.php:442
+msgid "Vimeo video"
+msgstr "Vimeo-video"
+
+#: includes/fixes.php:443 includes/fixes.php:444
+msgid "Google Maps map"
+msgstr "Google Maps-kort"
+
+#: includes/fixes.php:445
+msgid "OpenStreetMap map"
+msgstr "OpenStreetMap-kort"
+
+#: includes/fixes.php:446
+msgid "Spotify player"
+msgstr "Spotify-afspiller"
+
+#: includes/fixes.php:447
+msgid "SoundCloud player"
+msgstr "SoundCloud-afspiller"
+
+#: includes/fixes.php:448
+msgid "Facebook post"
+msgstr "Facebook-opslag"
+
+#: includes/fixes.php:449
+msgid "Instagram post"
+msgstr "Instagram-opslag"
+
+#: includes/fixes.php:450
+msgid "Dailymotion video"
+msgstr "Dailymotion-video"
+
+#: includes/fixes.php:502
+msgid "Search"
+msgstr "Søg"
+
+#: includes/fixes.php:536
+msgid "Comment"
+msgstr "Kommentar"
+
+#: includes/live.php:96
+msgid "Measuring contrast, focus and target sizes…"
+msgstr "Måler kontrast, fokus og målstørrelser…"
+
+#: includes/live.php:97
+msgid "Done. The results are on the report."
+msgstr "Færdig. Resultaterne er i rapporten."
+
+#: includes/live.php:98
+msgid "The results could not be saved. Reload the page to try again."
+msgstr "Resultaterne kunne ikke gemmes. Genindlæs siden for at prøve igen."
+
+#: includes/live.php:99
+msgid "Open the report"
+msgstr "Åbn rapporten"
+
+#: includes/live.php:100
+msgid "Lynbro Accessibility — live check"
+msgstr "Lynbro Tilgængelighed – livekontrol"
+
+#: includes/live.php:101
+msgid "Close"
+msgstr "Luk"
+
+#: includes/live.php:152
+msgid "That is not a URL."
+msgstr "Det er ikke en URL."
+
+#: includes/live.php:160
+msgid "That page is not on this site."
+msgstr "Den side findes ikke på dette websted."
+
+#: includes/live.php:165
+msgid "That page could not be recorded."
+msgstr "Den side kunne ikke registreres."
+
+#: includes/lynbro-core/lynbro-core.php:260
+#: includes/lynbro-core/lynbro-core.php:261
+msgid "Our plugins"
+msgstr "Vores plugins"
+
+#: includes/lynbro-core/lynbro-core.php:577
+msgid "Lynbro plugins"
+msgstr "Lynbro-plugins"
+
+#: includes/lynbro-core/lynbro-core.php:578
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no "
+"credits, your data stays on your site."
+msgstr ""
+"Generøse, privatlivsfokuserede WordPress-plugins – bygget i Danmark. Gratis "
+"kerner, ingen kreditter, dine data bliver på dit websted."
+
+#: includes/lynbro-core/lynbro-core.php:583
+msgid "More from Lynbro"
+msgstr "Flere fra Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:584
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Resten af pakken. Det, der allerede findes på dette websted, er markeret; "
+"intet installeres uden din anmodning."
+
+#: includes/lynbro-core/lynbro-core.php:607
+msgid "Active"
+msgstr "Aktiv"
+
+#: includes/lynbro-core/lynbro-core.php:609
+msgid "Installed"
+msgstr "Installeret"
+
+#: includes/lynbro-core/lynbro-core.php:611
+msgid "On WordPress.org"
+msgstr "På WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:613
+msgid "Coming soon"
+msgstr "Kommer snart"
+
+#: includes/lynbro-core/lynbro-core.php:620
+msgid "Activate"
+msgstr "Aktivér"
+
+#: includes/lynbro-core/lynbro-core.php:622
+msgid "Install now"
+msgstr "Installer nu"
+
+#: includes/lynbro-core/lynbro-core.php:625
+msgid "View on WordPress.org"
+msgstr "Se på WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:627
+msgid "Learn more"
+msgstr "Lær mere"
+
+#: includes/lynbro-core/lynbro-core.php:636
+msgid "About Lynbro"
+msgstr "Om Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:637
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your own"
+" site. Made in Denmark."
+msgstr ""
+"Lynbro udvikler ægte gratis, privatlivsfokuserede WordPress-plugins med "
+"generøse gratis kerner – ingen kreditter, ingen betalingsmure på det "
+"væsentlige, dine data på dit eget websted. Fremstillet i Danmark."
+
+#: includes/lynbro-core/lynbro-core.php:639
+msgid "Visit Lynbro"
+msgstr "Besøg Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:640
+msgid "Suggest a feature or report a bug"
+msgstr "Foreslå en funktion eller rapporter en fejl"
+
+#: includes/lynbro-core/lynbro-core.php:642
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — nothing"
+" is sent from your site."
+msgstr ""
+"Feedback åbner vores offentlige roadmap på plugins.lynbro.dk i en ny fane – "
+"intet sendes fra dit websted."
+
+#: includes/lynbro-core/lynbro-core.php:668
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on "
+"this site)."
+msgstr ""
+"Delte Lynbro-komponenter v%1$s, leveret af %2$s (nyeste af %3$d versioner på "
+"dette websted)."
+
+#: includes/lynbro-core/lynbro-core.php:733
+msgid "Tools"
+msgstr "Værktøjer"
+
+#: includes/lynbro-core/lynbro-core.php:734
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Eksportér dette plugins indstillinger som en JSON-sikkerhedskopi, eller "
+"nulstil dem til standardindstillinger. 100% lokalt – intet forlader dit "
+"websted."
+
+#: includes/lynbro-core/lynbro-core.php:740
+msgid "Export settings (JSON)"
+msgstr "Eksportér indstillinger (JSON)"
+
+#: includes/lynbro-core/lynbro-core.php:742
+msgid "Reset all settings to defaults?"
+msgstr "Nulstil alle indstillinger til standard?"
+
+#: includes/lynbro-core/lynbro-core.php:746
+msgid "Reset to defaults"
+msgstr "Nulstil til standard"
+
+#: includes/manual.php:39
+msgid "Videos have captions, and the captions are right"
+msgstr "Videoer har undertekster, og underteksterne er korrekte"
+
+#: includes/manual.php:40
+msgid ""
+"Open each video and read the captions along with the audio. Automatic "
+"captions are usually wrong about names, prices and Danish place names — which"
+" is exactly the part that matters."
+msgstr ""
+"Åbn hver video og læs underteksterne sammen med lyden. Automatiske "
+"undertekster tager ofte fejl af navne, priser og danske stednavne – og det er"
+" netop den del, der betyder noget."
+
+#: includes/manual.php:45
+msgid "Anything shown but not said in a video is described"
+msgstr "Alt, der vises men ikke siges i en video, er beskrevet"
+
+#: includes/manual.php:46
+msgid ""
+"Listen to the video without looking at it. If something important only "
+"appears on screen — a phone number, a form being filled in — it needs "
+"describing."
+msgstr ""
+"Lyt til videoen uden at se på den. Hvis noget vigtigt kun vises på skærmen – "
+"et telefonnummer, en formular der udfyldes – skal det beskrives."
+
+#: includes/manual.php:51
+msgid "The reading order matches the visual order"
+msgstr "Læserækkefølgen følger den visuelle rækkefølge"
+
+#: includes/manual.php:52
+msgid ""
+"Turn off the site stylesheet, or read the page in reader mode. If the sidebar"
+" arrives in the middle of an article, the source order is wrong."
+msgstr ""
+"Slå sidens stylesheet fra, eller læs siden i læsetilstand. Hvis sidebjælken "
+"kommer midt i en artikel, er kildeordenen forkert."
+
+#: includes/manual.php:57
+msgid "Text is text, not a picture of text"
+msgstr "Tekst er tekst, ikke et billede af tekst"
+
+#: includes/manual.php:58
+msgid ""
+"Look for banners, price lists and opening hours saved as images. They do not "
+"enlarge, do not translate and cannot be read aloud."
+msgstr ""
+"Se efter bannere, prislister og åbningstider gemt som billeder. De kan ikke "
+"forstørres, kan ikke oversættes og kan ikke læses højt."
+
+#: includes/manual.php:63
+msgid "The page works at 320 pixels wide and at 400% zoom"
+msgstr "Siden fungerer ved 320 pixels bredde og ved 400% zoom"
+
+#: includes/manual.php:64
+msgid ""
+"Zoom the browser to 400% on a desktop. Nothing should need to be scrolled "
+"sideways to be read."
+msgstr ""
+"Zoom browseren til 400% på en desktop. Intet bør kræve vandret rulning for at"
+" kunne læses."
+
+#: includes/manual.php:69
+msgid ""
+"Tooltips and dropdowns can be dismissed and stay open long enough to use"
+msgstr ""
+"Tooltips og rullemenuer kan lukkes og forbliver åbne længe nok til at blive "
+"brugt"
+
+#: includes/manual.php:70
+msgid ""
+"Hover over a menu that opens a submenu. Escape should close it, and moving "
+"the mouse onto the submenu should not make it vanish."
+msgstr ""
+"Hold musen over en menu, der åbner en undermenu. Escape skal lukke den, og "
+"det skal ikke få den til at forsvinde, hvis man fører musen ind på "
+"undermenuen."
+
+#: includes/manual.php:75
+msgid "The keyboard can always get out again"
+msgstr "Tastaturet kan altid komme ud igen"
+
+#: includes/manual.php:76
+msgid ""
+"Tab through the whole page, including any pop-up, cookie banner or chat "
+"widget. If focus goes into something it cannot leave, that page is unusable "
+"without a mouse."
+msgstr ""
+"Tab gennem hele siden, inklusive eventuelle pop-ups, cookie-banner eller "
+"chat-widget. Hvis fokus går ind i noget, det ikke kan forlade, er siden "
+"ubrugelig uden mus."
+
+#: includes/manual.php:81
+msgid "Nothing flashes more than three times a second"
+msgstr "Intet blinker mere end tre gange i sekundet"
+
+#: includes/manual.php:82
+msgid ""
+"Check animated banners and video intros. This one is a seizure risk, not an "
+"inconvenience."
+msgstr ""
+"Tjek animerede bannere og video-introer. Det her er en risiko for kramper, "
+"ikke blot en irritation."
+
+#: includes/manual.php:87
+msgid "Any time limit can be turned off or extended"
+msgstr "Enhver tidsgrænse kan slås fra eller forlænges"
+
+#: includes/manual.php:88
+msgid ""
+"Booking steps, checkout sessions and carousels that advance on their own all "
+"count."
+msgstr ""
+"Bookingtrin, checkout-sessioner og karruseller, der skifter automatisk, "
+"tæller alle med."
+
+#: includes/manual.php:93
+msgid "Headings and labels actually describe what follows"
+msgstr "Overskrifter og etiketter beskriver faktisk det, der følger"
+
+#: includes/manual.php:94
+msgid ""
+"Read only the headings. They should work as a summary of the page on their "
+"own."
+msgstr ""
+"Læs kun overskrifterne. De bør kunne fungere som et sammendrag af siden i sig"
+" selv."
+
+#: includes/manual.php:99
+msgid "The focused element is never hidden behind something else"
+msgstr "Det fokuserede element er aldrig skjult bag noget andet"
+
+#: includes/manual.php:100
+msgid ""
+"New in WCAG 2.2. Tab down a long page with a sticky header: the focused link "
+"must not disappear underneath it."
+msgstr ""
+"Nyt i WCAG 2.2. Tab ned gennem en lang side med en fast header: det "
+"fokuserede link må ikke forsvinde under den."
+
+#: includes/manual.php:105
+msgid "Nothing can only be done by dragging"
+msgstr "Intet kan kun gøres ved at trække og slippe"
+
+#: includes/manual.php:106
+msgid ""
+"New in WCAG 2.2. Sliders, sortable lists and map controls need a way that is "
+"a single tap or click instead."
+msgstr ""
+"Nyt i WCAG 2.2. Sliders, sortérbare lister og kortkontroller skal have en "
+"måde, der i stedet er et enkelt tryk eller klik."
+
+#: includes/manual.php:111
+msgid "Navigation is in the same place on every page"
+msgstr "Navigationen er det samme sted på hver side"
+
+#: includes/manual.php:112
+msgid ""
+"Compare the front page, a product page and the contact page. The menu should "
+"not move or change order."
+msgstr ""
+"Sammenlign forsiden, en produktside og kontaktsiden. Menuen bør ikke flytte "
+"sig eller skifte rækkefølge."
+
+#: includes/manual.php:117
+msgid "Help is in the same place on every page that has it"
+msgstr "Hjælp er det samme sted på hver side, der har den"
+
+#: includes/manual.php:118
+msgid ""
+"New in WCAG 2.2. If the phone number, chat or contact link is in the footer "
+"on one page, it belongs in the footer on all of them."
+msgstr ""
+"Nyt i WCAG 2.2. Hvis telefonnummeret, chatten eller kontaktlinket er i "
+"sidefoden på én side, hører det til i sidefoden på dem alle."
+
+#: includes/manual.php:123
+msgid "Form errors say, in words, what is wrong"
+msgstr "Formularfejl siger med ord, hvad der er galt"
+
+#: includes/manual.php:124
+msgid ""
+"Submit your contact form empty. A red border is not an error message: the "
+"text has to name the field and the problem."
+msgstr ""
+"Send din kontaktformular uden at udfylde den. En rød kant er ikke en "
+"fejlmeddelelse: teksten skal nævne feltet og problemet."
+
+#: includes/manual.php:129
+msgid "Form errors say how to put it right"
+msgstr "Formularfejl siger, hvordan det rettes"
+
+#: includes/manual.php:130
+msgid ""
+"Type an invalid postcode. \"Invalid\" is not enough — \"A Danish postcode is "
+"four digits\" is."
+msgstr ""
+"Indtast et ugyldigt postnummer. \"Ugyldigt\" er ikke nok – \"Et dansk "
+"postnummer er fire cifre\" er."
+
+#: includes/manual.php:135
+msgid "Nothing has to be typed in twice"
+msgstr "Intet behøver at blive skrevet to gange"
+
+#: includes/manual.php:136
+msgid ""
+"New in WCAG 2.2. If a checkout asks for the delivery address and then the "
+"billing address, there must be a way to copy it rather than retype it."
+msgstr ""
+"Nyt i WCAG 2.2. Hvis et checkout beder om leveringsadressen og derefter "
+"faktureringsadressen, skal der være en måde at kopiere den på i stedet for at"
+" skrive den igen."
+
+#: includes/manual.php:141
+msgid "Logging in does not require solving a puzzle from memory"
+msgstr "Det kræver ikke at løse en hukommelsesopgave at logge ind"
+
+#: includes/manual.php:142
+msgid ""
+"New in WCAG 2.2. A password field must allow pasting, and a CAPTCHA that asks"
+" people to recognise objects or transcribe text fails this outright."
+msgstr ""
+"Nyt i WCAG 2.2. Et adgangskodefelt skal tillade indsættelse, og en CAPTCHA, "
+"der beder folk om at genkende objekter eller afskrive tekst, fejler helt "
+"klart dette."
+
+#: includes/manual.php:244
+msgid "Checked, fine"
+msgstr "Markeret, fint"
+
+#: includes/manual.php:246
+msgid "Checked, a problem"
+msgstr "Markeret, et problem"
+
+#: includes/manual.php:248
+msgid "Does not apply here"
+msgstr "Gælder ikke her"
+
+#: includes/manual.php:250
+msgid "Not looked at yet"
+msgstr "Ikke set endnu"
+
+#: includes/queue.php:92
+msgid ""
+"PHP on this server has no DOM extension, so pages cannot be parsed. Ask your "
+"host to enable ext-dom."
+msgstr ""
+"PHP på denne server har ingen DOM-udvidelse, så sider kan ikke analyseres. "
+"Bed din host om at aktivere ext-dom."
+
+#: includes/queue.php:135
+msgid "Another scan tick is still running."
+msgstr "En anden scanningstik kører stadig."
+
+#: includes/queue.php:163
+msgid ""
+"Paused: this tick was close to the PHP memory limit. The scan continues on "
+"the next tick."
+msgstr ""
+"Sat på pause: denne stik var tæt på PHP's hukommelsesgrænse. Scanningen "
+"fortsætter ved næste stik."
+
+#: includes/queue.php:182
+msgid "Stopped. Starting again picks up from the beginning."
+msgstr "Stoppet. Når du starter igen, fortsætter den fra begyndelsen."
+
+#: includes/rules.php:45
+msgid "The page has no title"
+msgstr "Siden har ingen titel"
+
+#: includes/rules.php:46
+msgid ""
+"The title is the first thing a screen reader announces and the only thing "
+"that distinguishes one open tab from another. Without it people navigate by "
+"guesswork."
+msgstr ""
+"Titlen er det første en skærmlæser annoncerer, og det eneste der skelner en "
+"åben fane fra en anden. Uden den må man gætte sig frem."
+
+#: includes/rules.php:47
+msgid ""
+"Give the page a title. In WordPress that normally means the post or page "
+"needs a name, or the theme is not printing wp_head()."
+msgstr ""
+"Giv siden en titel. I WordPress betyder det normalt, at indlægget eller siden"
+" skal have et navn, eller at temaet ikke udskriver wp_head()."
+
+#: includes/rules.php:54
+msgid "The page does not say what language it is in"
+msgstr "Siden angiver ikke, hvilket sprog den er på"
+
+#: includes/rules.php:55
+msgid ""
+"A screen reader picks its pronunciation from the language attribute. Danish "
+"text read aloud with English pronunciation is close to unusable."
+msgstr ""
+"En skærmlæser vælger udtalen ud fra sprog-attributten. Dansk tekst læst op "
+"med engelsk udtale er næsten ubrugelig."
+
+#: includes/rules.php:56
+msgid ""
+"The <html> element needs a lang attribute. Themes get this from "
+"language_attributes(); if yours hard-codes the tag, the fix on the Fixes "
+"screen can set it for you."
+msgstr ""
+"<html>-elementet skal have en lang-attribut. Temaer får den fra "
+"language_attributes(); hvis dit hardcoder tagget, kan rettelsen på Rettelser-"
+"skærmen sætte den for dig."
+
+#: includes/rules.php:63
+msgid "Zoom is switched off on phones"
+msgstr "Zoom er slået fra på telefoner"
+
+#: includes/rules.php:64
+msgid ""
+"user-scalable=no and a maximum-scale below 2 stop someone with low vision "
+"from pinching to enlarge the text. On a phone that is the difference between "
+"reading the page and leaving it."
+msgstr ""
+"user-scalable=no og en maximum-scale under 2 hindrer en person med nedsat syn"
+" i at knibe for at forstørre teksten. På en telefon er det forskellen mellem "
+"at kunne læse siden og at forlade den."
+
+#: includes/rules.php:65
+msgid ""
+"Remove user-scalable=no and any maximum-scale below 2 from the viewport meta "
+"tag, or switch on the fix that strips them."
+msgstr ""
+"Fjern user-scalable=no og enhver maximum-scale under 2 fra viewport meta-"
+"tagget, eller slå rettelsen til, som fjerner dem."
+
+#: includes/rules.php:72
+msgid "The page has no main region"
+msgstr "Siden har ingen hovedregion"
+
+#: includes/rules.php:73
+msgid ""
+"Screen reader users jump straight to the main content instead of listening to"
+" the menu on every page. With no <main> there is nothing to jump to."
+msgstr ""
+"Brugere af skærmlæsere springer direkte til hovedindholdet i stedet for at "
+"høre menuen på hver side. Uden <main> er der intet at springe til."
+
+#: includes/rules.php:74
+msgid ""
+"Wrap the content area of the theme template in <main> (or add role=\"main\" "
+"to the element that already holds it)."
+msgstr ""
+"Pak indholdsområdet i tema-skabelonen ind i <main> (eller tilføj "
+"role=\"main\" til det element, der allerede indeholder det)."
+
+#: includes/rules.php:81
+msgid "There is no skip link"
+msgstr "Der er intet spring-link"
+
+#: includes/rules.php:82
+msgid ""
+"Someone using only a keyboard has to tab through the whole menu on every "
+"single page before reaching the content. A skip link makes that one "
+"keystroke."
+msgstr ""
+"En, der kun bruger tastatur, skal tabbe gennem hele menuen på hver eneste "
+"side, før indholdet nås. Et spring-link gør det til ét tastetryk."
+
+#: includes/rules.php:83
+msgid ""
+"Add a link to the main content as the first focusable element on the page, or"
+" switch on the skip link fix."
+msgstr ""
+"Tilføj et link til hovedindholdet som det første fokuserbare element på "
+"siden, eller slå rettelsen til for spring-link."
+
+#: includes/rules.php:92
+msgid "The page has no first-level heading"
+msgstr "Siden har ingen overskrift på første niveau"
+
+#: includes/rules.php:93
+msgid ""
+"The h1 is what tells a screen reader user what this page is, in one line, "
+"before anything else."
+msgstr ""
+"h1 er det, der fortæller en bruger af skærmlæser, hvad denne side er, i én "
+"linje, før alt andet."
+
+#: includes/rules.php:94
+msgid "Give the page one h1 — usually the page title in the theme template."
+msgstr "Giv siden én h1 – normalt sidetitlen i tema-skabelonen."
+
+#: includes/rules.php:101
+msgid "The page has more than one first-level heading"
+msgstr "Siden har mere end én overskrift på første niveau"
+
+#: includes/rules.php:102
+msgid ""
+"More than one h1 means the page claims to be about several things at once, "
+"and the outline people navigate by stops making sense."
+msgstr ""
+"Flere h1 betyder, at siden påstår at handle om flere ting på én gang, og den "
+"struktur, folk navigerer efter, holder op med at give mening."
+
+#: includes/rules.php:103
+msgid ""
+"Keep one h1 and demote the others to h2. Page builders often set a section "
+"title to h1 by accident."
+msgstr ""
+"Behold én h1 og nedgradér de andre til h2. Sidebyggere sætter ofte en "
+"sektionsoverskrift til h1 ved en fejl."
+
+#: includes/rules.php:110
+msgid "A heading level was skipped"
+msgstr "Et overskriftsniveau blev sprunget over"
+
+#: includes/rules.php:111
+msgid ""
+"Heading levels are the table of contents a screen reader reads out. Jumping "
+"from h2 to h4 suggests a missing section, and people lose their place."
+msgstr ""
+"Overskriftsniveauer er indholdsfortegnelsen, som en skærmlæser læser op. Hvis"
+" man springer fra h2 til h4, tyder det på en manglende sektion, og folk "
+"mister orienteringen."
+
+#: includes/rules.php:112
+msgid ""
+"Change the heading to the next level down from the one above it. Headings "
+"mark structure, not size — use CSS for size."
+msgstr ""
+"Skift overskriften til det næste niveau ned fra den ovenfor. Overskrifter "
+"markerer struktur, ikke størrelse – brug CSS til størrelse."
+
+#: includes/rules.php:119
+msgid "A heading is empty"
+msgstr "En overskrift er tom"
+
+#: includes/rules.php:120
+msgid ""
+"An empty heading is announced as a heading with nothing in it — a signpost "
+"pointing at nothing."
+msgstr ""
+"En tom overskrift annonceres som en overskrift uden indhold – et vejskilt, "
+"der peger på ingenting."
+
+#: includes/rules.php:121
+msgid ""
+"Give the heading text, or remove it. Empty headings are usually left behind "
+"by a page builder used for spacing."
+msgstr ""
+"Giv overskriften tekst, eller fjern den. Tomme overskrifter er ofte efterladt"
+" af en sidebygger brugt til afstand."
+
+#: includes/rules.php:130
+msgid "An image has no alt attribute"
+msgstr "Et billede har ingen alt-attribut"
+
+#: includes/rules.php:131
+msgid ""
+"With no alt attribute a screen reader falls back to reading the file name "
+"aloud. \"IMG underscore four seven two dot jpeg\" is what your customer "
+"hears."
+msgstr ""
+"Uden en alt-attribut falder en skærmlæser tilbage til at læse filnavnet højt."
+" \"IMG understreg fire syv to punkt jpeg\" er, hvad din kunde hører."
+
+#: includes/rules.php:132
+msgid ""
+"Add alt text describing what the image does on this page. If it is purely "
+"decorative, alt=\"\" is correct — but the attribute must still be there."
+msgstr ""
+"Tilføj alt-tekst, der beskriver, hvad billedet gør på denne side. Hvis det er"
+" rent dekorativt, er alt=\"\" korrekt – men attributten skal stadig være der."
+
+#: includes/rules.php:139
+msgid "The alt text says nothing useful"
+msgstr "Alt-teksten siger intet nyttigt"
+
+#: includes/rules.php:140
+msgid ""
+"Alt text like \"image\", \"photo\", \"billede\" or the file name carries no "
+"information. It passes an automated check and tells a blind visitor nothing."
+msgstr ""
+"Alt-tekst som \"billede\", \"foto\", \"billede\" eller filnavnet indeholder "
+"ingen information. Den består en automatisk kontrol, men fortæller intet til "
+"en blind besøgende."
+
+#: includes/rules.php:141
+msgid ""
+"Describe what the image shows or what it is for. If it adds nothing, mark it "
+"decorative with alt=\"\"."
+msgstr ""
+"Beskriv, hvad billedet viser, eller hvad det er til. Hvis det ikke tilfører "
+"noget, markér det som dekorativt med alt=\"\"."
+
+#: includes/rules.php:148
+msgid "The alt text is very long"
+msgstr "Alt-teksten er meget lang"
+
+#: includes/rules.php:149
+msgid ""
+"Alt text is read out in one uninterrupted breath. Past roughly 150 characters"
+" people stop being able to hold it."
+msgstr ""
+"Alt-teksten læses op i ét uafbrudt åndedrag. Efter cirka 150 tegn kan folk "
+"ikke længere holde det ud."
+
+#: includes/rules.php:150
+msgid ""
+"Shorten the alt text to the essentials and put the detail in the page text or"
+" a caption, where everyone can read it."
+msgstr ""
+"Forkort alt-teksten til det væsentlige, og læg detaljen i sideteksten eller "
+"en billedtekst, hvor alle kan læse den."
+
+#: includes/rules.php:157
+msgid "A link contains only an image with no alt text"
+msgstr "Et link indeholder kun et billede uden alt-tekst"
+
+#: includes/rules.php:158
+msgid ""
+"The image is the only thing in the link, so its alt text is the link text. "
+"Empty, and the link is announced as \"link\" with no destination."
+msgstr ""
+"Billedet er det eneste i linket, så dets alt-tekst er selve linkteksten. Er "
+"den tom, annonceres linket som \"link\" uden destination."
+
+#: includes/rules.php:159
+msgid ""
+"Give the image alt text that says where the link goes — not what the picture "
+"looks like."
+msgstr ""
+"Giv billedet en alt-tekst, der siger, hvor linket fører hen – ikke hvordan "
+"billedet ser ud."
+
+#: includes/rules.php:166
+msgid "An image button has no alt text"
+msgstr "En billedknap har ingen alt-tekst"
+
+#: includes/rules.php:167
+msgid ""
+"An <input type=\"image\"> is a button. Without alt text nobody using a screen"
+" reader knows what pressing it does."
+msgstr ""
+"En <input type=\"image\"> er en knap. Uden alt-tekst ved ingen "
+"skærmlæserbrugere, hvad det gør at trykke på den."
+
+#: includes/rules.php:168
+msgid "Add an alt attribute describing the action, for example alt=\"Search\"."
+msgstr ""
+"Tilføj en alt-attribut, der beskriver handlingen, for eksempel alt=\"Søg\"."
+
+#: includes/rules.php:175
+msgid "An inline SVG has no accessible name"
+msgstr "En inline SVG har intet tilgængeligt navn"
+
+#: includes/rules.php:176
+msgid ""
+"An SVG with no title and no label is either announced as nothing or, in some "
+"browsers, as a meaningless \"graphic\"."
+msgstr ""
+"En SVG uden title og label annonceres enten slet ikke eller, i nogle "
+"browsere, som en meningsløs \"grafik\"."
+
+#: includes/rules.php:177
+msgid ""
+"Add aria-hidden=\"true\" if the icon is decorative and sits next to text; "
+"otherwise give it role=\"img\" and an aria-label."
+msgstr ""
+"Tilføj aria-hidden=\"true\", hvis ikonet er dekorativt og står ved siden af "
+"tekst; ellers giv det role=\"img\" og en aria-label."
+
+#: includes/rules.php:184
+msgid "An image map region has no alt text"
+msgstr "Et område i et billedkort har ingen alt-tekst"
+
+#: includes/rules.php:185
+msgid ""
+"Each clickable region of an image map is a link. Without alt text the whole "
+"map is unusable without sight."
+msgstr ""
+"Hvert klikbart område i et billedkort er et link. Uden alt-tekst er hele "
+"kortet ubrugeligt uden syn."
+
+#: includes/rules.php:186
+msgid "Give every <area> an alt attribute describing where it leads."
+msgstr "Giv hvert <area> en alt-attribut, der beskriver, hvor det fører hen."
+
+#: includes/rules.php:195
+msgid "A link has no text"
+msgstr "Et link har ingen tekst"
+
+#: includes/rules.php:196
+msgid ""
+"Screen reader users list the links on a page to navigate it. A link with no "
+"text appears in that list as a blank line."
+msgstr ""
+"Skærmlæserbrugere får vist linkene på en side for at navigere. Et link uden "
+"tekst vises i den liste som en tom linje."
+
+#: includes/rules.php:197
+msgid ""
+"Put text in the link, or give it an aria-label. Icon-only links need a label "
+"even when the icon is obvious to sighted people."
+msgstr ""
+"Sæt tekst i linket, eller giv det en aria-label. Ikonlinks uden tekst skal "
+"have en label, også når ikonet er tydeligt for seende."
+
+#: includes/rules.php:204
+msgid "The link text does not say where it goes"
+msgstr "Linkteksten siger ikke, hvor den fører hen"
+
+#: includes/rules.php:205
+msgid ""
+"Out of context — and a link list is exactly that — \"read more\", \"click "
+"here\" and \"læs mere\" all lead nowhere in particular."
+msgstr ""
+"Uden for kontekst – og en linkliste er netop det – fører \"læs mere\", \"klik"
+" her\" og \"læs mere\" ingen steder hen i særdeleshed."
+
+#: includes/rules.php:206
+msgid ""
+"Name the destination in the link: \"Read more about opening hours\". Same "
+"length, actually useful."
+msgstr ""
+"Angiv destinationen i linket: \"Læs mere om åbningstider\". Samme længde, "
+"faktisk nyttigt."
+
+#: includes/rules.php:213
+msgid "The link text is a raw address"
+msgstr "Linkteksten er en rå webadresse"
+
+#: includes/rules.php:214
+msgid ""
+"A screen reader reads a bare URL character by character. Nobody listens to "
+"that to the end."
+msgstr ""
+"En skærmlæser læser en ren URL tegn for tegn. Det er der ingen, der lytter "
+"til til ende."
+
+#: includes/rules.php:215
+msgid ""
+"Replace the address with what it leads to: \"Our price list\" instead of "
+"https://…/prices-2026-final.pdf."
+msgstr ""
+"Erstat adressen med det, den fører til: \"Vores prisliste\" i stedet for "
+"https://…/priser-2026-endelig.pdf."
+
+#: includes/rules.php:227
+msgid "A link opens a new window without warning"
+msgstr "Et link åbner et nyt vindue uden advarsel"
+
+#: includes/rules.php:228
+msgid ""
+"A new tab moves the keyboard focus somewhere else and breaks the back button."
+" Sighted people notice; screen reader users often do not. This is a level AAA"
+" criterion, so it is not required for the AA conformance the European "
+"Accessibility Act works to — it is here because it is cheap to fix and people"
+" notice."
+msgstr ""
+"En ny fane flytter tastaturfokus et andet sted hen og bryder tilbageknappen. "
+"Seende personer lægger mærke til det; skærmlæserbrugere gør det ofte ikke. "
+"Dette er et AAA-krav, så det er ikke nødvendigt for den AA-overensstemmelse, "
+"som European Accessibility Act sigter efter – det er her, fordi det er "
+"billigt at rette, og folk lægger mærke til det."
+
+#: includes/rules.php:229
+msgid ""
+"Say so in the link text, or switch on the fix that appends \"(opens in a new "
+"window)\" for screen readers."
+msgstr ""
+"Sig det i linkteksten, eller slå rettelsen til, som tilføjer \"(åbner i et "
+"nyt vindue)\" for skærmlæsere."
+
+#: includes/rules.php:236
+msgid "A button has no accessible name"
+msgstr "En knap har intet tilgængeligt navn"
+
+#: includes/rules.php:237
+msgid ""
+"A button announced only as \"button\" gives no reason to press it — and it is"
+" usually the one that submits the form."
+msgstr ""
+"En knap, der kun annonceres som \"knap\", giver ingen grund til at trykke på "
+"den – og det er som regel den, der sender formularen."
+
+#: includes/rules.php:238
+msgid ""
+"Put text in the button, or give it an aria-label. For <input type=\"submit\">"
+" use the value attribute."
+msgstr ""
+"Sæt tekst i knappen, eller giv den en aria-label. For <input type=\"submit\">"
+" skal du bruge value-attributten."
+
+#: includes/rules.php:245
+msgid "An <a> element is used as a control but cannot be reached by keyboard"
+msgstr "Et <a>-element bruges som en kontrol, men kan ikke nås med tastaturet"
+
+#: includes/rules.php:246
+msgid ""
+"Without href an anchor is not focusable. Anyone who cannot use a mouse cannot"
+" reach it at all."
+msgstr ""
+"Uden href er et anker ikke fokusérbart. Alle, der ikke kan bruge en mus, kan "
+"slet ikke nå det."
+
+#: includes/rules.php:247
+msgid ""
+"Use a <button> for something that acts on the page, and keep <a href> for "
+"going somewhere."
+msgstr ""
+"Brug en <button> til noget, der udfører en handling på siden, og behold <a "
+"href> til at gå et sted hen."
+
+#: includes/rules.php:256
+msgid "A form field has no label"
+msgstr "Et formularfelt har ingen label"
+
+#: includes/rules.php:257
+msgid ""
+"An unlabelled field is announced as \"edit text, blank\". This is the single "
+"most common reason a contact form never gets filled in."
+msgstr ""
+"Et felt uden label annonceres som \"redigeringstekst, tom\". Det er den klart"
+" hyppigste grund til, at en kontaktformular aldrig bliver udfyldt."
+
+#: includes/rules.php:258
+msgid ""
+"Add a <label for=\"…\"> pointing at the field id, or give the field an aria-"
+"label."
+msgstr ""
+"Tilføj en <label for=\"…\">, der peger på feltets id, eller giv feltet en "
+"aria-label."
+
+#: includes/rules.php:265
+msgid "A field uses its placeholder instead of a label"
+msgstr "Et felt bruger sin placeholder i stedet for en label"
+
+#: includes/rules.php:266
+msgid ""
+"The placeholder disappears the moment someone starts typing, so anyone who is"
+" interrupted has lost the question. It is also usually too faint to read."
+msgstr ""
+"Placeholder-teksten forsvinder, i det øjeblik nogen begynder at skrive, så "
+"enhver, der bliver afbrudt, har mistet spørgsmålet. Den er også normalt for "
+"svag til at læse."
+
+#: includes/rules.php:267
+msgid ""
+"Add a real label. Keep the placeholder for an example of the format, not for "
+"the question itself."
+msgstr ""
+"Tilføj en rigtig label. Behold placeholderen som et eksempel på формат, ikke "
+"som selve spørgsmålet."
+
+#: includes/rules.php:274
+msgid "A label points at a field that does not exist"
+msgstr "En label peger på et felt, der ikke findes"
+
+#: includes/rules.php:275
+msgid ""
+"The label looks right on screen and is connected to nothing. Clicking it does"
+" not focus the field, and screen readers do not pair them."
+msgstr ""
+"Etiketten ser rigtigt ud på skærmen og er ikke forbundet med noget. Hvis du "
+"klikker på den, flyttes fokus ikke til feltet, og skærmlæsere parrer dem "
+"ikke."
+
+#: includes/rules.php:276
+msgid "Make the label's for attribute match the id of its field exactly."
+msgstr "Få etikkettens for-attribut til at matche id'et for dens felt præcist."
+
+#: includes/rules.php:283
+msgid "A field asking for personal details has no autocomplete"
+msgstr "Et felt, der beder om personlige oplysninger, har ingen autocomplete"
+
+#: includes/rules.php:284
+msgid ""
+"autocomplete lets the browser fill in a name, e-mail or phone number. For "
+"someone with a motor impairment that is the difference between a form they "
+"can complete and one they cannot."
+msgstr ""
+"autocomplete lader browseren udfylde et navn, en e-mail eller et "
+"telefonnummer. For en person med en motorisk funktionsnedsættelse er det "
+"forskellen på en formular, de kan udfylde, og en de ikke kan."
+
+#: includes/rules.php:285
+msgid ""
+"Add the matching autocomplete value, for example autocomplete=\"email\", "
+"\"name\" or \"tel\"."
+msgstr ""
+"Tilføj den matchende autocomplete-værdi, for eksempel autocomplete=\"email\","
+" \"name\" eller \"tel\"."
+
+#: includes/rules.php:292
+msgid "The same id is used more than once"
+msgstr "Det samme id bruges mere end én gang"
+
+#: includes/rules.php:293
+msgid ""
+"Labels, aria-labelledby and skip links all find their target by id. With "
+"duplicates only the first one is ever found."
+msgstr ""
+"Labels, aria-labelledby og skip links finder alle deres mål via id. Med "
+"dubletter findes kun den første nogensinde."
+
+#: includes/rules.php:294
+msgid ""
+"Make every id on the page unique. Duplicated ids usually come from the same "
+"block or widget being placed twice."
+msgstr ""
+"Gør hvert id på siden unikt. Duplikerede ids kommer normalt af, at den samme "
+"blok eller widget er placeret to gange."
+
+#: includes/rules.php:303
+msgid "A data table has no header cells"
+msgstr "En datatabel har ingen overskriftsceller"
+
+#: includes/rules.php:304
+msgid ""
+"Header cells are what let a screen reader say \"Price: 249 kroner\" instead "
+"of reading a wall of loose numbers."
+msgstr ""
+"Overskriftsceller er det, der gør det muligt for en skærmlæser at sige "
+"\"Pris: 249 kroner\" i stedet for at læse en mur af løse tal."
+
+#: includes/rules.php:305
+msgid ""
+"Mark the header row with <th> cells and give each one scope=\"col\" or "
+"scope=\"row\"."
+msgstr ""
+"Markér overskriftsrækken med <th>-celler, og giv hver af dem scope=\"col\" "
+"eller scope=\"row\"."
+
+#: includes/rules.php:312
+msgid "A table header cell is empty"
+msgstr "En tabeloverskriftscelle er tom"
+
+#: includes/rules.php:313
+msgid ""
+"Every cell in that column will be announced with nothing in front of it, "
+"which is the same as having no header at all."
+msgstr ""
+"Hver celle i den kolonne vil blive oplæst uden noget foran sig, hvilket er "
+"det samme som slet ingen overskrift at have."
+
+#: includes/rules.php:314
+msgid ""
+"Give the header cell text. If the column genuinely has no name, say what it "
+"holds — \"Action\", for example."
+msgstr ""
+"Giv overskriftscellen tekst. Hvis kolonnen reelt ikke har noget navn, så sig,"
+" hvad den indeholder – for eksempel \"Handling\"."
+
+#: includes/rules.php:323
+msgid "An embedded frame has no title"
+msgstr "En indlejret ramme har ingen titel"
+
+#: includes/rules.php:324
+msgid ""
+"Frames appear in a screen reader's list of page regions. With no title the "
+"entry reads \"frame\", and there is no way to tell the map from the video."
+msgstr ""
+"Rammer vises i en skærmlæsers liste over sideområder. Uden titel læses posten"
+" som \"ramme\", og der er ingen måde at kende kortet fra videoen."
+
+#: includes/rules.php:325
+msgid ""
+"Add a title attribute saying what is inside, for example title=\"Map of our "
+"office\". The Fixes screen can do this for common embeds."
+msgstr ""
+"Tilføj en title-attribut, der siger, hvad der er inde i den, for eksempel "
+"title=\"Kort over vores kontor\". Skærmbilledet Retninger kan gøre dette for "
+"almindelige indlejringer."
+
+#: includes/rules.php:332
+msgid "A video may have no captions"
+msgstr "En video kan mangle undertekster"
+
+#: includes/rules.php:333
+msgid ""
+"Without captions the video is silent for a deaf visitor. This is also the "
+"criterion the Danish authority is most likely to ask about first."
+msgstr ""
+"Uden undertekster er videoen tavs for en døv besøgende. Det er også det "
+"kriterium, den danske myndighed sandsynligvis vil spørge om først."
+
+#: includes/rules.php:334
+msgid ""
+"Add a <track kind=\"captions\"> to the video, or captions in the platform you"
+" host it on. Only you can confirm the captions are correct — automatic ones "
+"usually are not."
+msgstr ""
+"Tilføj en <track kind=\"captions\"> til videoen, eller undertekster i den "
+"platform, du hoster den på. Kun du kan bekræfte, at underteksterne er "
+"korrekte – automatiske er det som regel ikke."
+
+#: includes/rules.php:341
+msgid "Audio on this page needs a transcript"
+msgstr "Lyd på denne side har brug for en transskription"
+
+#: includes/rules.php:342
+msgid ""
+"Spoken audio with no written version excludes anyone who cannot hear it — and"
+" anyone in an open-plan office."
+msgstr ""
+"Talt lyd uden en skriftlig version udelukker enhver, der ikke kan høre den – "
+"og enhver i et åbent kontorlandskab."
+
+#: includes/rules.php:343
+msgid ""
+"Publish a transcript on the same page and link to it next to the player."
+msgstr ""
+"Publicér en transskription på samme side, og link til den ved siden af "
+"afspilleren."
+
+#: includes/rules.php:352
+msgid "An ARIA reference points at nothing"
+msgstr "En ARIA-reference peger på ingenting"
+
+#: includes/rules.php:353
+msgid ""
+"aria-labelledby and aria-describedby name an element by id. When that id is "
+"not on the page the name is silently dropped, and the element goes back to "
+"having no name."
+msgstr ""
+"aria-labelledby og aria-describedby navngiver et element via id. Når det id "
+"ikke findes på siden, bortfalder navnet lydløst, og elementet går tilbage til"
+" at have intet navn."
+
+#: includes/rules.php:354
+msgid "Correct the id, or remove the attribute and label the element directly."
+msgstr "Ret id'et, eller fjern attributten og mærk elementet direkte."
+
+#: includes/rules.php:361
+msgid "Something hidden from screen readers can still be reached by keyboard"
+msgstr "Noget, der er skjult for skærmlæsere, kan stadig nås med tastaturet"
+
+#: includes/rules.php:362
+msgid ""
+"aria-hidden=\"true\" around a link or button creates a focus stop that is "
+"announced as nothing. The keyboard user simply disappears into silence."
+msgstr ""
+"aria-hidden=\"true\" omkring et link eller en knap skaber et fokusstop, der "
+"annonceres som ingenting. Tastaturbrugeren forsvinder simpelthen ud i "
+"stilhed."
+
+#: includes/rules.php:363
+msgid ""
+"Either remove aria-hidden, or take the element out of the tab order as well."
+msgstr ""
+"Fjern enten aria-hidden, eller tag også elementet ud af tabrækkefølgen."
+
+#: includes/rules.php:370
+msgid "An element has a role that does not exist"
+msgstr "Et element har en rolle, der ikke findes"
+
+#: includes/rules.php:371
+msgid ""
+"An unrecognised role is ignored, so the element is announced as whatever it "
+"was before — usually a plain box."
+msgstr ""
+"En ukendt rolle ignoreres, så elementet annonceres som det, det var før – som"
+" regel bare en almindelig boks."
+
+#: includes/rules.php:372
+msgid ""
+"Use a role from the ARIA specification, or drop the attribute and use the "
+"matching HTML element instead."
+msgstr ""
+"Brug en rolle fra ARIA-specifikationen, eller fjern attributten og brug i "
+"stedet det tilsvarende HTML-element."
+
+#: includes/rules.php:379
+msgid "A positive tabindex changes the keyboard order"
+msgstr "Et positivt tabindex ændrer tastaturrækkefølgen"
+
+#: includes/rules.php:380
+msgid ""
+"tabindex=\"1\" and above pull an element to the front of the tab order for "
+"the whole page. The result is a keyboard journey that jumps around the "
+"screen."
+msgstr ""
+"tabindex=\"1\" og derover trækker et element til fronten af tabrækkefølgen "
+"for hele siden. Resultatet er en tastaturrejse, der hopper rundt på skærmen."
+
+#: includes/rules.php:381
+msgid ""
+"Use tabindex=\"0\" for something that should be focusable in its normal "
+"place, and put the markup in the order people should meet it."
+msgstr ""
+"Brug tabindex=\"0\" til noget, der skal kunne fokuseres på sin normale plads,"
+" og placer markuppen i den rækkefølge, folk bør møde den."
+
+#: includes/rules.php:390
+msgid "Content moves or blinks with no way to stop it"
+msgstr "Indhold bevæger sig eller blinker uden mulighed for at stoppe det"
+
+#: includes/rules.php:391
+msgid ""
+"Anything that moves for more than five seconds without a pause control is a "
+"barrier for people with attention or vestibular disorders — and a seizure "
+"risk when it blinks."
+msgstr ""
+"Alt, der bevæger sig i mere end fem sekunder uden en pauseknap, er en "
+"barriere for personer med opmærksomheds- eller vestibulære lidelser – og en "
+"risiko for anfald, når det blinker."
+
+#: includes/rules.php:392
+msgid ""
+"Remove <blink> and <marquee>. Both were removed from HTML long ago and no "
+"longer belong on a live site."
+msgstr ""
+"Fjern <blink> og <marquee>. Begge blev fjernet fra HTML for længe siden og "
+"hører ikke længere hjemme på et live-site."
+
+#: includes/rules.php:399
+msgid "Text set in the markup has too little contrast"
+msgstr "Tekst, der er sat i markuppen, har for lav kontrast"
+
+#: includes/rules.php:400
+msgid ""
+"Below 4.5:1 the text is hard to read for anyone with reduced vision, and "
+"impossible in sunlight on a phone."
+msgstr ""
+"Under 4,5:1 er teksten svær at læse for alle med nedsat syn og umulig i "
+"sollys på en telefon."
+
+#: includes/rules.php:401
+msgid ""
+"Darken the text or lighten the background until the ratio is at least 4.5:1 —"
+" or 3:1 for text at 24px, or 19px bold."
+msgstr ""
+"Gør teksten mørkere eller baggrunden lysere, indtil forholdet er mindst 4,5:1"
+" – eller 3:1 for tekst på 24px eller 19px fed."
+
+#: includes/rules.php:410
+msgid "Text has too little contrast against its background"
+msgstr "Teksten har for lav kontrast til baggrunden"
+
+#: includes/rules.php:411
+msgid ""
+"This one is measured with the colours the browser actually painted, "
+"stylesheet and all. Below 4.5:1 a large share of your visitors over fifty are"
+" straining to read it."
+msgstr ""
+"Denne måles med de farver, browseren faktisk har gengivet, inklusive "
+"stylesheetet. Under 4,5:1 må en stor del af dine besøgende over halvtreds "
+"anstrenge sig for at læse den."
+
+#: includes/rules.php:412
+msgid ""
+"Adjust the colours in the theme or the block until the ratio reaches 4.5:1 — "
+"3:1 for large text."
+msgstr ""
+"Juster farverne i temaet eller blokken, indtil forholdet når 4,5:1 – 3:1 for "
+"stor tekst."
+
+#: includes/rules.php:419
+msgid "Keyboard focus cannot be seen"
+msgstr "Tastaturfokus kan ikke ses"
+
+#: includes/rules.php:420
+msgid ""
+"Without a visible focus ring a keyboard user cannot tell where they are on "
+"the page. Themes very often remove it on purpose, for looks."
+msgstr ""
+"Uden en synlig fokusmarkering kan en bruger, der navigerer med tastatur, ikke"
+" se, hvor på siden de er. Temaer fjerner det ofte med vilje for udseendets "
+"skyld."
+
+#: includes/rules.php:421
+msgid ""
+"Stop removing the browser outline, or switch on the focus outline fix and "
+"pick a colour that suits the design."
+msgstr ""
+"Stop med at fjerne browserens omrids, eller slå fokusomrids-fixet til og vælg"
+" en farve, der passer til designet."
+
+#: includes/rules.php:428
+msgid "A control is smaller than 24 by 24 pixels"
+msgstr "Et kontrolfelt er mindre end 24 x 24 pixels"
+
+#: includes/rules.php:429
+msgid ""
+"Added at AA in WCAG 2.2. A target below 24 by 24 is hard to hit with a "
+"tremor, a large finger or a stylus — and this is one of the newest criteria, "
+"so it is one the older tools miss."
+msgstr ""
+"Tilføjet som AA i WCAG 2.2. Et mål under 24 x 24 er svært at ramme med "
+"rystelser, en stor finger eller en stylus – og dette er et af de nyeste "
+"kriterier, så det er et, de ældre værktøjer overser."
+
+#: includes/rules.php:430
+msgid ""
+"Give the control more padding, or leave at least 24 pixels of clear space "
+"around it."
+msgstr ""
+"Giv kontrolfeltet mere afstand, eller lad der være mindst 24 pixels fri plads"
+" omkring det."
+
+#: includes/rules.php:464
+msgid "Failure"
+msgstr "Fejl"
+
+#: includes/rules.php:466
+msgid "Likely failure"
+msgstr "Sandsynlig fejl"
+
+#: includes/rules.php:468
+msgid "Needs a person"
+msgstr "Kræver et menneske"
+
+#: includes/rules.php:480
+msgid "Page structure"
+msgstr "Sidestruktur"
+
+#: includes/rules.php:481
+msgid "Headings"
+msgstr "Overskrifter"
+
+#: includes/rules.php:482
+msgid "Images"
+msgstr "Billeder"
+
+#: includes/rules.php:483
+msgid "Links and buttons"
+msgstr "Links og knapper"
+
+#: includes/rules.php:484
+msgid "Forms"
+msgstr "Formularer"
+
+#: includes/rules.php:485
+msgid "Tables"
+msgstr "Tabeller"
+
+#: includes/rules.php:486
+msgid "Video and embeds"
+msgstr "Video og indlejringer"
+
+#: includes/rules.php:487
+msgid "ARIA and keyboard"
+msgstr "ARIA og tastatur"
+
+#: includes/rules.php:488
+msgid "Presentation"
+msgstr "Præsentation"
+
+#: includes/rules.php:489
+msgid "Measured in the browser"
+msgstr "Målt i browseren"
+
+#: includes/scanner.php:86
+msgid "That is not a URL we can scan."
+msgstr "Det er ikke en URL, vi kan scanne."
+
+#: includes/scanner.php:90
+msgid ""
+"This server has no DOM extension for PHP, so pages cannot be parsed. Ask your"
+" host to enable ext-dom."
+msgstr ""
+"Denne server har ingen DOM-udvidelse til PHP, så sider kan ikke parses. Bed "
+"din host om at aktivere ext-dom."
+
+#: includes/scanner.php:91
+msgid "PHP has no DOM extension on this server."
+msgstr "PHP har ingen DOM-udvidelse på denne server."
+
+#: includes/scanner.php:100
+#, php-format
+msgid "The page could not be fetched: %s"
+msgstr "Siden kunne ikke hentes: %s"
+
+#: includes/scanner.php:109
+#, php-format
+msgid "The page answered with HTTP %d, so there was nothing to check."
+msgstr "Siden svarede med HTTP %d, så der var intet at kontrollere."
+
+#: includes/scanner.php:116
+msgid "The page came back empty or could not be parsed as HTML."
+msgstr "Siden kom tilbage tom eller kunne ikke parses som HTML."
+
+#: includes/sources.php:53
+msgid "Front page"
+msgstr "Forside"
+
+#: includes/sources.php:120
+#, php-format
+msgid "Archive: %s"
+msgstr "Arkiv: %s"
+
+#. Plugin Name of the plugin
+#: lynbro-accessibility.php
+msgid "Lynbro Accessibility"
+msgstr "Lynbro Accessibility"
+
+#. Plugin URI of the plugin
+#: lynbro-accessibility.php
+msgid "https://plugins.lynbro.dk/lynbro-accessibility"
+msgstr "https://plugins.lynbro.dk/lynbro-accessibility"
+
+#. Description of the plugin
+#: lynbro-accessibility.php
+msgid ""
+"Scan your whole site against the WCAG 2.2 AA criteria software can test, see "
+"each problem found with the element that causes it and how to fix it, and "
+"switch on the fixes that can be made safely. No overlay, no account, no page "
+"limit."
+msgstr ""
+"Scan hele dit websted mod de WCAG 2.2 AA-kriterier, som software kan teste, "
+"se hvert fundet problem med det element, der skaber det, og hvordan det "
+"rettes, og slå de rettelser til, der kan laves sikkert. Ingen overlay, ingen "
+"konto, ingen sidegrænse."
+
+#. Author of the plugin
+#: lynbro-accessibility.php
+msgid "Lynbro"
+msgstr "Lynbro"
+
+#. Author URI of the plugin
+#: lynbro-accessibility.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+msgid "%1$s: %2$d on this page, the first %3$d listed. "
+msgstr "%1$s: %2$d på denne side, de første %3$d viste. "
+
+msgid "Checking…"
+msgstr "Kontrollerer…"
+
+msgid "Not scanned yet"
+msgstr "Ikke scannet endnu"
+
+msgid "Not checked"
+msgstr "Ikke kontrolleret"
+
+msgid "No findings"
+msgstr "Ingen fund"
+
+msgid "%s failure"
+msgid_plural "%s failures"
+msgstr[0] "%s fejl"
+msgstr[1] "%s fejl"
+
+msgid "%s likely"
+msgid_plural "%s likely"
+msgstr[0] "%s sandsynlig"
+msgstr[1] "%s sandsynlige"
+
+msgid "This page is checked when it is published."
+msgstr "Denne side kontrolleres, når den udgives."
+
+msgid ""
+"Being checked after your last save. Reload in a moment to see the result."
+msgstr ""
+"Bliver kontrolleret efter din seneste gemning. Genindlæs om et øjeblik for at"
+" se resultatet."
+
+msgid "Not checked yet."
+msgstr "Ikke kontrolleret endnu."
+
+msgid "The last check could not read this page."
+msgstr "Den seneste kontrol kunne ikke læse denne side."
+
+msgid "%s likely failure"
+msgid_plural "%s likely failures"
+msgstr[0] "%s sandsynlig fejl"
+msgstr[1] "%s sandsynlige fejl"
+
+msgid "%s for a person to look at"
+msgid_plural "%s for a person to look at"
+msgstr[0] "%s for en person at gennemgå"
+msgstr[1] "%s for en person at gennemgå"
+
+msgid "Last checked %s."
+msgstr "Sidst kontrolleret %s."
+
+msgid "Open the report for this page"
+msgstr "Åbn rapporten for denne side"
+
+msgid "%s page could not be checked, so it is not counted above."
+msgid_plural "%s pages could not be checked, so they are not counted above."
+msgstr[0] "%s side kunne ikke kontrolleres, så den tælles ikke med ovenfor."
+msgstr[1] "%s sider kunne ikke kontrolleres, så de tælles ikke med ovenfor."
+
+msgid "See why in the report"
+msgstr "Se hvorfor i rapporten"
+
+msgid ""
+"The page has been checked again. What you see below is what is on it now."
+msgstr ""
+"Siden er blevet kontrolleret igen. Det, du ser nedenfor, er det, der er på "
+"den nu."
+
+msgid "Check this page again"
+msgstr "Kontrollér denne side igen"
+
+msgid "Check pages when saved"
+msgstr "Kontrollér sider, når de gemmes"
+
+msgid "Check a published page again a few seconds after it is saved"
+msgstr ""
+"Kontrollér en offentliggjort side igen et par sekunder efter, at den er gemt"
+
+msgid ""
+"Runs in the background, so saving is not slower. The result shows in the "
+"Accessibility column of the page list and in the report."
+msgstr ""
+"Kører i baggrunden, så gemning er ikke langsommere. Resultatet vises i "
+"kolonnen Tilgængelighed i sidelisten og i rapporten."
+
+msgid "A link leads to a document that needs its own check"
+msgstr "Et link fører til et dokument, der skal kontrolleres separat"
+
+msgid ""
+"A PDF or Office file linked from the page is part of its content, and the "
+"same rules apply to it. Scanned or untagged PDFs have no headings, no reading"
+" order and no text a screen reader can find."
+msgstr ""
+"En PDF- eller Office-fil, der er linket fra siden, er en del af indholdet, og"
+" de samme regler gælder for den. Scannede eller utaggede PDF-filer har ingen "
+"overskrifter, ingen læserækkefølge og ingen tekst, som en skærmlæser kan "
+"finde."
+
+msgid ""
+"Open the document and check that it has real text, headings and a title (in "
+"Acrobat: Accessibility check; in Word: Check Accessibility before saving as "
+"PDF). Where the information fits on a web page, put it there instead."
+msgstr ""
+"Åbn dokumentet, og kontrollér, at det har rigtig tekst, overskrifter og en "
+"titel (i Acrobat: tilgængelighedskontrol; i Word: Kontrollér tilgængelighed "
+"før du gemmer som PDF). Hvis informationen passer på en webside, så læg den "
+"dér i stedet."
+
+msgid "Lynbro Accessibility Checker"
+msgstr "Lynbro Accessibility Checker"
+
+msgid "https://plugins.lynbro.dk/lynbro-accessibility-checker"
+msgstr "https://plugins.lynbro.dk/lynbro-accessibility-checker"
+
+msgid "Statement"
+msgstr "Erklæring"
+
+msgid "That email address does not look right, so it was not saved."
+msgstr "Den e-mailadresse ser ikke rigtig ud, så den blev ikke gemt."
+
+msgid ""
+"Add an email address or a phone number first. A statement has to tell people "
+"how to report a barrier."
+msgstr ""
+"Tilføj først en e-mailadresse eller et telefonnummer. En erklæring skal "
+"fortælle folk, hvordan de kan anmelde en barriere."
+
+msgid "Accessibility statement"
+msgstr "Tilgængelighedserklæring"
+
+msgid ""
+"The statement page has been updated. The previous text is kept in the page’s "
+"revisions."
+msgstr ""
+"Erklæringssiden er blevet opdateret. Den tidligere tekst er bevaret i sidens "
+"revisioner."
+
+msgid ""
+"The statement has been written to a draft page. Read it, change what you "
+"want, publish it and link to it from your footer."
+msgstr ""
+"Erklæringen er skrevet til en kladdeside. Læs den, ret det, du vil, udgiv "
+"den, og link til den fra din sidefod."
+
+msgid "Edit the statement page"
+msgstr "Rediger erklæringssiden"
+
+msgid "A statement people can find"
+msgstr "En erklæring, folk kan finde"
+
+msgid ""
+"The European Accessibility Act expects a website that sells to consumers to "
+"publish an accessibility statement: how accessible the site is, what is not "
+"accessible yet, and how to report a barrier. This screen writes a first "
+"version from your scan results and manual checks. You read it, change what "
+"you want and publish it."
+msgstr ""
+"Den europæiske tilgængelighedslov forventer, at en hjemmeside, der sælger til"
+" forbrugere, offentliggør en tilgængelighedserklæring: hvor tilgængelig siden"
+" er, hvad der endnu ikke er tilgængeligt, og hvordan man anmelder en "
+"barriere. Denne skærm skriver en første version ud fra dine scanresultater og"
+" manuelle tjek. Du læser den, ændrer det, du vil, og udgiver den."
+
+msgid "Statement page: %1$s (%2$s), last written %3$s."
+msgstr "Erklæringsside: %1$s (%2$s), senest skrevet %3$s."
+
+msgid "There is no statement page yet."
+msgstr "Der er endnu ingen erklæringsside."
+
+msgid "Who people contact"
+msgstr "Hvem folk kontakter"
+
+msgid "Organisation name"
+msgstr "Organisationsnavn"
+
+msgid "Email address"
+msgstr "E-mailadresse"
+
+msgid "Phone number"
+msgstr "Telefonnummer"
+
+msgid ""
+"At least one of the two. Both are printed on the public page, so use an "
+"address and a number meant for customers."
+msgstr ""
+"Mindst én af de to. Begge vises på den offentlige side, så brug en adresse og"
+" et nummer, der er beregnet til kunder."
+
+msgid "How soon you reply"
+msgstr "Hvor hurtigt du svarer"
+
+msgid ""
+"Optional, in your site’s language, for example “within five working days”. "
+"Printed as “We aim to reply …”."
+msgstr ""
+"Valgfrit, på dit websteds sprog, for eksempel “inden for fem arbejdsdage”. "
+"Vises som “Vi bestræber os på at svare …”."
+
+msgid "How accessible the site is"
+msgstr "Hvor tilgængelig siden er"
+
+msgid ""
+"From your checks: %1$s pages scanned (last on %2$s), %3$s failures and %4$s "
+"likely failures, %5$s of %6$s manual checks answered."
+msgstr ""
+"Fra dine tjek: %1$s sider scannet (sidst den %2$s), %3$s fejl og %4$s "
+"sandsynlige fejl, %5$s af %6$s manuelle tjek besvaret."
+
+msgid ""
+"The site has not been scanned yet, so the statement has no findings to list. "
+"%s first for a statement that says something."
+msgstr ""
+"Siden er endnu ikke blevet scannet, så erklæringen har ingen fund at liste. "
+"%s først for en erklæring, der siger noget."
+
+msgid "Compliance status"
+msgstr "Overensstemmelsesstatus"
+
+msgid ""
+"Your choice, not the plugin’s. Automated testing reaches about a third of "
+"WCAG, so “fully meets” needs the manual checks too."
+msgstr ""
+"Dit valg, ikke pluginets. Automatisk test dækker cirka en tredjedel af WCAG, "
+"så “opfylder fuldt ud” kræver også de manuelle tjek."
+
+msgid ""
+"Your checks still show problems, so a statement that says the site fully "
+"meets WCAG 2.2 AA would not be accurate."
+msgstr ""
+"Dine tjek viser stadig problemer, så en erklæring, der siger, at siden fuldt "
+"ud opfylder WCAG 2.2 AA, ville ikke være korrekt."
+
+msgid "Known problems"
+msgstr "Kendte problemer"
+
+msgid ""
+"List the failures and likely failures from the scan, the manual checks "
+"answered as a problem, and linked documents"
+msgstr ""
+"Angiv fejl og sandsynlige fejl fra scanningen, de manuelle tjek, der er "
+"besvaret som et problem, og tilknyttede dokumenter"
+
+msgid "Other known problems"
+msgstr "Andre kendte problemer"
+
+msgid ""
+"One per line, in plain words, with when you expect to fix it if you know."
+msgstr ""
+"Én pr. linje, med almindelige ord, og hvornår du forventer at løse det, hvis "
+"du ved det."
+
+msgid "Disproportionate burden"
+msgstr "Uforholdsmæssig byrde"
+
+msgid ""
+"Optional. Anything you will not make accessible because the cost would be out"
+" of proportion, and why. Leave empty if there is nothing."
+msgstr ""
+"Valgfrit. Alt det, du ikke vil gøre tilgængeligt, fordi omkostningen ville "
+"være ude af proportion, og hvorfor. Lad feltet være tomt, hvis der ikke er "
+"noget."
+
+msgid "Outside the scope"
+msgstr "Uden for anvendelsesområdet"
+
+msgid ""
+"Optional. For example content from other companies that you do not control, "
+"such as an embedded map or a booking widget."
+msgstr ""
+"Valgfrit. For eksempel indhold fra andre virksomheder, som du ikke "
+"kontrollerer, såsom et indlejret kort eller en booking-widget."
+
+msgid "Enforcement procedure"
+msgstr "Håndhævelsesprocedure"
+
+msgid ""
+"Optional. Where people can turn if they are not satisfied with your answer: "
+"the authority that supervises accessibility in your country, with its contact"
+" details."
+msgstr ""
+"Valgfrit. Hvor folk kan henvende sig, hvis de ikke er tilfredse med dit svar:"
+" den myndighed, der fører tilsyn med tilgængelighed i dit land, med dens "
+"kontaktoplysninger."
+
+msgid "Save and update the statement page"
+msgstr "Gem og opdater erklæringssiden"
+
+msgid "Save and write the statement page"
+msgstr "Gem og skriv erklæringssiden"
+
+msgid "Save"
+msgstr "Gem"
+
+msgid "Preview"
+msgstr "Forhåndsvisning"
+
+msgid ""
+"This is the text the button writes, in your site’s language, from what is "
+"saved above and the checks as they are now."
+msgstr ""
+"Dette er den tekst, knappen skriver, på dit websteds sprog, ud fra det, der "
+"er gemt ovenfor, og de tjek, som de er nu."
+
+msgid "Fully meets WCAG 2.2 AA"
+msgstr "Opfylder fuldt ud WCAG 2.2 AA"
+
+msgid "Partially meets WCAG 2.2 AA"
+msgstr "Opfylder delvist WCAG 2.2 AA"
+
+msgid "Does not meet WCAG 2.2 AA yet"
+msgstr "Opfylder endnu ikke WCAG 2.2 AA"
+
+msgid ""
+"%1$s wants everyone to be able to use %2$s, including people who use a screen"
+" reader, only a keyboard, magnification or other assistive technology. This "
+"statement describes how accessible the website is today and how to tell us "
+"about a problem."
+msgstr ""
+"%1$s ønsker, at alle skal kunne bruge %2$s, herunder personer, der bruger "
+"skærmlæser, kun tastatur, forstørrelse eller anden hjælpeteknologi. Denne "
+"erklæring beskriver, hvor tilgængeligt webstedet er i dag, og hvordan du "
+"giver os besked om et problem."
+
+msgid ""
+"The website fully meets WCAG 2.2 level AA, the standard that the European "
+"accessibility requirements (EN 301 549) refer to."
+msgstr ""
+"Webstedet opfylder fuldt ud WCAG 2.2 niveau AA, som den europæiske "
+"tilgængelighedslovgivning (EN 301 549) henviser til."
+
+msgid ""
+"The website does not yet meet WCAG 2.2 level AA, the standard that the "
+"European accessibility requirements (EN 301 549) refer to. The main problems "
+"are listed below."
+msgstr ""
+"Webstedet opfylder endnu ikke WCAG 2.2 niveau AA, som den europæiske "
+"tilgængelighedslovgivning (EN 301 549) henviser til. De væsentligste "
+"problemer er सूची?"
+
+msgid ""
+"The website partially meets WCAG 2.2 level AA, the standard that the European"
+" accessibility requirements (EN 301 549) refer to. The parts that do not meet"
+" it yet are listed below."
+msgstr ""
+"Webstedet opfylder delvist WCAG 2.2 niveau AA, som den europæiske "
+"tilgængelighedslovgivning (EN 301 549) henviser til. De dele, der endnu ikke "
+"opfylder kravene, er anført nedenfor."
+
+msgid "%1$s (WCAG %2$s), on %3$s page."
+msgid_plural "%1$s (WCAG %2$s), on %3$s pages."
+msgstr[0] "%1$s (WCAG %2$s), på %3$s side."
+msgstr[1] "%1$s (WCAG %2$s), på %3$s sider."
+
+msgid "Not met yet: %1$s (WCAG %2$s)."
+msgstr "Endnu ikke opfyldt: %1$s (WCAG %2$s)."
+
+msgid ""
+"Some linked documents (PDF and office files) may not be accessible. Ask us "
+"and we will send the content in a form you can use."
+msgstr ""
+"Nogle linkede dokumenter (PDF- og Office-filer) er muligvis ikke "
+"tilgængelige. Kontakt os, så sender vi indholdet i et format, du kan bruge."
+
+msgid "Content that is not accessible"
+msgstr "Indhold, der ikke er tilgængeligt"
+
+msgid "Content outside the scope of the requirements"
+msgstr "Indhold uden for kravenes anvendelsesområde"
+
+msgid "How this statement was prepared"
+msgstr "Sådan blev denne erklæring udarbejdet"
+
+msgid "This statement was prepared on %1$s and last reviewed on %2$s."
+msgstr "Denne erklæring blev udarbejdet den %1$s og sidst gennemgået den %2$s."
+
+msgid "This statement was prepared on %s."
+msgstr "Denne erklæring blev udarbejdet den %s."
+
+msgid "It is based on our own assessment."
+msgstr "Den er baseret på vores egen vurdering."
+
+msgid ""
+"It is based on our own assessment, including an automated check of %1$s "
+"published page on %2$s."
+msgid_plural ""
+"It is based on our own assessment, including an automated check of %1$s "
+"published pages on %2$s."
+msgstr[0] ""
+"Den er baseret på vores egen vurdering, herunder en automatisk kontrol af "
+"%1$s offentliggjorte side på %2$s."
+msgstr[1] ""
+"Den er baseret på vores egen vurdering, herunder en automatisk kontrol af "
+"%1$s offentliggjorte sider på %2$s."
+
+msgid ""
+"A person has also reviewed %1$s of the %2$s requirements that automated "
+"testing cannot check."
+msgstr ""
+"En person har også gennemgået %1$s af de %2$s krav, som automatisk testning "
+"ikke kan kontrollere."
+
+msgid "Feedback and contact"
+msgstr "Feedback og kontakt"
+
+msgid ""
+"If you meet a barrier on the website, or need content in a different format, "
+"please tell us:"
+msgstr ""
+"Hvis du støder på en barriere på webstedet, eller har brug for indhold i et "
+"andet format, så fortæl os det:"
+
+msgid "Email:"
+msgstr "E-mail:"
+
+msgid "Phone:"
+msgstr "Telefon:"
+
+msgid "We aim to reply %s."
+msgstr "Vi bestræber os på at svare %s."
+
+msgid ""
+"The suggested wording is now in the Enforcement procedure field and saved. "
+"Check that it fits your business before you write the page."
+msgstr ""
+"Den foreslåede formulering er nu i feltet Håndhævelsesprocedure og er gemt. "
+"Kontrollér, at den passer til din virksomhed, før du skriver siden."
+
+msgid ""
+"This is a writing aid, not legal advice. It does not decide whether the rules"
+" apply to you or what your statement must contain where you are, and it does "
+"not certify the site. The statement is published under your name, so read it "
+"and correct it before you publish it."
+msgstr ""
+"Dette er en hjælp til at skrive erklæringen, ikke juridisk rådgivning. Den "
+"afgør ikke, om reglerne gælder for dig, eller hvad din erklæring skal "
+"indeholde der, hvor du er, og den certificerer ikke webstedet. Erklæringen "
+"offentliggøres i dit navn, så læs den og ret den, før du offentliggør den."
+
+msgid ""
+"Optional. Where people can turn if they are not satisfied with your answer: "
+"the authority that supervises accessibility in your country, with its contact"
+" details. One paragraph per line; web addresses and email addresses become "
+"links."
+msgstr ""
+"Valgfrit. Hvor folk kan henvende sig, hvis de ikke er tilfredse med dit svar:"
+" den myndighed, der fører tilsyn med tilgængelighed i dit land, med "
+"kontaktoplysninger. Ét afsnit pr. linje; webadresser og e-mailadresser bliver"
+" til links."
+
+msgid "Use the wording for %s"
+msgstr "Brug formuleringen for %s"
+
+msgid ""
+"Checked against the Danish authorities’ own pages in November 2026. It "
+"replaces what is in the field. Danish public bodies are under a different law"
+" and publish their statement through Digitaliseringsstyrelsen’s own solution "
+"(was.digst.dk), not with this page."
+msgstr ""
+"Kontrolleret op mod de danske myndigheders egne sider i november 2026. Den "
+"erstatter det, der står i feltet. Danske offentlige myndigheder er underlagt "
+"en anden lov og offentliggør deres erklæring via Digitaliseringsstyrelsens "
+"egen løsning (was.digst.dk), ikke med denne side."
+
+msgid "Denmark: a business that sells to consumers"
+msgstr "Danmark: en virksomhed, der sælger til forbrugere"
+
+msgid ""
+"If you are not satisfied with our answer, you can send a tip to the Danish "
+"Business Authority (Erhvervsstyrelsen), which supervises the accessibility "
+"requirements for products and services in Denmark:"
+msgstr ""
+"Hvis du ikke er tilfreds med vores svar, kan du sende et tip til "
+"Erhvervsstyrelsen, som fører tilsyn med tilgængelighedskravene til produkter "
+"og tjenester i Danmark:"
+
+msgid ""
+"This rule is hidden on every page: it is still checked, but not reported or "
+"counted."
+msgstr ""
+"Denne regel er skjult på alle sider: den bliver stadig kontrolleret, men ikke"
+" rapporteret eller talt med."
+
+msgid "Report this rule again"
+msgstr "Rapportér denne regel igen"
+
+msgid "Hide this rule on every page"
+msgstr "Skjul denne regel på alle sider"
+
+msgid "Show this again on every page"
+msgstr "Vis denne igen på alle sider"
+
+msgid "Not a problem? Hide it"
+msgstr "Ikke et problem? Skjul den"
+
+msgid "Why (optional, kept with the decision)"
+msgstr "Hvorfor (valgfrit, gemt sammen med beslutningen)"
+
+msgid "Hide on this page"
+msgstr "Skjul på denne side"
+
+msgid "Hide this element on every page"
+msgstr "Skjul dette element på alle sider"
+
+msgid "Hidden on every page by %1$s on %2$s."
+msgstr "Skjult på alle sider af %1$s den %2$s."
+
+msgid "Hidden by %1$s on %2$s."
+msgstr "Skjult af %1$s den %2$s."
+
+msgid "Hidden on every page."
+msgstr "Skjult på alle sider."
+
+msgid "Hidden."
+msgstr "Skjult."
+
+msgid "%1$s Reason: %2$s"
+msgstr "%1$s Årsag: %2$s"
+
+msgid "A site behind a password"
+msgstr "Et websted bag en adgangskode"
+
+msgid ""
+"For a staging site behind basic auth (the browser’s own username and password"
+" box). The scanner sends them only to this site’s own address, never to "
+"another host. Leave empty on a public site."
+msgstr ""
+"Til et staging-websted bag basic auth (browserens egen brugernavn- og "
+"adgangskodeboks). Scanneren sender dem kun til dette websteds egen adresse, "
+"aldrig til en anden vært. Lad feltet være tomt på et offentligt websted."
+
+msgid "Username"
+msgstr "Brugernavn"
+
+msgid "Password"
+msgstr "Adgangskode"
+
+msgid "A password is saved. Leave the field empty to keep it."
+msgstr "En adgangskode er gemt. Lad feltet være tomt for at beholde den."
+
+msgid "Stored in your database and sent with each scan request to this site."
+msgstr ""
+"Gemmes i din database og sendes med hver scanningsanmodning til dette "
+"websted."
+
+msgid "Forget the username and password"
+msgstr "Glem brugernavn og adgangskode"
+
+msgid ""
+"Maintenance mode is different: it answers every visitor with HTTP 503, and "
+"the scan cannot get past it. Switch it off while you scan, or let requests "
+"with the X-Lynbro-Accessibility header through it if your maintenance plugin "
+"allows that."
+msgstr ""
+"Vedligeholdelsestilstand er anderledes: den svarer hver besøgende med HTTP "
+"503, og scanningen kan ikke komme forbi den. Slå den fra, mens du scanner, "
+"eller tillad anmodninger med X-Lynbro-Accessibility-headeren igennem den, "
+"hvis dit vedligeholdelsesplugin tillader det."
+
+msgid ""
+"The page still asks for a password (HTTP 401). Check the username and "
+"password under Settings, “A site behind a password”."
+msgstr ""
+"Siden beder stadig om en adgangskode (HTTP 401). Tjek brugernavn og "
+"adgangskode under Indstillinger, “Et websted bag en adgangskode”."
+
+msgid ""
+"The page asks for a username and password (HTTP 401). If this is a staging "
+"site behind basic auth, enter them under Settings, “A site behind a "
+"password”."
+msgstr ""
+"Siden beder om et brugernavn og en adgangskode (HTTP 401). Hvis dette er et "
+"staging-websted bag basic auth, så angiv dem under Indstillinger, “Et websted"
+" bag en adgangskode”."
+
+msgid ""
+"The site answered HTTP 503, which is what maintenance mode sends. Switch "
+"maintenance mode off while you scan, or let requests with the X-Lynbro-"
+"Accessibility header through it."
+msgstr ""
+"Webstedet svarede HTTP 503, hvilket er det, vedligeholdelsestilstand sender. "
+"Slå vedligeholdelsestilstand fra, mens du scanner, eller tillad anmodninger "
+"med X-Lynbro-Accessibility-headeren igennem den."
+
+msgid ""
+"This page is protected with a password, so the scanner only sees the password"
+" form. It was not checked."
+msgstr ""
+"Denne side er beskyttet med en adgangskode, så scanneren ser kun "
+"adgangskodeformularen. Den blev ikke kontrolleret."
+
+msgid "Checking page %1$s of %2$s: %3$s"
+msgstr "Tjekker side %1$s af %2$s: %3$s"
+
+msgid "Checked so far: %1$s of %2$s."
+msgstr "Indtil nu tjekket: %1$s af %2$s."
+
+msgid "Finished. Pages checked in the browser: %s."
+msgstr "Færdig. Sider tjekket i browseren: %s."
+
+msgid ""
+"Stopped. Pages checked in the browser: %s. Start again to carry on with the "
+"pages not checked yet."
+msgstr ""
+"Stoppet. Sider tjekket i browseren: %s. Start igen for at fortsætte med de "
+"sider, der endnu ikke er tjekket."
+
+msgid ""
+"%1$s contrast, focus and target-size findings recorded; %2$s markup findings "
+"looked up at desktop and phone width."
+msgstr ""
+"%1$s fund om kontrast, fokus og målstørrelse registreret; %2$s markupfund "
+"slået op ved desktop- og telefonbredde."
+
+msgid ""
+"These pages could not be checked: they did not load in time, or the results "
+"could not be saved."
+msgstr ""
+"Disse sider kunne ikke tjekkes: de blev ikke indlæst i tide, eller "
+"resultaterne kunne ikke gemmes."
+
+msgid ""
+"The pages do not load inside this screen, so nothing could be checked. A "
+"security plugin or the server probably sends \"X-Frame-Options: DENY\" or a "
+"Content-Security-Policy \"frame-ancestors\" rule for the whole site. Allowing"
+" the site to frame itself (SAMEORIGIN / 'self') fixes it; until then, use "
+"\"Check in browser\" on each page of the report."
+msgstr ""
+"Siderne indlæses ikke inde i dette skærmbillede, så intet kunne tjekkes. Et "
+"sikkerhedsplugin eller serveren sender sandsynligvis \"X-Frame-Options: "
+"DENY\" eller en Content-Security-Policy \"frame-ancestors\"-regel for hele "
+"sitet. At tillade, at sitet kan indlejre sig selv (SAMEORIGIN / 'self'), "
+"løser det; indtil da kan du bruge \"Tjek i browser\" på hver side i "
+"rapporten."
+
+msgid "Open this page in the report"
+msgstr "Åbn denne side i rapporten"
+
+msgid "Browser check"
+msgstr "Browsertjek"
+
+msgid "Check every page in the browser"
+msgstr "Tjek hver side i browseren"
+
+msgid ""
+"Contrast, a visible focus ring and the size of tap targets come from the "
+"stylesheet, so they are measured in a browser, not read from the markup. This"
+" screen opens each page of the report here, at desktop width (1280 pixels) "
+"and at phone width (390 pixels), measures it and moves on."
+msgstr ""
+"Kontrast, en synlig fokusmarkering og størrelsen på trykflader kommer fra "
+"stilarket, så de måles i en browser og læses ikke fra markuppen. Dette "
+"skærmbillede åbner hver side i rapporten her ved desktopbredde (1280 pixels) "
+"og ved telefonbredde (390 pixels), måler den og går videre."
+
+msgid ""
+"It also looks every markup finding up on the painted page. A finding on an "
+"element that is not on screen at either width when the page loads (a block "
+"the theme hides, a closed menu or pop-up) stops counting, and so does the "
+"phone copy of a block a page builder prints twice, once for desktop and once "
+"for phones. Both stay listed on the page's report with the reason."
+msgstr ""
+"Det slår også hvert markupfund op på den viste side. Et fund på et element, "
+"der ikke er på skærmen ved nogen af bredderne, når siden indlæses (et afsnit "
+"temaet skjuler, en lukket menu eller pop op), tæller ikke, og det samme gør "
+"telefonudgaven af et afsnit, som en page builder udskriver to gange, én gang "
+"til desktop og én gang til telefoner. Begge bliver stående på sidens rapport "
+"med begrundelsen."
+
+msgid ""
+"It runs in this browser tab, a few seconds per page. Keep the tab open and in"
+" front until it says it has finished; a browser slows down tabs it is not "
+"showing."
+msgstr ""
+"Det kører i denne browserfane, et par sekunder per side. Hold fanen åben og "
+"forrest, indtil den siger, at den er færdig; en browser gør faner "
+"langsommere, når den ikke viser dem."
+
+msgid "Checked in the browser so far: %1$s of %2$s scanned pages."
+msgstr "Tjekket i browseren indtil nu: %1$s af %2$s scannede sider."
+
+msgid "Only this page: %s"
+msgstr "Kun denne side: %s"
+
+msgid "Check other pages"
+msgstr "Tjek andre sider"
+
+msgid "Which pages"
+msgstr "Hvilke sider"
+
+msgid "Pages not checked in the browser yet"
+msgstr "Sider, der endnu ikke er tjekket i browseren"
+
+msgid "Every scanned page, the ones checked longest ago first"
+msgstr "Alle scannede sider, de længst siden tjekkede først"
+
+msgid "Show these pages"
+msgstr "Vis disse sider"
+
+msgid ""
+"Every scanned page has been checked in the browser. Choose \"Every scanned "
+"page\" to check them again."
+msgstr ""
+"Hver scannet side er blevet tjekket i browseren. Vælg \"Alle scannede sider\""
+" for at tjekke dem igen."
+
+msgid ""
+"There are no scanned pages to check. Run a scan on the Overview tab first."
+msgstr ""
+"Der er ingen scannede sider at tjekke. Kør først en scanning på fanen "
+"Oversigt."
+
+msgid "Check %s page in the browser"
+msgid_plural "Check %s pages in the browser"
+msgstr[0] "Tjek %s side i browseren"
+msgstr[1] "Tjek %s sider i browseren"
+
+msgid "Desktop, 1280 pixels"
+msgstr "Desktop, 1280 pixels"
+
+msgid "Phone, 390 pixels"
+msgstr "Telefon, 390 pixels"
+
+msgid ""
+"Contrast, focus and target size have been measured on %1$s of %2$s pages."
+msgstr "Kontrast, fokus og målstørrelse er blevet målt på %1$s af %2$s sider."
+
+msgid "Check in the browser, at desktop and phone width"
+msgstr "Tjek i browseren ved desktop- og telefonbredde"
+
+msgid "Open the page with the check running"
+msgstr "Åbn siden med tjekket i gang"
+
+msgid "%s more listed, not counted"
+msgstr "%s flere listet, ikke talt med"
+
+msgid ""
+"Not counted: the browser check found this element off screen when the page "
+"loads, at desktop width and at phone width, so browsers leave it out of what "
+"a screen reader gets. If it is a menu, tab or pop-up that opens, check it "
+"while it is open."
+msgstr ""
+"Ikke talt med: browsertjekket fandt dette element uden for skærmen, da siden "
+"indlæses, ved desktopbredde og ved telefonbredde, så browsere lader det være "
+"ude af det, en skærmlæser får. Hvis det er en menu, fane eller pop op, der "
+"åbnes, så tjek det, mens det er åbent."
+
+msgid ""
+"Not counted: this is the phone copy of a block the page also prints for "
+"desktop, with the same problem. The desktop copy is counted; fixing the block"
+" fixes both."
+msgstr ""
+"Ikke talt med: dette er telefonudgaven af et afsnit, som siden også viser til"
+" desktop, med det samme problem. Desktopudgaven tælles med; når afsnittet "
+"rettes, rettes begge."
+
+msgid "Is %s doing its job?"
+msgstr "Gør %s sit arbejde?"
+
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Du har brugt det i et par uger nu. Hvis det virker for dig, hjælper en kort "
+"anmeldelse på WordPress.org andre med at finde det – ærlige anmeldelser er "
+"velkomne, også de kritiske."
+
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Du har brugt det i et par uger nu. Fortæl os på vores offentlige roadmap, om "
+"det virker for dig – eller om noget mangler. Det er sådan, vi beslutter, hvad"
+" vi bygger næste gang."
+
+msgid "Write a review"
+msgstr "Skriv en anmeldelse"
+
+msgid "(opens in a new tab)"
+msgstr "(åbner i en ny fane)"
+
+msgid "Share feedback"
+msgstr "Giv feedback"
+
+msgid "Maybe later"
+msgstr "Måske senere"
+
+msgid "Don't ask again"
+msgstr "Spørg ikke igen"
+
+msgid "Something not working? Ask for help"
+msgstr "Virker noget ikke? Få hjælp"
+
+msgid "WooCommerce is active"
+msgstr "WooCommerce er aktivt"
+
+msgid "a form plugin is active"
+msgstr "et formular-plugin er aktivt"
+
+msgid "the site is set up for Denmark"
+msgstr "webstedet er sat op til Danmark"
+
+msgid "comments are open"
+msgstr "kommentarer er åbne"
+
+msgid "tracking tags are active"
+msgstr "sporingstags er aktive"
+
+msgid "visitors can create accounts"
+msgstr "besøgende kan oprette konti"
+
+msgid "Suggested because %l."
+msgstr "Foreslået, fordi %l."
+
+msgid "Suggested for this site"
+msgstr "Forslag til dette websted"
+
+msgid "Hide suggestions"
+msgstr "Skjul forslag"
+
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Andre Lynbro-plugins, der passer til det, webstedet bruger. Intet "
+"installeres, medmindre du klikker."
+
+msgid "All Lynbro plugins"
+msgstr "Alle Lynbro-plugins"
+
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent "
+"anywhere."
+msgstr ""
+"Udvalgt ud fra det, webstedet allerede bruger – læst her på webstedet, intet "
+"sendes nogen steder hen."
+
+msgid "Image Optimizer"
+msgstr "Billedoptimering"
+
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Konverter til WebP og AVIF, tilpas store billeder og lazy-load dem – alt på "
+"din egen server."
+
+msgid "AI Studio"
+msgstr "AI Studio"
+
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no "
+"credits in between."
+msgstr ""
+"Skriv og illustrér indlæg med AI på din egen OpenAI-nøgle – til kostpris, "
+"uden mellemliggende credits."
+
+msgid "Analytics"
+msgstr "Analyser"
+
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Selvhostet, cookiefri analyse med funnels. Besøgsdata forlader aldrig din "
+"database."
+
+msgid "Tags"
+msgstr "Tags"
+
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel og mere uden kode – hvert tag venter"
+" på samtykke."
+
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Formularer med gratis og ubegrænset gemte indsendelser, server-side betinget "
+"logik og signerede webhooks."
+
+msgid "Verify"
+msgstr "Verificér"
+
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a "
+"one-time code by e-mail or SMS."
+msgstr ""
+"Fang fejlindtastede e-maildomæner og forkerte telefonnumre, og bekræft dem "
+"med en engangskode via e-mail eller SMS."
+
+msgid "Cache"
+msgstr "Cache"
+
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Pålidelig tømning af nginx FastCGI-cache og Redis objekt-cache, hvor hver "
+"tømning verificeres mod selve cachen."
+
+msgid "Translate"
+msgstr "Oversæt"
+
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Kør dit site på flere sprog med maskinoversættelse på din egen OpenAI-nøgle –"
+" intet målt, intet solgt pr. ord."
+
+msgid "Shield"
+msgstr "Skjold"
+
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes "
+"and the hardening switches every site needs."
+msgstr ""
+"Sikkerheds-headere, HTTPS med HSTS, en lille firewall mod injektionsforsøg og"
+" de hærdningsindstillinger, alle sites har brug for."
+
+msgid "Anti-Spam"
+msgstr "Anti-Spam"
+
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Spamkontrol der kører på din egen server. Ingen konto, intet abonnement, hver"
+" blokering forklares – og en tilbageholdt besked går aldrig tabt."
+
+msgid "Login Guard"
+msgstr "Loginbeskyttelse"
+
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with "
+"three ways back in."
+msgstr ""
+"Flyt wp-login.php, begræns mislykkede logins og tilføj app-baseret to-faktor "
+"– med tre måder at komme ind igen."
+
+msgid "Cookie Consent"
+msgstr "Cookie-samtykke"
+
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject "
+"button and 35 languages."
+msgstr ""
+"Et GDPR- og ePrivacy-banner med Consent Mode v2, en lige så fremtrædende "
+"Afvis-knap og 35 sprog."
+
+msgid "Activity Log"
+msgstr "Aktivitetslog"
+
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Hvem gjorde hvad, hvornår og hvorfra – gemt på din egen server, søgbart, "
+"eksportérbart og slettet efter din tidsplan."
+
+msgid "Data Retention"
+msgstr "Databeholdning"
+
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a "
+"schedule — with a dry run before every deletion."
+msgstr ""
+"Find hvor persondata faktisk ligger i din database, og slet det efter en "
+"tidsplan – med prøvekørsel før hver sletning."
+
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Scan alle sider for WCAG 2.2 AA og ret det, der kan rettes sikkert. Ingen "
+"overlay, ingen sideloft."
+
+msgid "SEO"
+msgstr "SEO"
+
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Letvægts-SEO med gratis LocalBusiness-schema, sitemaps og sociale kort. Intet"
+" sender data hjem."
+
+msgid "SMTP Mailer"
+msgstr "SMTP-mailer"
+
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"WordPress-e-mails via din egen SMTP-server – med e-mail-log, gensend, "
+"backupforbindelse og fejlalarmer."
+
+msgid "Social Feed"
+msgstr "Socialt feed"
+
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr "Et Instagram-feed på dit site uden en Meta-token gemt i WordPress."
+
+msgid "Reviews Cache"
+msgstr "Anmeldelses-cache"
+
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "Vis dine Google-anmeldelser uden at lægge en API-nøgle i WordPress."
+
+msgid "Links"
+msgstr "Links"
+
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Find døde links og håndter viderestillinger på din egen server, med årsagen "
+"til hver afgørelse."
+
+msgid "Danadresse Autofill"
+msgstr "Danadresse Autofuldførelse"
+
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, Gravity,"
+" Fluent, Formidable and EDD."
+msgstr ""
+"Dansk adresse-autofuldførelse og validering til WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable og EDD."
+
+msgid "Soge Lookup"
+msgstr "Soge Lookup"
+
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Slå danske køretøjer (DMR) og virksomheder (CVR) op via nummerplade, "
+"stelnummer eller CVR-nummer."
+
+msgid "CVR Checkout"
+msgstr "CVR Checkout"
+
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES) "
+"validation and an EAN/GLN field."
+msgstr ""
+"Dansk B2B-checkout til WooCommerce: CVR-virksomhedsautoudfyldning, CVR/EU-"
+"moms (VIES) validering og et EAN/GLN-felt."
+
+msgid "Danish Shipping"
+msgstr "Dansk Forsendelse"
+
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Gratis valg af afhentningssted for PostNord og GLS Danmark ved WooCommerce-"
+"checkout samt rene forsendelsesmetoder."
+
+msgid "API Auth"
+msgstr "API-godkendelse"
+
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Tokens til REST API, som du faktisk kan tilbagekalde, med scopes og "
+"log over afvisninger."

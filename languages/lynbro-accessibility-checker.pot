@@ -71,9 +71,9 @@ msgstr ""
 msgid ""
 "The pages do not load inside this screen, so nothing could be checked. A "
 "security plugin or the server probably sends \"X-Frame-Options: DENY\" or a "
-"Content-Security-Policy \"frame-ancestors\" rule for the whole site. "
-"Allowing the site to frame itself (SAMEORIGIN / 'self') fixes it; until "
-"then, use \"Check in browser\" on each page of the report."
+"Content-Security-Policy \"frame-ancestors\" rule for the whole site. Allowing"
+" the site to frame itself (SAMEORIGIN / 'self') fixes it; until then, use "
+"\"Check in browser\" on each page of the report."
 msgstr ""
 
 #: admin/browser-page.php:172 admin/browser-page.php:251 admin/dashboard.php:52
@@ -99,9 +99,9 @@ msgstr ""
 #: admin/browser-page.php:185
 msgid ""
 "Contrast, a visible focus ring and the size of tap targets come from the "
-"stylesheet, so they are measured in a browser, not read from the markup. "
-"This screen opens each page of the report here, at desktop width (1280 "
-"pixels) and at phone width (390 pixels), measures it and moves on."
+"stylesheet, so they are measured in a browser, not read from the markup. This"
+" screen opens each page of the report here, at desktop width (1280 pixels) "
+"and at phone width (390 pixels), measures it and moves on."
 msgstr ""
 
 #: admin/browser-page.php:188
@@ -115,8 +115,8 @@ msgstr ""
 
 #: admin/browser-page.php:191
 msgid ""
-"It runs in this browser tab, a few seconds per page. Keep the tab open and "
-"in front until it says it has finished; a browser slows down tabs it is not "
+"It runs in this browser tab, a few seconds per page. Keep the tab open and in"
+" front until it says it has finished; a browser slows down tabs it is not "
 "showing."
 msgstr ""
 
@@ -264,9 +264,9 @@ msgstr ""
 
 #: admin/dashboard.php:42
 msgid ""
-"Every published page, checked against WCAG 2.2 AA. There is no page limit "
-"and never will be — a scan that stops at twenty pages is a scan that hides "
-"the other four hundred."
+"Every published page, checked against WCAG 2.2 AA. There is no page limit and"
+" never will be — a scan that stops at twenty pages is a scan that hides the "
+"other four hundred."
 msgstr ""
 
 #: admin/dashboard.php:49 admin/statement-page.php:213
@@ -343,11 +343,11 @@ msgstr ""
 
 #: admin/dashboard.php:139
 msgid ""
-"There is no percentage here on purpose. No automated scan can tell you a "
-"site is accessible — automation reaches about a third of WCAG, and anyone "
-"selling you a compliance score is selling you the thing American regulators "
-"have started fining people for. The counts are the counts; the rest is on "
-"the Manual checks tab."
+"There is no percentage here on purpose. No automated scan can tell you a site"
+" is accessible — automation reaches about a third of WCAG, and anyone selling"
+" you a compliance score is selling you the thing American regulators have "
+"started fining people for. The counts are the counts; the rest is on the "
+"Manual checks tab."
 msgstr ""
 
 #: admin/dashboard.php:145
@@ -519,8 +519,8 @@ msgstr ""
 
 #: admin/fixes-page.php:120
 msgid ""
-"Pick something that stands out against your background. An outline nobody "
-"can see is the problem, not the fix."
+"Pick something that stands out against your background. An outline nobody can"
+" see is the problem, not the fix."
 msgstr ""
 
 #: admin/fixes-page.php:128
@@ -536,8 +536,8 @@ msgid ""
 "Heading levels are not on this list, and that is deliberate. Changing an h4 "
 "to an h3 means deciding what the author meant by it, and a plugin that "
 "quietly renumbers your headings has made a decision it cannot explain to you "
-"afterwards. The same goes for writing alt text nobody wrote, and for "
-"guessing at link text. The scan tells you where those are; you make the call."
+"afterwards. The same goes for writing alt text nobody wrote, and for guessing"
+" at link text. The scan tells you where those are; you make the call."
 msgstr ""
 
 #: admin/manual-page.php:34 admin/menu.php:25
@@ -551,8 +551,8 @@ msgstr ""
 #: admin/manual-page.php:40
 msgid ""
 "Automated testing reaches roughly a third of WCAG. Everything below needs "
-"somebody to open the site and look — which is exactly what a tool selling "
-"you a compliance badge is not telling you."
+"somebody to open the site and look — which is exactly what a tool selling you"
+" a compliance badge is not telling you."
 msgstr ""
 
 #: admin/manual-page.php:46
@@ -629,9 +629,9 @@ msgstr ""
 
 #: admin/report-page.php:69
 msgid ""
-"Open a page to see every problem on it, with the element that causes it. "
-"\"Check in browser\" opens the page with the contrast, focus and target-size "
-"measurements running."
+"Open a page to see the problems found on it, with the element that causes "
+"each one. \"Check in browser\" opens the page with the contrast, focus and "
+"target-size measurements running."
 msgstr ""
 
 #: admin/report-page.php:77
@@ -778,8 +778,8 @@ msgstr ""
 #: admin/report-page.php:431
 msgid ""
 "Not counted: this is the phone copy of a block the page also prints for "
-"desktop, with the same problem. The desktop copy is counted; fixing the "
-"block fixes both."
+"desktop, with the same problem. The desktop copy is counted; fixing the block"
+" fixes both."
 msgstr ""
 
 #: admin/report-page.php:446
@@ -909,9 +909,9 @@ msgstr ""
 
 #: admin/settings-page.php:150
 msgid ""
-"These control how much your server does at a time, never how much of the "
-"site is scanned. A scan always covers everything; these only decide how long "
-"it takes."
+"These control how much your server does at a time, never how much of the site"
+" is scanned. A scan always covers everything; these only decide how long it "
+"takes."
 msgstr ""
 
 #: admin/settings-page.php:154
@@ -936,8 +936,8 @@ msgstr ""
 
 #: admin/settings-page.php:177
 msgid ""
-"Of the PHP memory limit. The scan pauses and carries on next tick rather "
-"than dying halfway."
+"Of the PHP memory limit. The scan pauses and carries on next tick rather than"
+" dying halfway."
 msgstr ""
 
 #: admin/settings-page.php:181
@@ -976,9 +976,9 @@ msgstr ""
 
 #: admin/settings-page.php:207
 msgid ""
-"For a staging site behind basic auth (the browser’s own username and "
-"password box). The scanner sends them only to this site’s own address, never "
-"to another host. Leave empty on a public site."
+"For a staging site behind basic auth (the browser’s own username and password"
+" box). The scanner sends them only to this site’s own address, never to "
+"another host. Leave empty on a public site."
 msgstr ""
 
 #: admin/settings-page.php:212
@@ -1019,9 +1019,9 @@ msgstr ""
 
 #: admin/settings-page.php:251
 msgid ""
-"Everything this plugin knows is in your own database, and nothing is sent "
-"anywhere. The export is the whole report as a file you can keep, hand to a "
-"supplier, or send to an assessor."
+"Everything this plugin knows is in your own database; the scan results are "
+"not sent to any outside service. The export is the whole report as a file you"
+" can keep, hand to a supplier, or send to an assessor."
 msgstr ""
 
 #: admin/settings-page.php:255
@@ -1091,10 +1091,10 @@ msgstr ""
 
 #: admin/statement-page.php:138
 msgid ""
-"This is a writing aid, not legal advice. It does not decide whether the "
-"rules apply to you or what your statement must contain where you are, and it "
-"does not certify the site. The statement is published under your name, so "
-"read it and correct it before you publish it."
+"This is a writing aid, not legal advice. It does not decide whether the rules"
+" apply to you or what your statement must contain where you are, and it does "
+"not certify the site. The statement is published under your name, so read it "
+"and correct it before you publish it."
 msgstr ""
 
 #: admin/statement-page.php:145
@@ -1202,8 +1202,8 @@ msgstr ""
 
 #: admin/statement-page.php:262
 msgid ""
-"Optional. Anything you will not make accessible because the cost would be "
-"out of proportion, and why. Leave empty if there is nothing."
+"Optional. Anything you will not make accessible because the cost would be out"
+" of proportion, and why. Leave empty if there is nothing."
 msgstr ""
 
 #: admin/statement-page.php:266
@@ -1223,9 +1223,9 @@ msgstr ""
 #: admin/statement-page.php:276
 msgid ""
 "Optional. Where people can turn if they are not satisfied with your answer: "
-"the authority that supervises accessibility in your country, with its "
-"contact details. One paragraph per line; web addresses and email addresses "
-"become links."
+"the authority that supervises accessibility in your country, with its contact"
+" details. One paragraph per line; web addresses and email addresses become "
+"links."
 msgstr ""
 
 #: admin/statement-page.php:282
@@ -1236,9 +1236,9 @@ msgstr ""
 #: admin/statement-page.php:288
 msgid ""
 "Checked against the Danish authorities’ own pages in November 2026. It "
-"replaces what is in the field. Danish public bodies are under a different "
-"law and publish their statement through Digitaliseringsstyrelsen’s own "
-"solution (was.digst.dk), not with this page."
+"replaces what is in the field. Danish public bodies are under a different law"
+" and publish their statement through Digitaliseringsstyrelsen’s own solution "
+"(was.digst.dk), not with this page."
 msgstr ""
 
 #: admin/statement-page.php:298
@@ -1416,8 +1416,8 @@ msgstr ""
 
 #: includes/fixes.php:38
 msgid ""
-"It never invents alt text. An image with nothing saved in the library is "
-"left alone and stays in the report."
+"It never invents alt text. An image with nothing saved in the library is left"
+" alone and stays in the report."
 msgstr ""
 
 #: includes/fixes.php:42
@@ -1488,8 +1488,8 @@ msgstr ""
 
 #: includes/fixes.php:67
 msgid ""
-"Gives an untitled embed in your content a title naming what it is — "
-"\"YouTube video\", \"Google Maps map\" and so on."
+"Gives an untitled embed in your content a title naming what it is — \"YouTube"
+" video\", \"Google Maps map\" and so on."
 msgstr ""
 
 #: includes/fixes.php:68
@@ -1526,8 +1526,8 @@ msgstr ""
 
 #: includes/fixes.php:80
 msgid ""
-"Runs in the browser, because by the time WordPress knows the theme skipped "
-"it the tag has already been sent."
+"Runs in the browser, because by the time WordPress knows the theme skipped it"
+" the tag has already been sent."
 msgstr ""
 
 #: includes/fixes.php:84
@@ -1849,8 +1849,8 @@ msgstr ""
 
 #: includes/lynbro-core/lynbro-core.php:548
 msgid ""
-"Danish address autocomplete and validation for WooCommerce, WPForms, "
-"Gravity, Fluent, Formidable and EDD."
+"Danish address autocomplete and validation for WooCommerce, WPForms, Gravity,"
+" Fluent, Formidable and EDD."
 msgstr ""
 
 #: includes/lynbro-core/lynbro-core.php:551
@@ -1955,8 +1955,8 @@ msgstr ""
 #: includes/lynbro-core/lynbro-core.php:838
 msgid ""
 "Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
-"free cores — no credits, no paywalls on the essentials, your data on your "
-"own site. Made in Denmark."
+"free cores — no credits, no paywalls on the essentials, your data on your own"
+" site. Made in Denmark."
 msgstr ""
 
 #: includes/lynbro-core/lynbro-core.php:840
@@ -1969,8 +1969,8 @@ msgstr ""
 
 #: includes/lynbro-core/lynbro-core.php:843
 msgid ""
-"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
-"nothing is sent from your site."
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — nothing"
+" is sent from your site."
 msgstr ""
 
 #: includes/lynbro-core/lynbro-core.php:869
@@ -2109,8 +2109,8 @@ msgstr ""
 #: includes/manual.php:40
 msgid ""
 "Open each video and read the captions along with the audio. Automatic "
-"captions are usually wrong about names, prices and Danish place names — "
-"which is exactly the part that matters."
+"captions are usually wrong about names, prices and Danish place names — which"
+" is exactly the part that matters."
 msgstr ""
 
 #: includes/manual.php:45
@@ -2130,8 +2130,8 @@ msgstr ""
 
 #: includes/manual.php:52
 msgid ""
-"Turn off the site stylesheet, or read the page in reader mode. If the "
-"sidebar arrives in the middle of an article, the source order is wrong."
+"Turn off the site stylesheet, or read the page in reader mode. If the sidebar"
+" arrives in the middle of an article, the source order is wrong."
 msgstr ""
 
 #: includes/manual.php:57
@@ -2282,8 +2282,8 @@ msgstr ""
 
 #: includes/manual.php:142
 msgid ""
-"New in WCAG 2.2. A password field must allow pasting, and a CAPTCHA that "
-"asks people to recognise objects or transcribe text fails this outright."
+"New in WCAG 2.2. A password field must allow pasting, and a CAPTCHA that asks"
+" people to recognise objects or transcribe text fails this outright."
 msgstr ""
 
 #: includes/manual.php:244
@@ -2379,8 +2379,8 @@ msgstr ""
 
 #: includes/rules.php:78
 msgid ""
-"Screen reader users jump straight to the main content instead of listening "
-"to the menu on every page. With no <main> there is nothing to jump to."
+"Screen reader users jump straight to the main content instead of listening to"
+" the menu on every page. With no <main> there is nothing to jump to."
 msgstr ""
 
 #: includes/rules.php:79
@@ -2402,8 +2402,8 @@ msgstr ""
 
 #: includes/rules.php:88
 msgid ""
-"Add a link to the main content as the first focusable element on the page, "
-"or switch on the skip link fix."
+"Add a link to the main content as the first focusable element on the page, or"
+" switch on the skip link fix."
 msgstr ""
 
 #: includes/rules.php:97
@@ -2507,14 +2507,14 @@ msgstr ""
 
 #: includes/rules.php:154
 msgid ""
-"Alt text is read out in one uninterrupted breath. Past roughly 150 "
-"characters people stop being able to hold it."
+"Alt text is read out in one uninterrupted breath. Past roughly 150 characters"
+" people stop being able to hold it."
 msgstr ""
 
 #: includes/rules.php:155
 msgid ""
-"Shorten the alt text to the essentials and put the detail in the page text "
-"or a caption, where everyone can read it."
+"Shorten the alt text to the essentials and put the detail in the page text or"
+" a caption, where everyone can read it."
 msgstr ""
 
 #: includes/rules.php:162
@@ -2539,8 +2539,8 @@ msgstr ""
 
 #: includes/rules.php:172
 msgid ""
-"An <input type=\"image\"> is a button. Without alt text nobody using a "
-"screen reader knows what pressing it does."
+"An <input type=\"image\"> is a button. Without alt text nobody using a screen"
+" reader knows what pressing it does."
 msgstr ""
 
 #: includes/rules.php:173
@@ -2631,11 +2631,11 @@ msgstr ""
 
 #: includes/rules.php:233
 msgid ""
-"A new tab moves the keyboard focus somewhere else and breaks the back "
-"button. Sighted people notice; screen reader users often do not. This is a "
-"level AAA criterion, so it is not required for the AA conformance the "
-"European Accessibility Act works to — it is here because it is cheap to fix "
-"and people notice."
+"A new tab moves the keyboard focus somewhere else and breaks the back button."
+" Sighted people notice; screen reader users often do not. This is a level AAA"
+" criterion, so it is not required for the AA conformance the European "
+"Accessibility Act works to — it is here because it is cheap to fix and people"
+" notice."
 msgstr ""
 
 #: includes/rules.php:234
@@ -2651,8 +2651,8 @@ msgstr ""
 #: includes/rules.php:246
 msgid ""
 "A PDF or Office file linked from the page is part of its content, and the "
-"same rules apply to it. Scanned or untagged PDFs have no headings, no "
-"reading order and no text a screen reader can find."
+"same rules apply to it. Scanned or untagged PDFs have no headings, no reading"
+" order and no text a screen reader can find."
 msgstr ""
 
 #: includes/rules.php:247
@@ -2668,14 +2668,14 @@ msgstr ""
 
 #: includes/rules.php:255
 msgid ""
-"A button announced only as \"button\" gives no reason to press it — and it "
-"is usually the one that submits the form."
+"A button announced only as \"button\" gives no reason to press it — and it is"
+" usually the one that submits the form."
 msgstr ""
 
 #: includes/rules.php:256
 msgid ""
-"Put text in the button, or give it an aria-label. For <input "
-"type=\"submit\"> use the value attribute."
+"Put text in the button, or give it an aria-label. For <input type=\"submit\">"
+" use the value attribute."
 msgstr ""
 
 #: includes/rules.php:263
@@ -2684,8 +2684,8 @@ msgstr ""
 
 #: includes/rules.php:264
 msgid ""
-"Without href an anchor is not focusable. Anyone who cannot use a mouse "
-"cannot reach it at all."
+"Without href an anchor is not focusable. Anyone who cannot use a mouse cannot"
+" reach it at all."
 msgstr ""
 
 #: includes/rules.php:265
@@ -2716,8 +2716,8 @@ msgstr ""
 
 #: includes/rules.php:284
 msgid ""
-"The placeholder disappears the moment someone starts typing, so anyone who "
-"is interrupted has lost the question. It is also usually too faint to read."
+"The placeholder disappears the moment someone starts typing, so anyone who is"
+" interrupted has lost the question. It is also usually too faint to read."
 msgstr ""
 
 #: includes/rules.php:285
@@ -2732,8 +2732,8 @@ msgstr ""
 
 #: includes/rules.php:293
 msgid ""
-"The label looks right on screen and is connected to nothing. Clicking it "
-"does not focus the field, and screen readers do not pair them."
+"The label looks right on screen and is connected to nothing. Clicking it does"
+" not focus the field, and screen readers do not pair them."
 msgstr ""
 
 #: includes/rules.php:294
@@ -2833,9 +2833,9 @@ msgstr ""
 
 #: includes/rules.php:352
 msgid ""
-"Add a <track kind=\"captions\"> to the video, or captions in the platform "
-"you host it on. Only you can confirm the captions are correct — automatic "
-"ones usually are not."
+"Add a <track kind=\"captions\"> to the video, or captions in the platform you"
+" host it on. Only you can confirm the captions are correct — automatic ones "
+"usually are not."
 msgstr ""
 
 #: includes/rules.php:359
@@ -2844,8 +2844,8 @@ msgstr ""
 
 #: includes/rules.php:360
 msgid ""
-"Spoken audio with no written version excludes anyone who cannot hear it — "
-"and anyone in an open-plan office."
+"Spoken audio with no written version excludes anyone who cannot hear it — and"
+" anyone in an open-plan office."
 msgstr ""
 
 #: includes/rules.php:361
@@ -2945,8 +2945,8 @@ msgstr ""
 
 #: includes/rules.php:419
 msgid ""
-"Darken the text or lighten the background until the ratio is at least 4.5:1 "
-"— or 3:1 for text at 24px, or 19px bold."
+"Darken the text or lighten the background until the ratio is at least 4.5:1 —"
+" or 3:1 for text at 24px, or 19px bold."
 msgstr ""
 
 #: includes/rules.php:428
@@ -2956,8 +2956,8 @@ msgstr ""
 #: includes/rules.php:429
 msgid ""
 "This one is measured with the colours the browser actually painted, "
-"stylesheet and all. Below 4.5:1 a large share of your visitors over fifty "
-"are straining to read it."
+"stylesheet and all. Below 4.5:1 a large share of your visitors over fifty are"
+" straining to read it."
 msgstr ""
 
 #: includes/rules.php:430
@@ -3078,8 +3078,8 @@ msgstr ""
 
 #: includes/scanner.php:213
 msgid ""
-"This server has no DOM extension for PHP, so pages cannot be parsed. Ask "
-"your host to enable ext-dom."
+"This server has no DOM extension for PHP, so pages cannot be parsed. Ask your"
+" host to enable ext-dom."
 msgstr ""
 
 #: includes/scanner.php:214
@@ -3093,8 +3093,8 @@ msgstr ""
 
 #: includes/scanner.php:238
 msgid ""
-"This page is protected with a password, so the scanner only sees the "
-"password form. It was not checked."
+"This page is protected with a password, so the scanner only sees the password"
+" form. It was not checked."
 msgstr ""
 
 #: includes/scanner.php:244
@@ -3136,10 +3136,10 @@ msgstr ""
 #: includes/statement.php:344
 #, php-format
 msgid ""
-"%1$s wants everyone to be able to use %2$s, including people who use a "
-"screen reader, only a keyboard, magnification or other assistive technology. "
-"This statement describes how accessible the website is today and how to tell "
-"us about a problem."
+"%1$s wants everyone to be able to use %2$s, including people who use a screen"
+" reader, only a keyboard, magnification or other assistive technology. This "
+"statement describes how accessible the website is today and how to tell us "
+"about a problem."
 msgstr ""
 
 #: includes/statement.php:355
@@ -3157,9 +3157,9 @@ msgstr ""
 
 #: includes/statement.php:361
 msgid ""
-"The website partially meets WCAG 2.2 level AA, the standard that the "
-"European accessibility requirements (EN 301 549) refer to. The parts that do "
-"not meet it yet are listed below."
+"The website partially meets WCAG 2.2 level AA, the standard that the European"
+" accessibility requirements (EN 301 549) refer to. The parts that do not meet"
+" it yet are listed below."
 msgstr ""
 
 #: includes/statement.php:372
@@ -3259,7 +3259,11 @@ msgstr ""
 
 #. Description of the plugin
 #: lynbro-accessibility-checker.php
-msgid "Scan your whole site against WCAG 2.2 AA, see every problem with the element that causes it and how to fix it, and switch on the fixes that can be made safely. No overlay, no account, no page limit."
+msgid ""
+"Scan your whole site against the WCAG 2.2 AA criteria software can test, see "
+"each problem found with the element that causes it and how to fix it, and "
+"switch on the fixes that can be made safely. No overlay, no account, no page "
+"limit."
 msgstr ""
 
 #. Author of the plugin

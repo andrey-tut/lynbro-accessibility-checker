@@ -66,7 +66,7 @@ function lynbro_a11y_render_report_overview() {
 				<p><?php esc_html_e( 'Nothing has been scanned yet. Start a scan on the Overview tab.', 'lynbro-accessibility-checker' ); ?></p>
 			<?php else : ?>
 				<p class="desc">
-					<?php esc_html_e( 'Open a page to see every problem on it, with the element that causes it. "Check in browser" opens the page with the contrast, focus and target-size measurements running.', 'lynbro-accessibility-checker' ); ?>
+					<?php esc_html_e( 'Open a page to see the problems found on it, with the element that causes each one. "Check in browser" opens the page with the contrast, focus and target-size measurements running.', 'lynbro-accessibility-checker' ); ?>
 				</p>
 				<?php $coverage = lynbro_a11y_browser_coverage(); ?>
 				<?php if ( $coverage['checked'] < $coverage['total'] ) : ?>

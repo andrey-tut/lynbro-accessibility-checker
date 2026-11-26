@@ -2,8 +2,8 @@
 /**
  * Plugin Name:       Lynbro Accessibility Checker
  * Plugin URI:        https://plugins.lynbro.dk/lynbro-accessibility-checker
- * Description:       Scan your whole site against WCAG 2.2 AA, see every problem with the element that causes it and how to fix it, and switch on the fixes that can be made safely. No overlay, no account, no page limit.
- * Version:           0.2.2
+ * Description:       Scan your whole site against the WCAG 2.2 AA criteria software can test, see each problem found with the element that causes it and how to fix it, and switch on the fixes that can be made safely. No overlay, no account, no page limit.
+ * Version:           0.2.3
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            Lynbro
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LYNBRO_A11Y_VERSION', '0.2.2' );
+define( 'LYNBRO_A11Y_VERSION', '0.2.3' );
 define( 'LYNBRO_A11Y_FILE', __FILE__ );
 define( 'LYNBRO_A11Y_DIR', plugin_dir_path( __FILE__ ) );
 define( 'LYNBRO_A11Y_URL', plugin_dir_url( __FILE__ ) );

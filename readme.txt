@@ -4,7 +4,7 @@ Tags: accessibility, wcag, a11y, eaa, accessibility checker
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.2.2
+Stable tag: 0.2.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,16 +12,24 @@ Scan your whole site against WCAG 2.2 AA, see the element causing each problem a
 
 == Description ==
 
-Lynbro Accessibility Checker checks every published page on your site against WCAG 2.2
-level AA, shows you each problem with the exact element that causes it, explains
-why it matters to a real person and tells you how to put it right. Then it lets
-you switch on the handful of corrections that can be made safely without
-guessing at what you meant.
+Lynbro Accessibility Checker checks every published page on your site against the
+WCAG 2.2 level AA criteria that software can test, shows you each problem it finds
+with the exact element that causes it, explains why it matters to a real person and
+tells you how to put it right. Then it lets you switch on the handful of
+corrections that can be made safely without guessing at what you meant.
 
-Everything runs on your own server. There is no account, no API key, nothing is
-sent anywhere, and there is no page limit — the whole-site scan and the
-site-wide report are free, for every page you have, for as long as you have the
-plugin.
+Automated checks cover only part of WCAG — roughly a third. The rest needs a
+person, so the plugin gives you those criteria as a checklist instead of
+pretending a clean scan means an accessible site (see "The half no scanner can
+do" below).
+
+The scan runs on your own server. There is no account, no API key and no page
+limit, and your pages, the findings and your visitors' data are not sent to any
+outside service — the whole-site scan and the site-wide report are free, for
+every page you have, for as long as you have the plugin. The only request that
+leaves your site is an optional one to the WordPress.org plugin directory when an
+administrator opens Lynbro → Our plugins; it is described under External
+Services.
 
 Source code and issue tracker on GitHub:
 https://github.com/andrey-tut/lynbro-accessibility-checker
@@ -279,8 +287,10 @@ page, for ever.
 
 == External Services ==
 
-This plugin's own features contact no external service. Nothing about your site, your content
-or your visitors is sent anywhere.
+The scanner, the report, the fixes, the checklist and the statement contact no
+external service: your content, the findings and your visitors' data stay on your
+site. The one outside request — to WordPress.org, from the shared "Our plugins"
+screen — is described below.
 
 To read a page, the scanner asks your own site for that page over HTTP, the same
 way a visitor's browser would. That request goes to your own domain and nowhere
@@ -308,6 +318,9 @@ screen makes.
 
 == Changelog ==
 
+= 0.2.3 =
+* Readme and screens: the description says plainly that the scan covers the WCAG criteria software can test (the rest is the manual checklist), and that the one request leaving the site is the optional WordPress.org directory lookup on Lynbro → Our plugins.
+
 = 0.2.2 =
 * Readme: External Services now names the one WordPress.org request the shared "Our plugins" screen makes — what is sent, when, and the WordPress.org terms and privacy policy.
 * The plugin names and descriptions on "Our plugins" and in the suggestions are translatable.
@@ -315,7 +328,7 @@ screen makes.
 
 = 0.2.1 =
 * Shared Lynbro admin 1.1.0: after two weeks of use and a first success (for example settings saved), this plugin's own screen asks once, politely and without stars, whether it is doing its job. Answers are per user: "Maybe later" or "Don't ask again", and only one Lynbro plugin asks in any 30 days. A finished scan now counts as that first success.
-* A small "Suggested for this site" block under the plugin's main screen lists Lynbro plugins that fit what the site already uses (WooCommerce, forms, a Danish setup …), with the reason. It can be hidden; nothing installs on its own and nothing is sent anywhere.
+* A small "Suggested for this site" block under the plugin's main screen lists Lynbro plugins that fit what the site already uses (WooCommerce, forms, a Danish setup …), with the reason. It can be hidden; nothing installs on its own, and the suggestions are worked out on your own site.
 * Tab labels on Lynbro screens meet WCAG AA contrast.
 * Lynbro admin screens now read the plugin's bundled translations (languages/) when WordPress has no language pack for it, so a Danish admin sees Danish instead of English.
 
@@ -345,6 +358,10 @@ screen makes.
 * First release.
 
 == Upgrade Notice ==
+
+= 0.2.3 =
+
+Clearer description of what the automated scan covers and what leaves your site. No change in behaviour.
 
 = 0.2.0 =
 

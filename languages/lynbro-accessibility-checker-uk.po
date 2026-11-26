@@ -1,0 +1,3612 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the lynbro-accessibility 0.1.0 package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# AUTO-GENERATED AI DRAFT. Legal/consent wording should be reviewed by a native speaker / legal counsel before relying on it.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: lynbro-accessibility 0.1.0\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-09-11 00:19+0200\n"
+"PO-Revision-Date: 2026-06-03 00:00+0000\n"
+"Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: admin/ajax.php:23
+msgid "You do not have permission to do that."
+msgstr "У вас немає дозволу на це."
+
+#: admin/ajax.php:71 admin/ajax.php:98 admin/dashboard.php:21
+#: admin/export.php:25 admin/fixes-page.php:22 admin/manual-page.php:20
+#: admin/report-page.php:22 admin/settings-page.php:21
+#: includes/lynbro-core/lynbro-core.php:566
+#: includes/lynbro-core/lynbro-core.php:846
+#: includes/lynbro-core/lynbro-core.php:872
+msgid "Insufficient permissions."
+msgstr "Недостатньо прав."
+
+#: admin/dashboard.php:31 admin/menu.php:49 admin/menu.php:65
+msgid "Accessibility"
+msgstr "Доступність"
+
+#: admin/dashboard.php:35
+msgid ""
+"PHP on this server does not have the DOM extension, so pages cannot be "
+"parsed. Ask your host to enable ext-dom — it is part of a standard PHP build."
+msgstr ""
+"На цьому сервері в PHP не встановлено розширення DOM, тому сторінки не можна "
+"проаналізувати. Попросіть свого хостинг-провайдера увімкнути ext-dom — це "
+"частина стандартної збірки PHP."
+
+#: admin/dashboard.php:40
+msgid "Scan"
+msgstr "Сканувати"
+
+#: admin/dashboard.php:42
+msgid ""
+"Every published page, checked against WCAG 2.2 AA. There is no page limit and"
+" never will be — a scan that stops at twenty pages is a scan that hides the "
+"other four hundred."
+msgstr ""
+"Кожна опублікована сторінка, перевірена на відповідність WCAG 2.2 AA. Немає "
+"ліміту на кількість сторінок і ніколи не буде — сканування, що зупиняється на"
+" двадцятій сторінці, — це сканування, яке приховує решту чотирьохсот."
+
+#: admin/dashboard.php:49
+msgid "Scan the site"
+msgstr "Сканувати сайт"
+
+#: admin/dashboard.php:52
+msgid "Stop"
+msgstr "Зупинити"
+
+#: admin/dashboard.php:61
+msgid "Scan progress"
+msgstr "Хід сканування"
+
+#: admin/dashboard.php:70 admin/menu.php:162
+#, php-format
+msgid "Scanned %1$s of %2$s pages."
+msgstr "Відскановано %1$s із %2$s сторінок."
+
+#: admin/dashboard.php:77
+#, php-format
+msgid "%s page has been scanned."
+msgid_plural "%s pages have been scanned."
+msgstr[0] "Відскановано %s сторінку."
+msgstr[1] "Відскановано %s сторінок."
+msgstr[2] "Відскановано %s сторінок."
+
+#: admin/dashboard.php:81
+msgid "Nothing has been scanned yet."
+msgstr "Поки що нічого не скановано."
+
+#: admin/dashboard.php:93
+msgid "What the scan found"
+msgstr "Що знайшло сканування"
+
+#: admin/dashboard.php:97 admin/report-page.php:77
+msgid "Failures"
+msgstr "Помилки"
+
+#: admin/dashboard.php:98
+msgid "Provable from the markup"
+msgstr "Явно видно з розмітки"
+
+#: admin/dashboard.php:102
+msgid "Likely failures"
+msgstr "Ймовірні помилки"
+
+#: admin/dashboard.php:103
+msgid "Worth your eyes on"
+msgstr "На що варто звернути увагу"
+
+#: admin/dashboard.php:107
+msgid "Need a person"
+msgstr "Потрібна людина"
+
+#: admin/dashboard.php:108
+msgid "A machine cannot settle these"
+msgstr "Автоматично це не визначити"
+
+#: admin/dashboard.php:112
+msgid "Pages with no findings"
+msgstr "Сторінок без знахідок"
+
+#: admin/dashboard.php:117
+#, php-format
+msgid "of %s scanned"
+msgstr "з %s перевірених"
+
+#: admin/dashboard.php:126
+msgid ""
+"There is no percentage here on purpose. No automated scan can tell you a site"
+" is accessible — automation reaches about a third of WCAG, and anyone selling"
+" you a compliance score is selling you the thing American regulators have "
+"started fining people for. The counts are the counts; the rest is on the "
+"Manual checks tab."
+msgstr ""
+"Тут навмисно немає відсотка. Жодне автоматичне сканування не може сказати, що"
+" сайт є доступним — автоматизація охоплює приблизно третину WCAG, а будь-хто,"
+" хто продає вам показник відповідності, продає саме те, за що американські "
+"регулятори вже почали штрафувати. Лічильники — це лічильники; решта — на "
+"вкладці «Ручні перевірки»."
+
+#: admin/dashboard.php:132
+msgid "Start here"
+msgstr "Почніть тут"
+
+#: admin/dashboard.php:133
+msgid ""
+"The same fault repeated across many pages is usually one line in a theme "
+"template. These are ordered by how much they cost you."
+msgstr ""
+"Одна й та сама помилка, повторена на багатьох сторінках, зазвичай означає "
+"один рядок у шаблоні теми. Їх відсортовано за тим, наскільки дорого вони вам "
+"коштують."
+
+#: admin/dashboard.php:136
+msgid "Issues grouped by rule, worst first"
+msgstr "Проблеми згруповано за правилами, найгірші спочатку"
+
+#: admin/dashboard.php:139 admin/export.php:71
+msgid "Problem"
+msgstr "Проблема"
+
+#: admin/dashboard.php:140 admin/export.php:68
+msgid "Severity"
+msgstr "Критичність"
+
+#: admin/dashboard.php:141 admin/export.php:69
+msgid "WCAG"
+msgstr "WCAG"
+
+#: admin/dashboard.php:142
+msgid "Times"
+msgstr "Разів"
+
+#: admin/dashboard.php:143 admin/report-page.php:63
+msgid "Pages"
+msgstr "Сторінки"
+
+#: admin/dashboard.php:161 admin/report-page.php:303
+#, php-format
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+#: admin/dashboard.php:178
+msgid "What the scan cannot see"
+msgstr "Що сканування не бачить"
+
+#: admin/dashboard.php:183
+#, php-format
+msgid ""
+"Eighteen things need a person to look at them. You have answered %1$s of "
+"%2$s."
+msgstr ""
+"Вісімнадцять речей потребують, щоб на них подивилася людина. Ви відповіли на "
+"%1$s із %2$s."
+
+#: admin/dashboard.php:191
+msgid "Go through the manual checks"
+msgstr "Перейдіть до ручних перевірок"
+
+#: admin/dashboard.php:197
+msgid "The European Accessibility Act, honestly"
+msgstr "Європейський акт про доступність, якщо чесно"
+
+#: admin/dashboard.php:199
+msgid ""
+"The Act has applied since 28 June 2025. In Denmark, Erhvervsstyrelsen "
+"supervises it. But microenterprises — under 10 people and turnover at or "
+"below 2 million euro — are exempt for services, so a great many small sites "
+"are not obliged to do any of this."
+msgstr ""
+"Акт діє з 28 червня 2025 року. У Данії його контролює Erhvervsstyrelsen. Але "
+"мікропідприємства — до 10 працівників і з оборотом не більше 2 мільйонів євро"
+" — звільнені для послуг, тож дуже багато малих сайтів не зобов’язані робити "
+"все це."
+
+#: admin/dashboard.php:202
+msgid ""
+"We would rather tell you that than sell you a scan you did not need. If you "
+"are over that line, the report and the manual checks are what an assessment "
+"looks like; if you are under it, everything here still makes your site work "
+"for more people, which was always the better reason."
+msgstr ""
+"Ми воліли б сказати вам це, аніж продати сканування, яке вам не потрібне. "
+"Якщо ви понад цю межу, звіт і ручні перевірки — це і є оцінювання; якщо ви "
+"нижче, усе тут і так робить ваш сайт зручнішим для більшої кількості людей, а"
+" це завжди була краща причина."
+
+#: admin/export.php:45
+msgid ""
+"Automated testing covers roughly a third of WCAG. The manual checks recorded "
+"alongside this report are the rest."
+msgstr ""
+"Автоматизоване тестування покриває приблизно третину WCAG. Ручні перевірки, "
+"зафіксовані разом із цим звітом, — це решта."
+
+#: admin/export.php:66 admin/report-page.php:76 admin/report-page.php:241
+msgid "Page"
+msgstr "Сторінка"
+
+#: admin/export.php:67
+msgid "Address"
+msgstr "Адреса"
+
+#: admin/export.php:70
+msgid "Level"
+msgstr "Рівень"
+
+#: admin/export.php:72 admin/report-page.php:243
+msgid "Detail"
+msgstr "Деталі"
+
+#: admin/export.php:73 admin/report-page.php:242
+msgid "Element"
+msgstr "Елемент"
+
+#: admin/export.php:74
+msgid "Markup"
+msgstr "Розмітка"
+
+#: admin/export.php:75 admin/report-page.php:230
+msgid "How to fix it"
+msgstr "Як це виправити"
+
+#: admin/export.php:76
+msgid "First seen"
+msgstr "Вперше виявлено"
+
+#: admin/fixes-page.php:37 admin/menu.php:23
+msgid "Fixes"
+msgstr "Виправлення"
+
+#: admin/fixes-page.php:41
+msgid "What these do"
+msgstr "Що це робить"
+
+#: admin/fixes-page.php:43
+msgid ""
+"Every fix here is off until you switch it on, and switching it off puts "
+"things back exactly as they were. Nothing edits your posts, your theme or "
+"your database — the changes happen as the page is built and stop the moment "
+"you say so."
+msgstr ""
+"Кожне виправлення тут вимкнене, доки ви його не увімкнете, а вимкнення "
+"повертає все точно так, як було. Нічого не змінює ваші записи, тему чи базу "
+"даних — зміни відбуваються під час побудови сторінки й припиняються в ту саму"
+" мить, коли ви цього захочете."
+
+#: admin/fixes-page.php:46
+msgid ""
+"This is not an accessibility overlay. There is no widget, no toolbar and no "
+"script sent to your visitors that claims to make the site compliant. These "
+"are ordinary corrections to your own markup, and each one only addresses the "
+"specific fault named next to it."
+msgstr ""
+"Це не накладка доступності. Тут немає віджета, панелі інструментів чи "
+"скрипта, який надсилається вашим відвідувачам і нібито робить сайт "
+"відповідним вимогам. Це звичайні виправлення вашої розмітки, і кожне з них "
+"стосується лише конкретної помилки, вказаної поруч."
+
+#: admin/fixes-page.php:54
+msgid "Available fixes"
+msgstr "Доступні виправлення"
+
+#: admin/fixes-page.php:85
+#, php-format
+msgid "Your last scan found %s of these."
+msgid_plural "Your last scan found %s of these."
+msgstr[0] "Ваш останній скан знайшов %s таких."
+msgstr[1] "Ваш останній скан знайшов %s таких."
+msgstr[2] "Ваш останній скан знайшов %s таких."
+
+#: admin/fixes-page.php:91
+msgid ""
+"Your last scan found none of these, so this fix has nothing to do right now."
+msgstr ""
+"Ваш останній скан не знайшов жодного такого елемента, тож зараз цьому "
+"виправленню нічого робити."
+
+#: admin/fixes-page.php:98
+msgid "Id of your content area"
+msgstr "ID вашої області контенту"
+
+#: admin/fixes-page.php:106
+msgid ""
+"Without the # — most themes use \"main\" or \"content\". The skip link needs "
+"this to point at something; if it points at nothing, it is worse than not "
+"having one."
+msgstr ""
+"Без # — більшість тем використовують \"main\" або \"content\". Посилання для "
+"пропуску має вказувати на щось; якщо воно вказує в нікуди, це гірше, ніж не "
+"мати його зовсім."
+
+#: admin/fixes-page.php:113
+msgid "Outline colour"
+msgstr "Колір контуру"
+
+#: admin/fixes-page.php:120
+msgid ""
+"Pick something that stands out against your background. An outline nobody can"
+" see is the problem, not the fix."
+msgstr ""
+"Оберіть щось, що добре вирізняється на тлі. Контур, якого ніхто не бачить, — "
+"це проблема, а не виправлення."
+
+#: admin/fixes-page.php:128
+msgid "Save fixes"
+msgstr "Зберегти виправлення"
+
+#: admin/fixes-page.php:134
+msgid "What we will not do for you"
+msgstr "Що ми не будемо робити за вас"
+
+#: admin/fixes-page.php:136
+msgid ""
+"Heading levels are not on this list, and that is deliberate. Changing an h4 "
+"to an h3 means deciding what the author meant by it, and a plugin that "
+"quietly renumbers your headings has made a decision it cannot explain to you "
+"afterwards. The same goes for writing alt text nobody wrote, and for guessing"
+" at link text. The scan tells you where those are; you make the call."
+msgstr ""
+"Рівні заголовків у цьому списку відсутні, і це свідомо. Змінити h4 на h3 "
+"означає вирішувати, що мав на увазі автор, а плагін, який непомітно "
+"перенумеровує заголовки, вже прийняв рішення, яке потім не зможе вам "
+"пояснити. Те саме стосується написання alt-тексту, якого ніхто не писав, і "
+"вгадування тексту посилань. Скан покаже, де вони є; рішення приймаєте ви."
+
+#: admin/manual-page.php:34 admin/menu.php:24
+msgid "Manual checks"
+msgstr "Ручні перевірки"
+
+#: admin/manual-page.php:38
+msgid "The half a scanner cannot do"
+msgstr "Те, чого сканер наполовину не може зробити"
+
+#: admin/manual-page.php:40
+msgid ""
+"Automated testing reaches roughly a third of WCAG. Everything below needs "
+"somebody to open the site and look — which is exactly what a tool selling you"
+" a compliance badge is not telling you."
+msgstr ""
+"Автоматизоване тестування охоплює приблизно третину WCAG. Усе, що нижче, "
+"потребує, щоб хтось відкрив сайт і подивився — саме про це вам не говорить "
+"інструмент, який продає значок відповідності."
+
+#: admin/manual-page.php:46
+#, php-format
+msgid "Answered %1$s of %2$s. Problems recorded: %3$s."
+msgstr "Відповіли на %1$s із %2$s. Зафіксовано проблем: %3$s."
+
+#: admin/manual-page.php:69 admin/report-page.php:324
+#, php-format
+msgid "WCAG %1$s (%2$s)"
+msgstr "WCAG %1$s (%2$s)"
+
+#: admin/manual-page.php:94
+msgid "What you found"
+msgstr "Що ви знайшли"
+
+#: admin/manual-page.php:107
+#, php-format
+msgid "Answered %1$s by %2$s."
+msgstr "Відповіли на %1$s через %2$s."
+
+#: admin/manual-page.php:109
+msgid "someone since removed"
+msgstr "хтось уже видалив"
+
+#: admin/manual-page.php:119
+msgid "Save answers"
+msgstr "Зберегти відповіді"
+
+#: admin/menu.php:21
+msgid "Overview"
+msgstr "Огляд"
+
+#: admin/menu.php:22 admin/report-page.php:60 admin/report-page.php:141
+#: admin/report-page.php:201 lynbro-accessibility.php:159
+msgid "Report"
+msgstr "Звіт"
+
+#: admin/menu.php:25 admin/settings-page.php:46
+msgid "Settings"
+msgstr "Налаштування"
+
+#: admin/menu.php:84
+msgid "Accessibility sections"
+msgstr "Розділи доступності"
+
+#: admin/menu.php:157
+msgid "Starting…"
+msgstr "Запуск…"
+
+#: admin/menu.php:158
+msgid "Stopped."
+msgstr "Зупинено."
+
+#: admin/menu.php:159
+msgid "Finished. Reload to see the report."
+msgstr "Готово. Перезавантажте, щоб переглянути звіт."
+
+#: admin/menu.php:160
+msgid "The scan could not continue. Reload the page to see where it got to."
+msgstr ""
+"Скан не вдалося продовжити. Перезавантажте сторінку, щоб побачити, на чому "
+"він зупинився."
+
+#: admin/menu.php:186
+msgid "Saved."
+msgstr "Збережено."
+
+#: admin/report-page.php:66
+msgid "Nothing has been scanned yet. Start a scan on the Overview tab."
+msgstr "Ще нічого не проскановано. Запустіть сканування на вкладці Огляд."
+
+#: admin/report-page.php:69
+msgid ""
+"Open a page to see the problems found on it, with the element that causes "
+"each one. \"Check in browser\" opens the page with the contrast, focus and "
+"target-size measurements running."
+msgstr ""
+"Відкрийте сторінку, щоб побачити знайдені на ній проблеми з елементом, що "
+"спричиняє кожну. «Перевірити в браузері» відкриває сторінку з увімкненими "
+"вимірюваннями контрасту, фокуса й розміру цілей."
+
+#: admin/report-page.php:73
+msgid "Scanned pages, worst first"
+msgstr "Проскановані сторінки, від найгірших"
+
+#: admin/report-page.php:78
+msgid "Likely"
+msgstr "Ймовірно"
+
+#: admin/report-page.php:79
+msgid "To review"
+msgstr "На перевірку"
+
+#: admin/report-page.php:80
+msgid "Last scanned"
+msgstr "Останнє сканування"
+
+#: admin/report-page.php:81
+msgid "Actions"
+msgstr "Дії"
+
+#: admin/report-page.php:104
+msgid "never"
+msgstr "ніколи"
+
+#: admin/report-page.php:110
+msgid "Check in browser"
+msgstr "Перевірити в браузері"
+
+#: admin/report-page.php:111 admin/report-page.php:157
+#: admin/report-page.php:165 includes/fixes.php:385
+msgid "(opens in a new window)"
+msgstr "(відкривається в новому вікні)"
+
+#: admin/report-page.php:135
+msgid "That page is not in the report."
+msgstr "Цієї сторінки немає у звіті."
+
+#: admin/report-page.php:145 admin/report-page.php:205
+msgid "← All pages"
+msgstr "← Усі сторінки"
+
+#: admin/report-page.php:156
+msgid "Open this page"
+msgstr "Відкрити цю сторінку"
+
+#: admin/report-page.php:164
+msgid "Check contrast and focus in the browser"
+msgstr "Перевірити контраст і фокус у браузері"
+
+#: admin/report-page.php:171
+msgid ""
+"Contrast, focus visibility and target size are not in this page's markup — "
+"they are the result of its stylesheet. Nothing below covers them until you "
+"run the browser check."
+msgstr ""
+"Контраст, видимість фокусу та розмір цілі не відображаються в розмітці цієї "
+"сторінки — це результат її таблиці стилів. Нижче це не враховується, доки ви "
+"не запустите перевірку в браузері."
+
+#: admin/report-page.php:176
+msgid ""
+"Nothing was found in the markup of this page. That is not the same as \"this "
+"page is accessible\" — see the Manual checks tab."
+msgstr ""
+"У розмітці цієї сторінки нічого не знайдено. Це не те саме, що «ця сторінка "
+"доступна» — див. вкладку «Ручні перевірки»."
+
+#: admin/report-page.php:218
+#, php-format
+msgid "WCAG 2.2 success criterion %1$s, level %2$s"
+msgstr "Критерій успіху WCAG 2.2 %1$s, рівень %2$s"
+
+#: admin/report-page.php:227
+msgid "Why this matters"
+msgstr "Чому це важливо"
+
+#: admin/report-page.php:234
+msgid "This one is not on your site right now."
+msgstr "Цього зараз немає на вашому сайті."
+
+#: admin/report-page.php:236
+msgid "Where it is"
+msgstr "Де це є"
+
+#: admin/report-page.php:238
+msgid "Every place this rule fires"
+msgstr "Усі місця, де спрацьовує це правило"
+
+#: admin/report-page.php:265 admin/report-page.php:389
+msgid "Previous"
+msgstr "Попередня"
+
+#: admin/report-page.php:270 admin/report-page.php:407
+msgid "Next"
+msgstr "Наступна"
+
+#: admin/report-page.php:339
+msgid "Where:"
+msgstr "Де:"
+
+#: admin/report-page.php:359
+msgid "Show this again"
+msgstr "Показати ще раз"
+
+#: admin/report-page.php:360
+msgid "Not a problem here — hide it"
+msgstr "Тут не проблема — приховати це"
+
+#: admin/report-page.php:397
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr "Сторінка %1$s з %2$s"
+
+#: admin/settings-page.php:53
+msgid "What gets scanned"
+msgstr "Що сканується"
+
+#: admin/settings-page.php:58
+msgid "Post types"
+msgstr "Типи записів"
+
+#: admin/settings-page.php:63
+msgid ""
+"One per line. Leave empty to scan every public post type, which is what most "
+"sites want."
+msgstr ""
+"По одному в рядку. Залиште порожнім, щоб сканувати всі публічні типи записів "
+"— саме це потрібно більшості сайтів."
+
+#: admin/settings-page.php:68
+msgid "Also include"
+msgstr "Також включити"
+
+#: admin/settings-page.php:71
+msgid "Other pages to include in the scan"
+msgstr "Інші сторінки для включення в сканування"
+
+#: admin/settings-page.php:74
+msgid "The front page"
+msgstr "Головну сторінку"
+
+#: admin/settings-page.php:78
+msgid "Category and tag pages"
+msgstr "Сторінки категорій і тегів"
+
+#: admin/settings-page.php:82
+msgid "Post type archives"
+msgstr "Архіви типів записів"
+
+#: admin/settings-page.php:89
+msgid "Extra addresses"
+msgstr "Додаткові адреси"
+
+#: admin/settings-page.php:93
+msgid ""
+"One full address per line, for pages WordPress does not list — a shop "
+"checkout, say."
+msgstr ""
+"По одній повній адресі в рядку для сторінок, які WordPress не перелічує — "
+"наприклад, сторінка оформлення замовлення в магазині."
+
+#: admin/settings-page.php:98
+msgid "Leave out"
+msgstr "Виключити"
+
+#: admin/settings-page.php:102
+msgid ""
+"One per line. Plain text matched anywhere in the address; * is allowed. No "
+"regular expressions — a mistyped one would silently empty the whole scan."
+msgstr ""
+"По одному в рядку. Звичайний текст, що збігається будь-де в адресі; * "
+"дозволено. Без регулярних виразів — помилково введений вираз може непомітно "
+"очистити весь скан."
+
+#: admin/settings-page.php:107
+msgid "Rules to stop reporting"
+msgstr "Правила, які не показувати у звіті"
+
+#: admin/settings-page.php:112
+msgid ""
+"One rule id per line. The scan still looks for them — this only hides them "
+"from the report, so putting one back shows the issues that were there all "
+"along without a rescan."
+msgstr ""
+"По одному id правила в рядку. Сканування все одно шукає їх — це лише приховує"
+" їх зі звіту, тож якщо повернути одне з них назад, ви побачите проблеми, які "
+"були там весь час, без повторного сканування."
+
+#: admin/settings-page.php:115
+msgid "The rule ids"
+msgstr "ID правил"
+
+#: admin/settings-page.php:129
+msgid "How hard the scan works"
+msgstr "Наскільки інтенсивно працює сканування"
+
+#: admin/settings-page.php:130
+msgid ""
+"These control how much your server does at a time, never how much of the site"
+" is scanned. A scan always covers everything; these only decide how long it "
+"takes."
+msgstr ""
+"Ці налаштування визначають, скільки ваш сервер робить за раз, але не те, "
+"скільки сайту сканується. Сканування завжди охоплює все; вони лише вирішують,"
+" скільки часу це займе."
+
+#: admin/settings-page.php:134
+msgid "Pages per tick"
+msgstr "Сторінок за такт"
+
+#: admin/settings-page.php:137
+msgid "Lower on a small shared host, higher on a server that can take it."
+msgstr ""
+"Менше на невеликому спільному хостингу, більше на сервері, який це витримає."
+
+#: admin/settings-page.php:141
+msgid "Seconds per tick"
+msgstr "Секунд за такт"
+
+#: admin/settings-page.php:147
+msgid "Seconds to wait for a page"
+msgstr "Секунд чекати на сторінку"
+
+#: admin/settings-page.php:153
+msgid "Pause at this much memory"
+msgstr "Пауза при такому обсязі пам’яті"
+
+#: admin/settings-page.php:157
+msgid ""
+"Of the PHP memory limit. The scan pauses and carries on next tick rather than"
+" dying halfway."
+msgstr ""
+"Від ліміту пам’яті PHP. Сканування призупиняється і продовжується на "
+"наступному такті, а не завершується посередині."
+
+#: admin/settings-page.php:161
+msgid "Scan on a schedule"
+msgstr "Запускати сканування за розкладом"
+
+#: admin/settings-page.php:164
+msgid "Only when I ask"
+msgstr "Лише коли я попрошу"
+
+#: admin/settings-page.php:165
+msgid "Every day"
+msgstr "Щодня"
+
+#: admin/settings-page.php:166
+msgid "Every week"
+msgstr "Щотижня"
+
+#: admin/settings-page.php:175
+msgid "Save settings"
+msgstr "Зберегти налаштування"
+
+#: admin/settings-page.php:180
+msgid "Your data"
+msgstr "Ваші дані"
+
+#: admin/settings-page.php:182
+msgid ""
+"Everything this plugin knows is in your own database; the scan results are "
+"not sent to any outside service. The export is the whole report as a file you"
+" can keep, hand to a supplier, or send to an assessor."
+msgstr ""
+"Усе, що знає цей плагін, зберігається у вашій власній базі даних; результати "
+"перевірки не надсилаються жодному зовнішньому сервісу. Експорт — це весь звіт"
+" у файлі, який можна зберегти, передати підряднику або надіслати експерту."
+
+#: admin/settings-page.php:186
+msgid "Export the report (CSV)"
+msgstr "Експортувати звіт (CSV)"
+
+#: admin/settings-page.php:189
+msgid "Export the report (JSON)"
+msgstr "Експортувати звіт (JSON)"
+
+#: admin/settings-page.php:193
+msgid "Delete every scan result? The settings are kept."
+msgstr "Видалити всі результати сканування? Налаштування буде збережено."
+
+#: admin/settings-page.php:196
+msgid "Delete all scan results"
+msgstr "Видалити всі результати сканування"
+
+#: includes/checks.php:137
+msgid "No lang attribute on the html element."
+msgstr "Немає атрибута lang у елемента html."
+
+#: includes/checks.php:138
+#, php-format
+msgid "lang=\"%s\" is not a language tag."
+msgstr "lang=\"%s\" не є мовним тегом."
+
+#: includes/checks.php:145
+msgid "The viewport says user-scalable=no."
+msgstr "Viewport вказує user-scalable=no."
+
+#: includes/checks.php:152
+#, php-format
+msgid "The viewport caps zoom at %s."
+msgstr "Viewport обмежує масштабування до %s."
+
+#: includes/checks.php:225
+#, php-format
+msgid "An h%d with no text."
+msgstr "h%d без тексту."
+
+#: includes/checks.php:239
+#, php-format
+msgid "h%1$d is followed by h%2$d."
+msgstr "За h%1$d іде h%2$d."
+
+#: includes/checks.php:257
+#, php-format
+msgid "%d first-level heading on this page."
+msgid_plural "%d first-level headings on this page."
+msgstr[0] "%d заголовок першого рівня на цій сторінці."
+msgstr[1] "%d заголовки першого рівня на цій сторінці."
+msgstr[2] "%d заголовки першого рівня на цій сторінці."
+
+#: includes/checks.php:291
+msgid "The image is the only content of the link, and has no alt attribute."
+msgstr "Зображення — єдиний вміст посилання, і в нього немає атрибута alt."
+
+#: includes/checks.php:302
+msgid "The image is the only content of the link, and its alt text is empty."
+msgstr "Зображення — єдиний вміст посилання, і його alt-текст порожній."
+
+#: includes/checks.php:311
+#, php-format
+msgid "The alt text is \"%s\"."
+msgstr "Alt-текст: \"%s\"."
+
+#: includes/checks.php:321
+#, php-format
+msgid "The alt text is %d characters long."
+msgstr "Alt-текст має %d символів."
+
+#: includes/checks.php:469
+#, php-format
+msgid "Image: %s"
+msgstr "Зображення: %s"
+
+#: includes/checks.php:506
+#, php-format
+msgid "The link points at %s."
+msgstr "Посилання веде на %s."
+
+#: includes/checks.php:515 includes/checks.php:521 includes/checks.php:526
+#, php-format
+msgid "The link reads \"%s\"."
+msgstr "Текст посилання: \"%s\"."
+
+#: includes/checks.php:630
+#, php-format
+msgid "The only hint is the placeholder \"%s\"."
+msgstr "Єдина підказка — заповнювач \"%s\"."
+
+#: includes/checks.php:646
+#, php-format
+msgid "This field asks for something autocomplete=\"%s\" would fill in."
+msgstr "Це поле очікує те, що заповнив би autocomplete=\"%s\"."
+
+#: includes/checks.php:659
+#, php-format
+msgid "The label points at id \"%s\", which is not on the page."
+msgstr "Мітка вказує на id \"%s\", якого немає на сторінці."
+
+#: includes/checks.php:671
+#, php-format
+msgid "id=\"%1$s\" is on %2$d elements."
+msgstr "id=\"%1$s\" є на %2$d елементах."
+
+#: includes/checks.php:692
+#, php-format
+msgid "Field name=\"%s\"."
+msgstr "Поле name=\"%s\"."
+
+#: includes/checks.php:695
+#, php-format
+msgid "An input of type \"%s\"."
+msgstr "Поле типу \"%s\"."
+
+#: includes/checks.php:778
+#, php-format
+msgid "A table with %d rows and no th cells."
+msgstr "Таблиця з %d рядками без клітинок th."
+
+#: includes/checks.php:837
+#, php-format
+msgid "%d audio player on this page."
+msgid_plural "%d audio players on this page."
+msgstr[0] "%d аудіоплеєр на цій сторінці."
+msgstr[1] "%d аудіоплеєри на цій сторінці."
+msgstr[2] "%d аудіоплеєри на цій сторінці."
+
+#: includes/checks.php:864
+#, php-format
+msgid "The frame loads from %s."
+msgstr "Фрейм завантажується з %s."
+
+#: includes/checks.php:900
+#, php-format
+msgid "%1$s points at \"%2$s\", which is not on the page."
+msgstr "%1$s вказує на \"%2$s\", якого немає на сторінці."
+
+#: includes/checks.php:925
+#, php-format
+msgid "A <%s> inside aria-hidden=\"true\" can still be tabbed to."
+msgstr "Усередині aria-hidden=\"true\" на <%s> все ще можна перейти табуляцією."
+
+#: includes/checks.php:938
+#, php-format
+msgid "role=\"%s\" is not an ARIA role."
+msgstr "role=\"%s\" не є ARIA-роллю."
+
+#: includes/checks.php:951
+#, php-format
+msgid "tabindex=\"%s\"."
+msgstr "tabindex=\"%s\"."
+
+#: includes/checks.php:1000
+#, php-format
+msgid "A <%s> element."
+msgstr "Елемент <%s>."
+
+#: includes/checks.php:1038
+#, php-format
+msgid "Contrast is %1$s:1 where %2$s:1 is needed (%3$s on %4$s)."
+msgstr "Контрастність %1$s:1, тоді як потрібна %2$s:1 (%3$s на %4$s)."
+
+#: includes/fixes.php:36
+msgid "Fill in missing alt text from the Media Library"
+msgstr "Заповнювати відсутній alt-текст із Медіатеки"
+
+#: includes/fixes.php:37
+msgid ""
+"When an image in your content has no alt attribute but the same file has alt "
+"text saved in the Media Library, that text is used."
+msgstr ""
+"Коли зображення у вашому вмісті не має атрибута alt, але для того самого "
+"файла в Медіатеці збережено alt-текст, використовується саме цей текст."
+
+#: includes/fixes.php:38
+msgid ""
+"It never invents alt text. An image with nothing saved in the library is left"
+" alone and stays in the report."
+msgstr ""
+"Він ніколи не вигадує alt-текст. Зображення без збереженого в медіатеці "
+"тексту залишається без змін і лишається у звіті."
+
+#: includes/fixes.php:42
+msgid "Add a skip link"
+msgstr "Додати посилання для пропуску"
+
+#: includes/fixes.php:43
+msgid ""
+"Puts a \"Skip to content\" link at the very start of the page. It is "
+"invisible until it is focused, exactly as WordPress does it in the admin."
+msgstr ""
+"Додає посилання \"Перейти до вмісту\" на самому початку сторінки. Воно "
+"невидиме, доки не отримає фокус, саме так, як WordPress робить це в адмінці."
+
+#: includes/fixes.php:44
+msgid ""
+"It needs something to skip to. Set the id of your content area below — most "
+"themes use \"main\" or \"content\"."
+msgstr ""
+"Йому потрібна ціль для пропуску. Вкажіть нижче id вашої області вмісту — "
+"більшість тем використовують \"main\" або \"content\"."
+
+#: includes/fixes.php:48
+msgid "Show where the keyboard is"
+msgstr "Показувати, де знаходиться клавіатура"
+
+#: includes/fixes.php:49
+msgid ""
+"Draws a visible outline around whatever has keyboard focus, for themes that "
+"remove the browser default."
+msgstr ""
+"Малює видиму рамку навколо всього, що має фокус клавіатури, для тем, які "
+"прибирають стандартну рамку браузера."
+
+#: includes/fixes.php:50
+msgid ""
+"Uses :focus-visible, so the outline appears for keyboard users and not on "
+"every mouse click."
+msgstr ""
+"Використовує :focus-visible, тому рамка з’являється для користувачів "
+"клавіатури, а не при кожному кліку мишею."
+
+#: includes/fixes.php:54
+msgid "Underline links inside your text"
+msgstr "Підкреслювати посилання у вашому тексті"
+
+#: includes/fixes.php:55
+msgid ""
+"Underlines links in post and page content, so colour is not the only thing "
+"marking them."
+msgstr ""
+"Підкреслює посилання у вмісті записів і сторінок, щоб колір не був єдиною "
+"ознакою."
+
+#: includes/fixes.php:56
+msgid ""
+"Only links inside the content area. Menus, buttons and image links are left "
+"alone."
+msgstr ""
+"Лише посилання в області вмісту. Меню, кнопки та посилання на зображення не "
+"чіпаються."
+
+#: includes/fixes.php:60
+msgid "Say when a link opens a new window"
+msgstr "Повідомляти, коли посилання відкриває нове вікно"
+
+#: includes/fixes.php:61
+msgid ""
+"Adds \"(opens in a new window)\" to links in your content that open a new "
+"tab. Screen readers announce it; nothing changes on screen."
+msgstr ""
+"Додає \"(відкривається в новому вікні)\" до посилань у вашому вмісті, які "
+"відкривають нову вкладку. Читачі екрана це озвучать; на екрані нічого не "
+"змінюється."
+
+#: includes/fixes.php:62
+msgid "A link that already says so in its text is left alone."
+msgstr "Посилання, яке вже містить це у своєму тексті, не змінюється."
+
+#: includes/fixes.php:66
+msgid "Name embedded frames"
+msgstr "Називати вбудовані фрейми"
+
+#: includes/fixes.php:67
+msgid ""
+"Gives an untitled embed in your content a title naming what it is — \"YouTube"
+" video\", \"Google Maps map\" and so on."
+msgstr ""
+"Надає безіменному вбудованому елементу у вашому вмісті назву, що описує його "
+"— \"відео YouTube\", \"карта Google Maps\" тощо."
+
+#: includes/fixes.php:68
+msgid ""
+"A generic name is better than none, and worse than one you write yourself. "
+"Frames it does not recognise keep no title and stay in the report."
+msgstr ""
+"Загальна назва краща, ніж жодної, але гірша за ту, яку ви напишете самі. "
+"Фрейми, які він не розпізнає, залишаються без назви і лишаються у звіті."
+
+#: includes/fixes.php:72
+msgid "Label the WordPress search and comment fields"
+msgstr "Додавати підписи до полів пошуку та коментарів WordPress"
+
+#: includes/fixes.php:73
+msgid ""
+"Adds proper labels to the search field and the comment form fields when your "
+"theme ships them without."
+msgstr ""
+"Додає належні підписи до поля пошуку та полів форми коментарів, коли ваша "
+"тема постачає їх без них."
+
+#: includes/fixes.php:74
+msgid ""
+"Only touches the forms WordPress itself renders. Fields from a form plugin "
+"are that plugin's to fix."
+msgstr ""
+"Торкається лише форм, які рендерить сам WordPress. Поля з плагіна форм — це "
+"проблема того плагіна."
+
+#: includes/fixes.php:78
+msgid "Set the page language when the theme forgets"
+msgstr "Встановлювати мову сторінки, коли тема забуває це зробити"
+
+#: includes/fixes.php:79
+msgid ""
+"Adds the site language and text direction to the html element if they are "
+"missing."
+msgstr "Додає мову сайту та напрямок тексту до елемента html, якщо їх немає."
+
+#: includes/fixes.php:80
+msgid ""
+"Runs in the browser, because by the time WordPress knows the theme skipped it"
+" the tag has already been sent."
+msgstr ""
+"Працює в браузері, бо до того часу, як WordPress дізнається, що тема це "
+"пропустила, тег уже надіслано."
+
+#: includes/fixes.php:84
+msgid "Let people zoom on a phone"
+msgstr "Дозволити людям масштабувати на телефоні"
+
+#: includes/fixes.php:85
+msgid ""
+"Removes user-scalable=no and any maximum-scale below 2 from the viewport tag."
+msgstr ""
+"Видаляє user-scalable=no та будь-який maximum-scale нижче 2 із метатега "
+"viewport."
+
+#: includes/fixes.php:86
+msgid ""
+"Some themes set this on purpose to stop a layout shifting. If yours does, "
+"check the layout after switching this on."
+msgstr ""
+"Деякі теми роблять це навмисно, щоб не допустити зсуву макета. Якщо у вас "
+"так, перевірте макет після ввімкнення цієї опції."
+
+#: includes/fixes.php:90
+msgid "Undo forced tab order"
+msgstr "Скасувати примусовий порядок табуляції"
+
+#: includes/fixes.php:91
+msgid ""
+"Turns tabindex=\"1\" and higher into tabindex=\"0\", so the keyboard follows "
+"the page instead of jumping."
+msgstr ""
+"Перетворює tabindex=\"1\" і вище на tabindex=\"0\", щоб клавіатура рухалась "
+"сторінкою, а не стрибала."
+
+#: includes/fixes.php:92
+msgid ""
+"The element stays focusable — it just stops queue-jumping the whole page."
+msgstr ""
+"Елемент лишається доступним для фокусу — він просто перестає перескакувати "
+"через усю сторінку."
+
+#: includes/fixes.php:231
+msgid "Skip to content"
+msgstr "Перейти до вмісту"
+
+#: includes/fixes.php:439 includes/fixes.php:440 includes/fixes.php:441
+msgid "YouTube video"
+msgstr "Відео YouTube"
+
+#: includes/fixes.php:442
+msgid "Vimeo video"
+msgstr "Відео Vimeo"
+
+#: includes/fixes.php:443 includes/fixes.php:444
+msgid "Google Maps map"
+msgstr "Карта Google Maps"
+
+#: includes/fixes.php:445
+msgid "OpenStreetMap map"
+msgstr "Карта OpenStreetMap"
+
+#: includes/fixes.php:446
+msgid "Spotify player"
+msgstr "Плеєр Spotify"
+
+#: includes/fixes.php:447
+msgid "SoundCloud player"
+msgstr "Плеєр SoundCloud"
+
+#: includes/fixes.php:448
+msgid "Facebook post"
+msgstr "Публікація Facebook"
+
+#: includes/fixes.php:449
+msgid "Instagram post"
+msgstr "Публікація Instagram"
+
+#: includes/fixes.php:450
+msgid "Dailymotion video"
+msgstr "Відео Dailymotion"
+
+#: includes/fixes.php:502
+msgid "Search"
+msgstr "Пошук"
+
+#: includes/fixes.php:536
+msgid "Comment"
+msgstr "Коментар"
+
+#: includes/live.php:96
+msgid "Measuring contrast, focus and target sizes…"
+msgstr "Вимірюємо контраст, фокус і розміри цілей…"
+
+#: includes/live.php:97
+msgid "Done. The results are on the report."
+msgstr "Готово. Результати є у звіті."
+
+#: includes/live.php:98
+msgid "The results could not be saved. Reload the page to try again."
+msgstr ""
+"Не вдалося зберегти результати. Перезавантажте сторінку, щоб спробувати ще "
+"раз."
+
+#: includes/live.php:99
+msgid "Open the report"
+msgstr "Відкрити звіт"
+
+#: includes/live.php:100
+msgid "Lynbro Accessibility — live check"
+msgstr "Lynbro Accessibility — live check"
+
+#: includes/live.php:101
+msgid "Close"
+msgstr "Закрити"
+
+#: includes/live.php:152
+msgid "That is not a URL."
+msgstr "Це не URL-адреса."
+
+#: includes/live.php:160
+msgid "That page is not on this site."
+msgstr "Ця сторінка не на цьому сайті."
+
+#: includes/live.php:165
+msgid "That page could not be recorded."
+msgstr "Цю сторінку не вдалося записати."
+
+#: includes/lynbro-core/lynbro-core.php:260
+#: includes/lynbro-core/lynbro-core.php:261
+msgid "Our plugins"
+msgstr "Наші плагіни"
+
+#: includes/lynbro-core/lynbro-core.php:577
+msgid "Lynbro plugins"
+msgstr "Плагіни Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:578
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no "
+"credits, your data stays on your site."
+msgstr ""
+"Щедрі WordPress-плагіни з пріоритетом приватності — створено в Данії. "
+"Безкоштовні ядра, без кредитів, ваші дані залишаються на вашому сайті."
+
+#: includes/lynbro-core/lynbro-core.php:583
+msgid "More from Lynbro"
+msgstr "Ще від Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:584
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Інша частина набору. Те, що вже є на цьому сайті, позначено; нічого не "
+"встановлюється без вашого запиту."
+
+#: includes/lynbro-core/lynbro-core.php:607
+msgid "Active"
+msgstr "Активний"
+
+#: includes/lynbro-core/lynbro-core.php:609
+msgid "Installed"
+msgstr "Встановлено"
+
+#: includes/lynbro-core/lynbro-core.php:611
+msgid "On WordPress.org"
+msgstr "На WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:613
+msgid "Coming soon"
+msgstr "Скоро буде"
+
+#: includes/lynbro-core/lynbro-core.php:620
+msgid "Activate"
+msgstr "Активувати"
+
+#: includes/lynbro-core/lynbro-core.php:622
+msgid "Install now"
+msgstr "Встановити зараз"
+
+#: includes/lynbro-core/lynbro-core.php:625
+msgid "View on WordPress.org"
+msgstr "Переглянути на WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:627
+msgid "Learn more"
+msgstr "Дізнатися більше"
+
+#: includes/lynbro-core/lynbro-core.php:636
+msgid "About Lynbro"
+msgstr "Про Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:637
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your own"
+" site. Made in Denmark."
+msgstr ""
+"Lynbro створює справді безкоштовні WordPress-плагіни з пріоритетом "
+"приватності та щедрим безкоштовним функціоналом — без кредитів, без платних "
+"обмежень для основного, ваші дані на вашому власному сайті. Зроблено в Данії."
+
+#: includes/lynbro-core/lynbro-core.php:639
+msgid "Visit Lynbro"
+msgstr "Відвідати Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:640
+msgid "Suggest a feature or report a bug"
+msgstr "Запропонувати функцію або повідомити про помилку"
+
+#: includes/lynbro-core/lynbro-core.php:642
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — nothing"
+" is sent from your site."
+msgstr ""
+"Зворотний зв’язок відкриває нашу публічну дорожню карту на plugins.lynbro.dk "
+"у новій вкладці — нічого не надсилається з вашого сайту."
+
+#: includes/lynbro-core/lynbro-core.php:668
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on "
+"this site)."
+msgstr ""
+"Спільні компоненти Lynbro v%1$s, надано %2$s (найновіша з %3$d версій на "
+"цьому сайті)."
+
+#: includes/lynbro-core/lynbro-core.php:733
+msgid "Tools"
+msgstr "Інструменти"
+
+#: includes/lynbro-core/lynbro-core.php:734
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Експортуйте налаштування цього плагіна як JSON-резервну копію або скиньте їх "
+"до типових. 100% локально — нічого не залишає ваш сайт."
+
+#: includes/lynbro-core/lynbro-core.php:740
+msgid "Export settings (JSON)"
+msgstr "Експорт налаштувань (JSON)"
+
+#: includes/lynbro-core/lynbro-core.php:742
+msgid "Reset all settings to defaults?"
+msgstr "Скинути всі налаштування до типових?"
+
+#: includes/lynbro-core/lynbro-core.php:746
+msgid "Reset to defaults"
+msgstr "Скинути до типових"
+
+#: includes/manual.php:39
+msgid "Videos have captions, and the captions are right"
+msgstr "Відео мають субтитри, і вони коректні"
+
+#: includes/manual.php:40
+msgid ""
+"Open each video and read the captions along with the audio. Automatic "
+"captions are usually wrong about names, prices and Danish place names — which"
+" is exactly the part that matters."
+msgstr ""
+"Відкрийте кожне відео й читайте субтитри разом з аудіо. Автоматичні субтитри "
+"зазвичай помиляються в іменах, цінах і данських назвах місцевостей — а це "
+"саме те, що має значення."
+
+#: includes/manual.php:45
+msgid "Anything shown but not said in a video is described"
+msgstr "Усе, що показано, але не сказано у відео, описано"
+
+#: includes/manual.php:46
+msgid ""
+"Listen to the video without looking at it. If something important only "
+"appears on screen — a phone number, a form being filled in — it needs "
+"describing."
+msgstr ""
+"Прослухайте відео, не дивлячись на нього. Якщо щось важливе з’являється лише "
+"на екрані — номер телефону, заповнення форми — це потрібно описати."
+
+#: includes/manual.php:51
+msgid "The reading order matches the visual order"
+msgstr "Порядок читання відповідає візуальному порядку"
+
+#: includes/manual.php:52
+msgid ""
+"Turn off the site stylesheet, or read the page in reader mode. If the sidebar"
+" arrives in the middle of an article, the source order is wrong."
+msgstr ""
+"Вимкніть таблицю стилів сайту або прочитайте сторінку в режимі читання. Якщо "
+"бічна панель з’являється посеред статті, порядок у вихідному коді "
+"неправильний."
+
+#: includes/manual.php:57
+msgid "Text is text, not a picture of text"
+msgstr "Текст — це текст, а не зображення тексту"
+
+#: includes/manual.php:58
+msgid ""
+"Look for banners, price lists and opening hours saved as images. They do not "
+"enlarge, do not translate and cannot be read aloud."
+msgstr ""
+"Шукайте банери, прайси та години роботи, збережені як зображення. Вони не "
+"збільшуються, не перекладаються і їх не можна озвучити."
+
+#: includes/manual.php:63
+msgid "The page works at 320 pixels wide and at 400% zoom"
+msgstr "Сторінка працює на ширині 320 пікселів і при масштабі 400%"
+
+#: includes/manual.php:64
+msgid ""
+"Zoom the browser to 400% on a desktop. Nothing should need to be scrolled "
+"sideways to be read."
+msgstr ""
+"Збільшіть масштаб браузера до 400% на комп’ютері. Для читання не має бути "
+"потреби прокручувати вбік."
+
+#: includes/manual.php:69
+msgid ""
+"Tooltips and dropdowns can be dismissed and stay open long enough to use"
+msgstr ""
+"Спливаючі підказки та випадаючі списки можна закрити, і вони залишаються "
+"відкритими достатньо довго, щоб ними скористатися"
+
+#: includes/manual.php:70
+msgid ""
+"Hover over a menu that opens a submenu. Escape should close it, and moving "
+"the mouse onto the submenu should not make it vanish."
+msgstr ""
+"Наведіть курсор на меню, яке відкриває підменю. Esc має його закривати, а "
+"наведення миші на підменю не повинно змушувати його зникати."
+
+#: includes/manual.php:75
+msgid "The keyboard can always get out again"
+msgstr "Клавіатура завжди може вийти назад"
+
+#: includes/manual.php:76
+msgid ""
+"Tab through the whole page, including any pop-up, cookie banner or chat "
+"widget. If focus goes into something it cannot leave, that page is unusable "
+"without a mouse."
+msgstr ""
+"Перейдіть Tab по всій сторінці, включно з будь-яким спливаючим вікном, "
+"банером cookie або віджетом чату. Якщо фокус потрапляє в елемент, з якого не "
+"можна вийти, такою сторінкою неможливо користуватися без миші."
+
+#: includes/manual.php:81
+msgid "Nothing flashes more than three times a second"
+msgstr "Ніщо не блимає частіше ніж тричі на секунду"
+
+#: includes/manual.php:82
+msgid ""
+"Check animated banners and video intros. This one is a seizure risk, not an "
+"inconvenience."
+msgstr ""
+"Перевірте анімовані банери та вступні відео. Це ризик нападу, а не просто "
+"незручність."
+
+#: includes/manual.php:87
+msgid "Any time limit can be turned off or extended"
+msgstr "Будь-яке обмеження часу можна вимкнути або продовжити"
+
+#: includes/manual.php:88
+msgid ""
+"Booking steps, checkout sessions and carousels that advance on their own all "
+"count."
+msgstr ""
+"Етапи бронювання, сесії оформлення замовлення та каруселі, що перемикаються "
+"самі, усе це враховується."
+
+#: includes/manual.php:93
+msgid "Headings and labels actually describe what follows"
+msgstr "Заголовки та підписи справді описують те, що далі"
+
+#: includes/manual.php:94
+msgid ""
+"Read only the headings. They should work as a summary of the page on their "
+"own."
+msgstr ""
+"Читайте лише заголовки. Вони самі по собі мають працювати як короткий зміст "
+"сторінки."
+
+#: includes/manual.php:99
+msgid "The focused element is never hidden behind something else"
+msgstr "Сфокусований елемент ніколи не прихований за чимось іншим"
+
+#: includes/manual.php:100
+msgid ""
+"New in WCAG 2.2. Tab down a long page with a sticky header: the focused link "
+"must not disappear underneath it."
+msgstr ""
+"Нове у WCAG 2.2. Прокрутіть довгу сторінку Tab із липким заголовком: "
+"сфокусоване посилання не повинно зникати під ним."
+
+#: includes/manual.php:105
+msgid "Nothing can only be done by dragging"
+msgstr "Нічого не можна виконати лише перетягуванням"
+
+#: includes/manual.php:106
+msgid ""
+"New in WCAG 2.2. Sliders, sortable lists and map controls need a way that is "
+"a single tap or click instead."
+msgstr ""
+"Нове у WCAG 2.2. Повзунки, списки для сортування та елементи керування картою"
+" мають мати спосіб, який натомість потребує одного дотику або клацання."
+
+#: includes/manual.php:111
+msgid "Navigation is in the same place on every page"
+msgstr "Навігація розташована в одному й тому самому місці на кожній сторінці"
+
+#: includes/manual.php:112
+msgid ""
+"Compare the front page, a product page and the contact page. The menu should "
+"not move or change order."
+msgstr ""
+"Порівняйте головну сторінку, сторінку товару та сторінку контактів. Меню не "
+"повинно переміщуватися або змінювати порядок."
+
+#: includes/manual.php:117
+msgid "Help is in the same place on every page that has it"
+msgstr ""
+"Допомога розташована в одному й тому самому місці на кожній сторінці, де вона"
+" є"
+
+#: includes/manual.php:118
+msgid ""
+"New in WCAG 2.2. If the phone number, chat or contact link is in the footer "
+"on one page, it belongs in the footer on all of them."
+msgstr ""
+"Нове у WCAG 2.2. Якщо номер телефону, чат або посилання для зв’язку на одній "
+"сторінці є в підвалі, то на всіх сторінках вони мають бути в підвалі."
+
+#: includes/manual.php:123
+msgid "Form errors say, in words, what is wrong"
+msgstr "Помилки у формі словами пояснюють, що саме не так"
+
+#: includes/manual.php:124
+msgid ""
+"Submit your contact form empty. A red border is not an error message: the "
+"text has to name the field and the problem."
+msgstr ""
+"Надішліть контактну форму порожньою. Червона рамка — це не повідомлення про "
+"помилку: текст має назвати поле й проблему."
+
+#: includes/manual.php:129
+msgid "Form errors say how to put it right"
+msgstr "Помилки у формі пояснюють, як їх виправити"
+
+#: includes/manual.php:130
+msgid ""
+"Type an invalid postcode. \"Invalid\" is not enough — \"A Danish postcode is "
+"four digits\" is."
+msgstr ""
+"Введіть недійсний поштовий індекс. \"Недійсний\" недостатньо — потрібно "
+"\"Данський поштовий індекс складається з чотирьох цифр\"."
+
+#: includes/manual.php:135
+msgid "Nothing has to be typed in twice"
+msgstr "Нічого не потрібно вводити двічі"
+
+#: includes/manual.php:136
+msgid ""
+"New in WCAG 2.2. If a checkout asks for the delivery address and then the "
+"billing address, there must be a way to copy it rather than retype it."
+msgstr ""
+"Нове у WCAG 2.2. Якщо під час оформлення замовлення вас просять ввести адресу"
+" доставки, а потім адресу для рахунку, має бути спосіб скопіювати її, а не "
+"вводити заново."
+
+#: includes/manual.php:141
+msgid "Logging in does not require solving a puzzle from memory"
+msgstr "Для входу не потрібно розв’язувати загадку з пам’яті"
+
+#: includes/manual.php:142
+msgid ""
+"New in WCAG 2.2. A password field must allow pasting, and a CAPTCHA that asks"
+" people to recognise objects or transcribe text fails this outright."
+msgstr ""
+"Нове у WCAG 2.2. Поле пароля має дозволяти вставлення, а CAPTCHA, яка просить"
+" людей розпізнавати об’єкти або переписувати текст, є тут повним провалом."
+
+#: includes/manual.php:244
+msgid "Checked, fine"
+msgstr "Позначено, добре"
+
+#: includes/manual.php:246
+msgid "Checked, a problem"
+msgstr "Позначено, проблема"
+
+#: includes/manual.php:248
+msgid "Does not apply here"
+msgstr "Тут не застосовується"
+
+#: includes/manual.php:250
+msgid "Not looked at yet"
+msgstr "Ще не переглянуто"
+
+#: includes/queue.php:92
+msgid ""
+"PHP on this server has no DOM extension, so pages cannot be parsed. Ask your "
+"host to enable ext-dom."
+msgstr ""
+"На цьому сервері PHP не має розширення DOM, тому сторінки не можна "
+"проаналізувати. Попросіть свого хостинг-провайдера увімкнути ext-dom."
+
+#: includes/queue.php:135
+msgid "Another scan tick is still running."
+msgstr "Інший цикл сканування ще виконується."
+
+#: includes/queue.php:163
+msgid ""
+"Paused: this tick was close to the PHP memory limit. The scan continues on "
+"the next tick."
+msgstr ""
+"Пауза: цей цикл був близький до ліміту пам’яті PHP. Сканування продовжиться в"
+" наступному циклі."
+
+#: includes/queue.php:182
+msgid "Stopped. Starting again picks up from the beginning."
+msgstr "Зупинено. Повторний запуск продовжить із початку."
+
+#: includes/rules.php:45
+msgid "The page has no title"
+msgstr "На сторінці немає заголовка"
+
+#: includes/rules.php:46
+msgid ""
+"The title is the first thing a screen reader announces and the only thing "
+"that distinguishes one open tab from another. Without it people navigate by "
+"guesswork."
+msgstr ""
+"Заголовок — це перше, що озвучує екранний читач, і єдине, що відрізняє одну "
+"відкриту вкладку від іншої. Без нього людям доводиться орієнтуватися "
+"навмання."
+
+#: includes/rules.php:47
+msgid ""
+"Give the page a title. In WordPress that normally means the post or page "
+"needs a name, or the theme is not printing wp_head()."
+msgstr ""
+"Додайте сторінці заголовок. У WordPress це зазвичай означає, що запис або "
+"сторінка має мати назву, або тема не виводить wp_head()."
+
+#: includes/rules.php:54
+msgid "The page does not say what language it is in"
+msgstr "На сторінці не вказано мову"
+
+#: includes/rules.php:55
+msgid ""
+"A screen reader picks its pronunciation from the language attribute. Danish "
+"text read aloud with English pronunciation is close to unusable."
+msgstr ""
+"Екранний читач бере вимову з атрибута мови. Данський текст, озвучений "
+"англійською вимовою, майже непридатний."
+
+#: includes/rules.php:56
+msgid ""
+"The <html> element needs a lang attribute. Themes get this from "
+"language_attributes(); if yours hard-codes the tag, the fix on the Fixes "
+"screen can set it for you."
+msgstr ""
+"Елемент <html> потребує атрибута lang. Теми отримують його з "
+"language_attributes(); якщо у вас тег захардкоджено, виправлення на екрані "
+"Виправлень може встановити його за вас."
+
+#: includes/rules.php:63
+msgid "Zoom is switched off on phones"
+msgstr "На телефонах вимкнено масштабування"
+
+#: includes/rules.php:64
+msgid ""
+"user-scalable=no and a maximum-scale below 2 stop someone with low vision "
+"from pinching to enlarge the text. On a phone that is the difference between "
+"reading the page and leaving it."
+msgstr ""
+"user-scalable=no і maximum-scale нижче 2 не дають людині зі слабким зором "
+"збільшити текст жестом щипка. На телефоні це різниця між читанням сторінки та"
+" виходом із неї."
+
+#: includes/rules.php:65
+msgid ""
+"Remove user-scalable=no and any maximum-scale below 2 from the viewport meta "
+"tag, or switch on the fix that strips them."
+msgstr ""
+"Приберіть user-scalable=no і будь-який maximum-scale нижче 2 з метатега "
+"viewport або увімкніть виправлення, яке їх видаляє."
+
+#: includes/rules.php:72
+msgid "The page has no main region"
+msgstr "На сторінці немає основного регіону"
+
+#: includes/rules.php:73
+msgid ""
+"Screen reader users jump straight to the main content instead of listening to"
+" the menu on every page. With no <main> there is nothing to jump to."
+msgstr ""
+"Користувачі екранних читачів переходять прямо до основного вмісту, а не "
+"слухають меню на кожній сторінці. Без <main> перейти нікуди."
+
+#: includes/rules.php:74
+msgid ""
+"Wrap the content area of the theme template in <main> (or add role=\"main\" "
+"to the element that already holds it)."
+msgstr ""
+"Огорніть область вмісту шаблону теми в <main> (або додайте role=\"main\" до "
+"елемента, який уже містить її)."
+
+#: includes/rules.php:81
+msgid "There is no skip link"
+msgstr "Немає посилання для пропуску"
+
+#: includes/rules.php:82
+msgid ""
+"Someone using only a keyboard has to tab through the whole menu on every "
+"single page before reaching the content. A skip link makes that one "
+"keystroke."
+msgstr ""
+"Людині, яка користується лише клавіатурою, доводиться переходити Tab через "
+"усе меню на кожній сторінці, перш ніж дістатися вмісту. Посилання для "
+"пропуску робить це одним натисканням клавіші."
+
+#: includes/rules.php:83
+msgid ""
+"Add a link to the main content as the first focusable element on the page, or"
+" switch on the skip link fix."
+msgstr ""
+"Додайте посилання на основний вміст як перший елемент, доступний для фокуса, "
+"на сторінці, або увімкніть виправлення для посилання пропуску."
+
+#: includes/rules.php:92
+msgid "The page has no first-level heading"
+msgstr "На сторінці немає заголовка першого рівня"
+
+#: includes/rules.php:93
+msgid ""
+"The h1 is what tells a screen reader user what this page is, in one line, "
+"before anything else."
+msgstr ""
+"h1 — це те, що за одну лінію повідомляє користувачу екранного читача, що це "
+"за сторінка, ще до всього іншого."
+
+#: includes/rules.php:94
+msgid "Give the page one h1 — usually the page title in the theme template."
+msgstr ""
+"Дайте сторінці один h1 — зазвичай це заголовок сторінки в шаблоні теми."
+
+#: includes/rules.php:101
+msgid "The page has more than one first-level heading"
+msgstr "На сторінці більше ніж один заголовок першого рівня"
+
+#: includes/rules.php:102
+msgid ""
+"More than one h1 means the page claims to be about several things at once, "
+"and the outline people navigate by stops making sense."
+msgstr ""
+"Більше ніж один h1 означає, що сторінка стверджує, ніби вона про кілька речей"
+" одразу, і структура, за якою люди орієнтуються, втрачає сенс."
+
+#: includes/rules.php:103
+msgid ""
+"Keep one h1 and demote the others to h2. Page builders often set a section "
+"title to h1 by accident."
+msgstr ""
+"Залиште один h1, а інші знизьте до h2. Конструктори сторінок часто випадково "
+"задають заголовок розділу як h1."
+
+#: includes/rules.php:110
+msgid "A heading level was skipped"
+msgstr "Пропущено рівень заголовка"
+
+#: includes/rules.php:111
+msgid ""
+"Heading levels are the table of contents a screen reader reads out. Jumping "
+"from h2 to h4 suggests a missing section, and people lose their place."
+msgstr ""
+"Рівні заголовків — це зміст, який читає вголос екранний читач. Перехід з h2 "
+"до h4 натякає на відсутній розділ, і люди гублять своє місце."
+
+#: includes/rules.php:112
+msgid ""
+"Change the heading to the next level down from the one above it. Headings "
+"mark structure, not size — use CSS for size."
+msgstr ""
+"Змініть заголовок на наступний нижчий рівень від того, що вище нього. "
+"Заголовки позначають структуру, а не розмір — для розміру використовуйте CSS."
+
+#: includes/rules.php:119
+msgid "A heading is empty"
+msgstr "Заголовок порожній"
+
+#: includes/rules.php:120
+msgid ""
+"An empty heading is announced as a heading with nothing in it — a signpost "
+"pointing at nothing."
+msgstr ""
+"Порожній заголовок озвучується як заголовок без вмісту — дорожній знак, що "
+"вказує в нікуди."
+
+#: includes/rules.php:121
+msgid ""
+"Give the heading text, or remove it. Empty headings are usually left behind "
+"by a page builder used for spacing."
+msgstr ""
+"Додайте заголовку текст або видаліть його. Порожні заголовки зазвичай "
+"залишаються після конструктора сторінок, використаного для відступів."
+
+#: includes/rules.php:130
+msgid "An image has no alt attribute"
+msgstr "У зображення немає атрибута alt"
+
+#: includes/rules.php:131
+msgid ""
+"With no alt attribute a screen reader falls back to reading the file name "
+"aloud. \"IMG underscore four seven two dot jpeg\" is what your customer "
+"hears."
+msgstr ""
+"Без атрибута alt екранний читач замість цього зачитує вголос назву файлу. "
+"«IMG underscore four seven two dot jpeg» — це те, що почує ваш клієнт."
+
+#: includes/rules.php:132
+msgid ""
+"Add alt text describing what the image does on this page. If it is purely "
+"decorative, alt=\"\" is correct — but the attribute must still be there."
+msgstr ""
+"Додайте alt-текст, що описує, що робить це зображення на цій сторінці. Якщо "
+"воно суто декоративне, alt=\"\" — це правильно, але атрибут усе одно має "
+"бути."
+
+#: includes/rules.php:139
+msgid "The alt text says nothing useful"
+msgstr "Alt-текст не містить корисної інформації"
+
+#: includes/rules.php:140
+msgid ""
+"Alt text like \"image\", \"photo\", \"billede\" or the file name carries no "
+"information. It passes an automated check and tells a blind visitor nothing."
+msgstr ""
+"Alt-текст на кшталт \"image\", \"photo\", \"billede\" або назви файлу не "
+"містить жодної інформації. Автоматичну перевірку він проходить, а сліпому "
+"відвідувачу нічого не повідомляє."
+
+#: includes/rules.php:141
+msgid ""
+"Describe what the image shows or what it is for. If it adds nothing, mark it "
+"decorative with alt=\"\"."
+msgstr ""
+"Опишіть, що показує зображення або для чого воно. Якщо воно нічого не додає, "
+"позначте його як декоративне з alt=\"\"."
+
+#: includes/rules.php:148
+msgid "The alt text is very long"
+msgstr "Альтернативний текст надто довгий"
+
+#: includes/rules.php:149
+msgid ""
+"Alt text is read out in one uninterrupted breath. Past roughly 150 characters"
+" people stop being able to hold it."
+msgstr ""
+"Альтернативний текст озвучується одним безперервним реченням. Приблизно після"
+" 150 символів людям уже важко його втримати."
+
+#: includes/rules.php:150
+msgid ""
+"Shorten the alt text to the essentials and put the detail in the page text or"
+" a caption, where everyone can read it."
+msgstr ""
+"Скоротіть альтернативний текст до суті, а деталі винесіть у текст сторінки "
+"або підпис, де їх зможуть прочитати всі."
+
+#: includes/rules.php:157
+msgid "A link contains only an image with no alt text"
+msgstr "Посилання містить лише зображення без альтернативного тексту"
+
+#: includes/rules.php:158
+msgid ""
+"The image is the only thing in the link, so its alt text is the link text. "
+"Empty, and the link is announced as \"link\" with no destination."
+msgstr ""
+"Зображення — єдина річ у посиланні, тож його альтернативний текст і є текстом"
+" посилання. Порожній текст, і посилання оголошується як «посилання» без "
+"призначення."
+
+#: includes/rules.php:159
+msgid ""
+"Give the image alt text that says where the link goes — not what the picture "
+"looks like."
+msgstr ""
+"Додайте до зображення альтернативний текст, який каже, куди веде посилання, —"
+" не як виглядає картинка."
+
+#: includes/rules.php:166
+msgid "An image button has no alt text"
+msgstr "Кнопка-зображення не має альтернативного тексту"
+
+#: includes/rules.php:167
+msgid ""
+"An <input type=\"image\"> is a button. Without alt text nobody using a screen"
+" reader knows what pressing it does."
+msgstr ""
+"<input type=\"image\"> — це кнопка. Без альтернативного тексту ніхто, хто "
+"користується екранним читачем, не знає, що саме робить натискання."
+
+#: includes/rules.php:168
+msgid "Add an alt attribute describing the action, for example alt=\"Search\"."
+msgstr "Додайте атрибут alt, що описує дію, наприклад alt=\"Пошук\"."
+
+#: includes/rules.php:175
+msgid "An inline SVG has no accessible name"
+msgstr "Вбудований SVG не має доступної назви"
+
+#: includes/rules.php:176
+msgid ""
+"An SVG with no title and no label is either announced as nothing or, in some "
+"browsers, as a meaningless \"graphic\"."
+msgstr ""
+"SVG без title і мітки або не озвучується взагалі, або в деяких браузерах як "
+"беззмістовна «графіка»."
+
+#: includes/rules.php:177
+msgid ""
+"Add aria-hidden=\"true\" if the icon is decorative and sits next to text; "
+"otherwise give it role=\"img\" and an aria-label."
+msgstr ""
+"Додайте aria-hidden=\"true\", якщо піктограма декоративна і стоїть поруч із "
+"текстом; інакше задайте їй role=\"img\" та aria-label."
+
+#: includes/rules.php:184
+msgid "An image map region has no alt text"
+msgstr "Область карти зображення не має альтернативного тексту"
+
+#: includes/rules.php:185
+msgid ""
+"Each clickable region of an image map is a link. Without alt text the whole "
+"map is unusable without sight."
+msgstr ""
+"Кожна клікабельна область карти зображення — це посилання. Без "
+"альтернативного тексту вся карта непридатна для використання без зору."
+
+#: includes/rules.php:186
+msgid "Give every <area> an alt attribute describing where it leads."
+msgstr "Додайте кожному <area> атрибут alt, що описує, куди він веде."
+
+#: includes/rules.php:195
+msgid "A link has no text"
+msgstr "Посилання не має тексту"
+
+#: includes/rules.php:196
+msgid ""
+"Screen reader users list the links on a page to navigate it. A link with no "
+"text appears in that list as a blank line."
+msgstr ""
+"Користувачі екранних читачів переглядають список посилань на сторінці для "
+"навігації. Посилання без тексту в цьому списку виглядає як порожній рядок."
+
+#: includes/rules.php:197
+msgid ""
+"Put text in the link, or give it an aria-label. Icon-only links need a label "
+"even when the icon is obvious to sighted people."
+msgstr ""
+"Вставте текст у посилання або додайте йому aria-label. Посилання лише з "
+"піктограмою потребують мітки, навіть якщо піктограма очевидна для зрячих "
+"людей."
+
+#: includes/rules.php:204
+msgid "The link text does not say where it goes"
+msgstr "Текст посилання не каже, куди воно веде"
+
+#: includes/rules.php:205
+msgid ""
+"Out of context — and a link list is exactly that — \"read more\", \"click "
+"here\" and \"læs mere\" all lead nowhere in particular."
+msgstr ""
+"Поза контекстом — а список посилань саме такий — «читати далі», «натисніть "
+"тут» і «læs mere» не ведуть нікуди конкретно."
+
+#: includes/rules.php:206
+msgid ""
+"Name the destination in the link: \"Read more about opening hours\". Same "
+"length, actually useful."
+msgstr ""
+"Назвіть призначення в тексті посилання: «Читати далі про години роботи». Така"
+" сама довжина, але справді корисно."
+
+#: includes/rules.php:213
+msgid "The link text is a raw address"
+msgstr "Текст посилання — це сирова адреса"
+
+#: includes/rules.php:214
+msgid ""
+"A screen reader reads a bare URL character by character. Nobody listens to "
+"that to the end."
+msgstr ""
+"Екранний читач читає голу URL-адресу символ за символом. Ніхто не слухає це "
+"до кінця."
+
+#: includes/rules.php:215
+msgid ""
+"Replace the address with what it leads to: \"Our price list\" instead of "
+"https://…/prices-2026-final.pdf."
+msgstr ""
+"Замініть адресу на те, куди вона веде: «Наш прайс-лист» замість "
+"https://…/prices-2026-final.pdf."
+
+#: includes/rules.php:227
+msgid "A link opens a new window without warning"
+msgstr "Посилання відкриває нове вікно без попередження"
+
+#: includes/rules.php:228
+msgid ""
+"A new tab moves the keyboard focus somewhere else and breaks the back button."
+" Sighted people notice; screen reader users often do not. This is a level AAA"
+" criterion, so it is not required for the AA conformance the European "
+"Accessibility Act works to — it is here because it is cheap to fix and people"
+" notice."
+msgstr ""
+"Нова вкладка переносить фокус клавіатури в інше місце й ламає кнопку «Назад»."
+" Зрячі люди це помічають, а користувачі екранних читачів часто ні. Це "
+"критерій рівня AAA, тож він не є обов’язковим для відповідності AA, до якої "
+"прагне Європейський акт про доступність, — тут він тому, що його легко "
+"виправити, і люди це помічають."
+
+#: includes/rules.php:229
+msgid ""
+"Say so in the link text, or switch on the fix that appends \"(opens in a new "
+"window)\" for screen readers."
+msgstr ""
+"Скажіть про це в тексті посилання або увімкніть виправлення, яке додає для "
+"екранних читачів «(відкривається в новому вікні)»."
+
+#: includes/rules.php:236
+msgid "A button has no accessible name"
+msgstr "Кнопка не має доступної назви"
+
+#: includes/rules.php:237
+msgid ""
+"A button announced only as \"button\" gives no reason to press it — and it is"
+" usually the one that submits the form."
+msgstr ""
+"Кнопка, яка озвучується лише як «кнопка», не дає причини натискати її — а це "
+"зазвичай та, що надсилає форму."
+
+#: includes/rules.php:238
+msgid ""
+"Put text in the button, or give it an aria-label. For <input type=\"submit\">"
+" use the value attribute."
+msgstr ""
+"Вставте текст у кнопку або додайте їй aria-label. Для <input type=\"submit\">"
+" використовуйте атрибут value."
+
+#: includes/rules.php:245
+msgid "An <a> element is used as a control but cannot be reached by keyboard"
+msgstr ""
+"Елемент <a> використовується як керування, але до нього не можна дістатися з "
+"клавіатури"
+
+#: includes/rules.php:246
+msgid ""
+"Without href an anchor is not focusable. Anyone who cannot use a mouse cannot"
+" reach it at all."
+msgstr ""
+"Без href посилання не фокусується. Той, хто не може користуватися мишею, "
+"взагалі не зможе до нього дістатися."
+
+#: includes/rules.php:247
+msgid ""
+"Use a <button> for something that acts on the page, and keep <a href> for "
+"going somewhere."
+msgstr ""
+"Використовуйте <button> для дії на сторінці, а <a href> залиште для переходу "
+"кудись."
+
+#: includes/rules.php:256
+msgid "A form field has no label"
+msgstr "Поле форми не має мітки"
+
+#: includes/rules.php:257
+msgid ""
+"An unlabelled field is announced as \"edit text, blank\". This is the single "
+"most common reason a contact form never gets filled in."
+msgstr ""
+"Непідписане поле озвучується як «поле введення, порожньо». Це найпоширеніша "
+"причина, чому контактну форму так і не заповнюють."
+
+#: includes/rules.php:258
+msgid ""
+"Add a <label for=\"…\"> pointing at the field id, or give the field an aria-"
+"label."
+msgstr ""
+"Додайте <label for=\"…\">, що вказує на id поля, або задайте полю aria-label."
+
+#: includes/rules.php:265
+msgid "A field uses its placeholder instead of a label"
+msgstr "Поле використовує підказку замість мітки"
+
+#: includes/rules.php:266
+msgid ""
+"The placeholder disappears the moment someone starts typing, so anyone who is"
+" interrupted has lost the question. It is also usually too faint to read."
+msgstr ""
+"Підказка зникає щойно людина починає вводити текст, тож той, кого перервали, "
+"вже втратив запитання. До того ж її зазвичай занадто блідо видно."
+
+#: includes/rules.php:267
+msgid ""
+"Add a real label. Keep the placeholder for an example of the format, not for "
+"the question itself."
+msgstr ""
+"Додайте справжню мітку. Залиште підказку для прикладу формату, а не для "
+"самого запитання."
+
+#: includes/rules.php:274
+msgid "A label points at a field that does not exist"
+msgstr "Мітка вказує на поле, якого не існує"
+
+#: includes/rules.php:275
+msgid ""
+"The label looks right on screen and is connected to nothing. Clicking it does"
+" not focus the field, and screen readers do not pair them."
+msgstr ""
+"Мітка виглядає правильно на екрані, але ні до чого не прив’язана. Натискання "
+"на неї не переводить фокус на поле, і зчитувачі екрана не поєднують їх."
+
+#: includes/rules.php:276
+msgid "Make the label's for attribute match the id of its field exactly."
+msgstr "Зробіть так, щоб атрибут for у мітки точно збігався з id її поля."
+
+#: includes/rules.php:283
+msgid "A field asking for personal details has no autocomplete"
+msgstr "Поле для введення персональних даних не має autocomplete"
+
+#: includes/rules.php:284
+msgid ""
+"autocomplete lets the browser fill in a name, e-mail or phone number. For "
+"someone with a motor impairment that is the difference between a form they "
+"can complete and one they cannot."
+msgstr ""
+"autocomplete дає браузеру змогу підставити ім’я, e-mail або номер телефону. "
+"Для людини з порушенням моторики це різниця між формою, яку вона може "
+"заповнити, і тією, яку не може."
+
+#: includes/rules.php:285
+msgid ""
+"Add the matching autocomplete value, for example autocomplete=\"email\", "
+"\"name\" or \"tel\"."
+msgstr ""
+"Додайте відповідне значення autocomplete, наприклад autocomplete=\"email\", "
+"\"name\" або \"tel\"."
+
+#: includes/rules.php:292
+msgid "The same id is used more than once"
+msgstr "Один і той самий id використано більше ніж один раз"
+
+#: includes/rules.php:293
+msgid ""
+"Labels, aria-labelledby and skip links all find their target by id. With "
+"duplicates only the first one is ever found."
+msgstr ""
+"Мітки, aria-labelledby і посилання для переходу пропуском знаходять ціль за "
+"id. За наявності дублікатів знаходиться лише перший."
+
+#: includes/rules.php:294
+msgid ""
+"Make every id on the page unique. Duplicated ids usually come from the same "
+"block or widget being placed twice."
+msgstr ""
+"Зробіть кожен id на сторінці унікальним. Дубльовані id зазвичай з’являються, "
+"коли той самий блок або віджет розміщено двічі."
+
+#: includes/rules.php:303
+msgid "A data table has no header cells"
+msgstr "Таблиця даних не має заголовкових комірок"
+
+#: includes/rules.php:304
+msgid ""
+"Header cells are what let a screen reader say \"Price: 249 kroner\" instead "
+"of reading a wall of loose numbers."
+msgstr ""
+"Заголовкові комірки дозволяють зчитувачу екрана сказати «Ціна: 249 крон», а "
+"не читати суцільний рядок чисел."
+
+#: includes/rules.php:305
+msgid ""
+"Mark the header row with <th> cells and give each one scope=\"col\" or "
+"scope=\"row\"."
+msgstr ""
+"Позначте рядок заголовків за допомогою комірок <th> і задайте для кожної "
+"scope=\"col\" або scope=\"row\"."
+
+#: includes/rules.php:312
+msgid "A table header cell is empty"
+msgstr "Комірка заголовка таблиці порожня"
+
+#: includes/rules.php:313
+msgid ""
+"Every cell in that column will be announced with nothing in front of it, "
+"which is the same as having no header at all."
+msgstr ""
+"Кожна комірка в цьому стовпці буде озвучуватися без нічого перед нею, тобто "
+"так само, ніби заголовка взагалі немає."
+
+#: includes/rules.php:314
+msgid ""
+"Give the header cell text. If the column genuinely has no name, say what it "
+"holds — \"Action\", for example."
+msgstr ""
+"Додайте текст до комірки заголовка. Якщо стовпець справді не має назви, "
+"вкажіть, що в ньому міститься — наприклад «Дія»."
+
+#: includes/rules.php:323
+msgid "An embedded frame has no title"
+msgstr "Вбудований фрейм не має назви"
+
+#: includes/rules.php:324
+msgid ""
+"Frames appear in a screen reader's list of page regions. With no title the "
+"entry reads \"frame\", and there is no way to tell the map from the video."
+msgstr ""
+"Фрейми з’являються у списку розділів сторінки в зчитувачі екрана. Без назви "
+"запис виглядає як «фрейм», і неможливо відрізнити карту від відео."
+
+#: includes/rules.php:325
+msgid ""
+"Add a title attribute saying what is inside, for example title=\"Map of our "
+"office\". The Fixes screen can do this for common embeds."
+msgstr ""
+"Додайте атрибут title, що описує вміст, наприклад title=\"Map of our "
+"office\". Екран Fixes може зробити це для поширених вбудовувань."
+
+#: includes/rules.php:332
+msgid "A video may have no captions"
+msgstr "Відео може не мати субтитрів"
+
+#: includes/rules.php:333
+msgid ""
+"Without captions the video is silent for a deaf visitor. This is also the "
+"criterion the Danish authority is most likely to ask about first."
+msgstr ""
+"Без субтитрів відео є недоступним для глухого відвідувача. Це також критерій,"
+" про який данський орган найімовірніше запитає насамперед."
+
+#: includes/rules.php:334
+msgid ""
+"Add a <track kind=\"captions\"> to the video, or captions in the platform you"
+" host it on. Only you can confirm the captions are correct — automatic ones "
+"usually are not."
+msgstr ""
+"Додайте до відео <track kind=\"captions\"> або субтитри в платформі, де ви "
+"його розміщуєте. Лише ви можете підтвердити, що субтитри правильні — "
+"автоматичні зазвичай такими не є."
+
+#: includes/rules.php:341
+msgid "Audio on this page needs a transcript"
+msgstr "Аудіо на цій сторінці потребує текстової розшифровки"
+
+#: includes/rules.php:342
+msgid ""
+"Spoken audio with no written version excludes anyone who cannot hear it — and"
+" anyone in an open-plan office."
+msgstr ""
+"Усне аудіо без письмової версії виключає будь-кого, хто не може його чути, — "
+"а також будь-кого в офісі з відкритим плануванням."
+
+#: includes/rules.php:343
+msgid ""
+"Publish a transcript on the same page and link to it next to the player."
+msgstr ""
+"Опублікуйте розшифровку на цій самій сторінці та додайте посилання на неї "
+"поруч із програвачем."
+
+#: includes/rules.php:352
+msgid "An ARIA reference points at nothing"
+msgstr "ARIA-посилання вказує в нікуди"
+
+#: includes/rules.php:353
+msgid ""
+"aria-labelledby and aria-describedby name an element by id. When that id is "
+"not on the page the name is silently dropped, and the element goes back to "
+"having no name."
+msgstr ""
+"aria-labelledby і aria-describedby задають назву елемента за id. Коли цього "
+"id немає на сторінці, назва мовчки зникає, і елемент знову залишається без "
+"назви."
+
+#: includes/rules.php:354
+msgid "Correct the id, or remove the attribute and label the element directly."
+msgstr "Виправте id або видаліть атрибут і позначте елемент безпосередньо."
+
+#: includes/rules.php:361
+msgid "Something hidden from screen readers can still be reached by keyboard"
+msgstr "Щось приховане від зчитувачів екрана все ще можна досягти з клавіатури"
+
+#: includes/rules.php:362
+msgid ""
+"aria-hidden=\"true\" around a link or button creates a focus stop that is "
+"announced as nothing. The keyboard user simply disappears into silence."
+msgstr ""
+"aria-hidden=\"true\" навколо посилання або кнопки створює фокусну зупинку, "
+"яку озвучують як порожнечу. Користувач клавіатури просто зникає в тиші."
+
+#: includes/rules.php:363
+msgid ""
+"Either remove aria-hidden, or take the element out of the tab order as well."
+msgstr ""
+"Або видаліть aria-hidden, або також приберіть елемент із порядку табуляції."
+
+#: includes/rules.php:370
+msgid "An element has a role that does not exist"
+msgstr "Елемент має роль, якої не існує"
+
+#: includes/rules.php:371
+msgid ""
+"An unrecognised role is ignored, so the element is announced as whatever it "
+"was before — usually a plain box."
+msgstr ""
+"Нерозпізнану роль ігнорують, тож елемент озвучується як той, ким він був "
+"раніше, — зазвичай звичайним блоком."
+
+#: includes/rules.php:372
+msgid ""
+"Use a role from the ARIA specification, or drop the attribute and use the "
+"matching HTML element instead."
+msgstr ""
+"Використайте роль зі специфікації ARIA або приберіть атрибут і натомість "
+"використайте відповідний HTML-елемент."
+
+#: includes/rules.php:379
+msgid "A positive tabindex changes the keyboard order"
+msgstr "Додатний tabindex змінює порядок переходу клавіатурою"
+
+#: includes/rules.php:380
+msgid ""
+"tabindex=\"1\" and above pull an element to the front of the tab order for "
+"the whole page. The result is a keyboard journey that jumps around the "
+"screen."
+msgstr ""
+"tabindex=\"1\" і вище переміщує елемент на початок порядку табуляції для "
+"всієї сторінки. У результаті клавіатурний маршрут стрибає по екрану."
+
+#: includes/rules.php:381
+msgid ""
+"Use tabindex=\"0\" for something that should be focusable in its normal "
+"place, and put the markup in the order people should meet it."
+msgstr ""
+"Використовуйте tabindex=\"0\" для того, що має бути у фокусі у своєму "
+"звичайному місці, і розташовуйте розмітку в тому порядку, в якому люди мають "
+"із нею зустрічатися."
+
+#: includes/rules.php:390
+msgid "Content moves or blinks with no way to stop it"
+msgstr "Вміст рухається або блимає, і немає способу зупинити це"
+
+#: includes/rules.php:391
+msgid ""
+"Anything that moves for more than five seconds without a pause control is a "
+"barrier for people with attention or vestibular disorders — and a seizure "
+"risk when it blinks."
+msgstr ""
+"Будь-що, що рухається понад п’ять секунд без елемента керування паузою, є "
+"бар’єром для людей із порушеннями уваги або вестибулярними розладами — а "
+"блимання створює ризик судом."
+
+#: includes/rules.php:392
+msgid ""
+"Remove <blink> and <marquee>. Both were removed from HTML long ago and no "
+"longer belong on a live site."
+msgstr ""
+"Приберіть <blink> і <marquee>. Обидва давно вилучені з HTML і більше не "
+"повинні бути на живому сайті."
+
+#: includes/rules.php:399
+msgid "Text set in the markup has too little contrast"
+msgstr "Текст, заданий у розмітці, має надто малий контраст"
+
+#: includes/rules.php:400
+msgid ""
+"Below 4.5:1 the text is hard to read for anyone with reduced vision, and "
+"impossible in sunlight on a phone."
+msgstr ""
+"Нижче за 4.5:1 текст важко читати будь-кому зі зниженим зором, а на сонці на "
+"телефоні — неможливо."
+
+#: includes/rules.php:401
+msgid ""
+"Darken the text or lighten the background until the ratio is at least 4.5:1 —"
+" or 3:1 for text at 24px, or 19px bold."
+msgstr ""
+"Потемніть текст або посвітліть фон, доки коефіцієнт не стане щонайменше 4,5:1"
+" — або 3:1 для тексту 24px чи жирного 19px."
+
+#: includes/rules.php:410
+msgid "Text has too little contrast against its background"
+msgstr "Текст має надто низький контраст із фоном"
+
+#: includes/rules.php:411
+msgid ""
+"This one is measured with the colours the browser actually painted, "
+"stylesheet and all. Below 4.5:1 a large share of your visitors over fifty are"
+" straining to read it."
+msgstr ""
+"Це перевіряється за кольорами, які браузер фактично відобразив, разом зі "
+"стилями. Нижче за 4,5:1 багатьом вашим відвідувачам старше п’ятдесяти буде "
+"важко читати."
+
+#: includes/rules.php:412
+msgid ""
+"Adjust the colours in the theme or the block until the ratio reaches 4.5:1 — "
+"3:1 for large text."
+msgstr ""
+"Відкоригуйте кольори в темі або блоці, доки коефіцієнт не досягне 4,5:1 — 3:1"
+" для великого тексту."
+
+#: includes/rules.php:419
+msgid "Keyboard focus cannot be seen"
+msgstr "Фокус із клавіатури не видно"
+
+#: includes/rules.php:420
+msgid ""
+"Without a visible focus ring a keyboard user cannot tell where they are on "
+"the page. Themes very often remove it on purpose, for looks."
+msgstr ""
+"Без видимого контуру фокуса користувач клавіатури не може зрозуміти, де він "
+"на сторінці. Теми дуже часто прибирають його навмисно, заради вигляду."
+
+#: includes/rules.php:421
+msgid ""
+"Stop removing the browser outline, or switch on the focus outline fix and "
+"pick a colour that suits the design."
+msgstr ""
+"Припиніть прибирати контур браузера або увімкніть виправлення контуру фокуса "
+"й виберіть колір, що пасує до дизайну."
+
+#: includes/rules.php:428
+msgid "A control is smaller than 24 by 24 pixels"
+msgstr "Елемент керування менший за 24 на 24 пікселі"
+
+#: includes/rules.php:429
+msgid ""
+"Added at AA in WCAG 2.2. A target below 24 by 24 is hard to hit with a "
+"tremor, a large finger or a stylus — and this is one of the newest criteria, "
+"so it is one the older tools miss."
+msgstr ""
+"Додано на рівні AA у WCAG 2.2. Ціль менша за 24 на 24 важка для натискання "
+"при треморі, великим пальцем або стилусом — і це один із новіших критеріїв, "
+"тож старіші інструменти його пропускають."
+
+#: includes/rules.php:430
+msgid ""
+"Give the control more padding, or leave at least 24 pixels of clear space "
+"around it."
+msgstr ""
+"Додайте елементу керування більше внутрішніх відступів або залиште навколо "
+"нього щонайменше 24 пікселі вільного простору."
+
+#: includes/rules.php:464
+msgid "Failure"
+msgstr "Порушення"
+
+#: includes/rules.php:466
+msgid "Likely failure"
+msgstr "Ймовірне порушення"
+
+#: includes/rules.php:468
+msgid "Needs a person"
+msgstr "Потрібна людина"
+
+#: includes/rules.php:480
+msgid "Page structure"
+msgstr "Структура сторінки"
+
+#: includes/rules.php:481
+msgid "Headings"
+msgstr "Заголовки"
+
+#: includes/rules.php:482
+msgid "Images"
+msgstr "Зображення"
+
+#: includes/rules.php:483
+msgid "Links and buttons"
+msgstr "Посилання та кнопки"
+
+#: includes/rules.php:484
+msgid "Forms"
+msgstr "Форми"
+
+#: includes/rules.php:485
+msgid "Tables"
+msgstr "Таблиці"
+
+#: includes/rules.php:486
+msgid "Video and embeds"
+msgstr "Відео та вбудовані елементи"
+
+#: includes/rules.php:487
+msgid "ARIA and keyboard"
+msgstr "ARIA та клавіатура"
+
+#: includes/rules.php:488
+msgid "Presentation"
+msgstr "Подання"
+
+#: includes/rules.php:489
+msgid "Measured in the browser"
+msgstr "Виміряно в браузері"
+
+#: includes/scanner.php:86
+msgid "That is not a URL we can scan."
+msgstr "Це не URL, який ми можемо просканувати."
+
+#: includes/scanner.php:90
+msgid ""
+"This server has no DOM extension for PHP, so pages cannot be parsed. Ask your"
+" host to enable ext-dom."
+msgstr ""
+"На цьому сервері немає розширення DOM для PHP, тому сторінки неможливо "
+"проаналізувати. Попросіть хостинг увімкнути ext-dom."
+
+#: includes/scanner.php:91
+msgid "PHP has no DOM extension on this server."
+msgstr "На цьому сервері PHP не має розширення DOM."
+
+#: includes/scanner.php:100
+#, php-format
+msgid "The page could not be fetched: %s"
+msgstr "Не вдалося отримати сторінку: %s"
+
+#: includes/scanner.php:109
+#, php-format
+msgid "The page answered with HTTP %d, so there was nothing to check."
+msgstr "Сторінка відповіла HTTP %d, тож перевіряти було нічого."
+
+#: includes/scanner.php:116
+msgid "The page came back empty or could not be parsed as HTML."
+msgstr ""
+"Сторінка повернулася порожньою або не вдалося проаналізувати її як HTML."
+
+#: includes/sources.php:53
+msgid "Front page"
+msgstr "Головна сторінка"
+
+#: includes/sources.php:120
+#, php-format
+msgid "Archive: %s"
+msgstr "Архів: %s"
+
+#. Plugin Name of the plugin
+#: lynbro-accessibility.php
+msgid "Lynbro Accessibility"
+msgstr "Lynbro Accessibility"
+
+#. Plugin URI of the plugin
+#: lynbro-accessibility.php
+msgid "https://plugins.lynbro.dk/lynbro-accessibility"
+msgstr "https://plugins.lynbro.dk/lynbro-accessibility"
+
+#. Description of the plugin
+#: lynbro-accessibility.php
+msgid ""
+"Scan your whole site against the WCAG 2.2 AA criteria software can test, see "
+"each problem found with the element that causes it and how to fix it, and "
+"switch on the fixes that can be made safely. No overlay, no account, no page "
+"limit."
+msgstr ""
+"Перевіряйте весь сайт за критеріями WCAG 2.2 AA, які може перевірити "
+"програма, бачте кожну знайдену проблему з елементом, що її спричиняє, і як її"
+" виправити, та вмикайте виправлення, які можна зробити безпечно. Без оверлея,"
+" без облікового запису, без ліміту сторінок."
+
+#. Author of the plugin
+#: lynbro-accessibility.php
+msgid "Lynbro"
+msgstr "Lynbro"
+
+#. Author URI of the plugin
+#: lynbro-accessibility.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+msgid "%1$s: %2$d on this page, the first %3$d listed. "
+msgstr "%1$s: %2$d на цій сторінці, перші %3$d у списку. "
+
+msgid "Checking…"
+msgstr "Перевірка…"
+
+msgid "Not scanned yet"
+msgstr "Ще не проскановано"
+
+msgid "Not checked"
+msgstr "Ще не перевірено"
+
+msgid "No findings"
+msgstr "Порушень не знайдено"
+
+msgid "%s failure"
+msgid_plural "%s failures"
+msgstr[0] "%s помилка"
+msgstr[1] "%s помилок"
+msgstr[2] "%s помилок"
+
+msgid "%s likely"
+msgid_plural "%s likely"
+msgstr[0] "%s імовірно"
+msgstr[1] "%s імовірно"
+msgstr[2] "%s імовірно"
+
+msgid "This page is checked when it is published."
+msgstr "Цю сторінку перевіряють, коли її публікують."
+
+msgid ""
+"Being checked after your last save. Reload in a moment to see the result."
+msgstr ""
+"Перевіряється після вашого останнього збереження. Перезавантажте за мить, щоб"
+" побачити результат."
+
+msgid "Not checked yet."
+msgstr "Ще не перевірено."
+
+msgid "The last check could not read this page."
+msgstr "Під час останньої перевірки цю сторінку не вдалося прочитати."
+
+msgid "%s likely failure"
+msgid_plural "%s likely failures"
+msgstr[0] "%s імовірна помилка"
+msgstr[1] "%s імовірних помилок"
+msgstr[2] "%s імовірних помилок"
+
+msgid "%s for a person to look at"
+msgid_plural "%s for a person to look at"
+msgstr[0] "%s для перегляду людиною"
+msgstr[1] "%s для перегляду людиною"
+msgstr[2] "%s для перегляду людиною"
+
+msgid "Last checked %s."
+msgstr "Остання перевірка %s."
+
+msgid "Open the report for this page"
+msgstr "Відкрити звіт для цієї сторінки"
+
+msgid "%s page could not be checked, so it is not counted above."
+msgid_plural "%s pages could not be checked, so they are not counted above."
+msgstr[0] "%s сторінку не вдалося перевірити, тож вона не врахована вище."
+msgstr[1] "%s сторінок не вдалося перевірити, тож вони не враховані вище."
+msgstr[2] "%s сторінок не вдалося перевірити, тож вони не враховані вище."
+
+msgid "See why in the report"
+msgstr "Дивіться причину у звіті"
+
+msgid ""
+"The page has been checked again. What you see below is what is on it now."
+msgstr "Сторінку перевірено знову. Нижче показано її поточний стан."
+
+msgid "Check this page again"
+msgstr "Перевірити цю сторінку знову"
+
+msgid "Check pages when saved"
+msgstr "Перевіряти сторінки під час збереження"
+
+msgid "Check a published page again a few seconds after it is saved"
+msgstr ""
+"Перевіряти опубліковану сторінку знову через кілька секунд після збереження"
+
+msgid ""
+"Runs in the background, so saving is not slower. The result shows in the "
+"Accessibility column of the page list and in the report."
+msgstr ""
+"Працює у фоновому режимі, тож збереження не відбувається повільніше. "
+"Результат відображається в колонці Accessibility у списку сторінок і у звіті."
+
+msgid "A link leads to a document that needs its own check"
+msgstr "Посилання веде на документ, який потребує окремої перевірки"
+
+msgid ""
+"A PDF or Office file linked from the page is part of its content, and the "
+"same rules apply to it. Scanned or untagged PDFs have no headings, no reading"
+" order and no text a screen reader can find."
+msgstr ""
+"PDF- або Office-файл, на який є посилання зі сторінки, є частиною її вмісту, "
+"і до нього застосовуються ті самі правила. Скановані або не розмічені PDF не "
+"мають заголовків, порядку читання та тексту, який може знайти зчитувач "
+"екрана."
+
+msgid ""
+"Open the document and check that it has real text, headings and a title (in "
+"Acrobat: Accessibility check; in Word: Check Accessibility before saving as "
+"PDF). Where the information fits on a web page, put it there instead."
+msgstr ""
+"Відкрийте документ і перевірте, чи він має справжній текст, заголовки та "
+"назву (в Acrobat: Accessibility check; у Word: Check Accessibility before "
+"saving as PDF). Якщо інформацію можна розмістити на вебсторінці, розмістіть "
+"її там."
+
+msgid "Lynbro Accessibility Checker"
+msgstr "Lynbro Accessibility Checker"
+
+msgid "https://plugins.lynbro.dk/lynbro-accessibility-checker"
+msgstr "https://plugins.lynbro.dk/lynbro-accessibility-checker"
+
+msgid "Statement"
+msgstr "Заява"
+
+msgid "That email address does not look right, so it was not saved."
+msgstr "Ця електронна адреса виглядає некоректною, тож її не збережено."
+
+msgid ""
+"Add an email address or a phone number first. A statement has to tell people "
+"how to report a barrier."
+msgstr ""
+"Спочатку додайте електронну адресу або номер телефону. У заяві має бути "
+"вказано, як повідомити про бар’єр."
+
+msgid "Accessibility statement"
+msgstr "Заява про доступність"
+
+msgid ""
+"The statement page has been updated. The previous text is kept in the page’s "
+"revisions."
+msgstr ""
+"Сторінку заяви оновлено. Попередній текст збережено в ревізіях сторінки."
+
+msgid ""
+"The statement has been written to a draft page. Read it, change what you "
+"want, publish it and link to it from your footer."
+msgstr ""
+"Заяву записано як чернетку сторінки. Прочитайте її, змініть за потреби, "
+"опублікуйте та додайте посилання на неї в нижньому колонтитулі."
+
+msgid "Edit the statement page"
+msgstr "Редагувати сторінку заяви"
+
+msgid "A statement people can find"
+msgstr "Заява, яку люди можуть знайти"
+
+msgid ""
+"The European Accessibility Act expects a website that sells to consumers to "
+"publish an accessibility statement: how accessible the site is, what is not "
+"accessible yet, and how to report a barrier. This screen writes a first "
+"version from your scan results and manual checks. You read it, change what "
+"you want and publish it."
+msgstr ""
+"Європейський акт про доступність вимагає, щоб сайт, який продає споживачам, "
+"публікував заяву про доступність: наскільки сайт доступний, що ще недоступно "
+"та як повідомити про бар’єр. Цей екран створює першу версію на основі "
+"результатів сканування та ручних перевірок. Ви читаєте її, змінюєте за "
+"потреби та публікуєте."
+
+msgid "Statement page: %1$s (%2$s), last written %3$s."
+msgstr "Сторінка заяви: %1$s (%2$s), останній запис %3$s."
+
+msgid "There is no statement page yet."
+msgstr "Сторінку заяви ще не створено."
+
+msgid "Who people contact"
+msgstr "З ким зв’язуватися"
+
+msgid "Organisation name"
+msgstr "Назва організації"
+
+msgid "Email address"
+msgstr "Електронна адреса"
+
+msgid "Phone number"
+msgstr "Номер телефону"
+
+msgid ""
+"At least one of the two. Both are printed on the public page, so use an "
+"address and a number meant for customers."
+msgstr ""
+"Принаймні одне з двох. Обидва будуть надруковані на публічній сторінці, тож "
+"використовуйте адресу та номер, призначені для клієнтів."
+
+msgid "How soon you reply"
+msgstr "Як швидко ви відповідаєте"
+
+msgid ""
+"Optional, in your site’s language, for example “within five working days”. "
+"Printed as “We aim to reply …”."
+msgstr ""
+"Необов’язково, мовою вашого сайту, наприклад «протягом п’яти робочих днів». "
+"Виводиться як «Ми прагнемо відповісти …»."
+
+msgid "How accessible the site is"
+msgstr "Наскільки сайт доступний"
+
+msgid ""
+"From your checks: %1$s pages scanned (last on %2$s), %3$s failures and %4$s "
+"likely failures, %5$s of %6$s manual checks answered."
+msgstr ""
+"За вашими перевірками: проскановано %1$s сторінок (останню %2$s), %3$s "
+"помилок і %4$s ймовірних помилок, відповіді отримано для %5$s із %6$s ручних "
+"перевірок."
+
+msgid ""
+"The site has not been scanned yet, so the statement has no findings to list. "
+"%s first for a statement that says something."
+msgstr ""
+"Сайт ще не сканувався, тож у заяві немає результатів, які можна вказати. "
+"Спочатку виконайте %s, щоб отримати заяву з інформацією."
+
+msgid "Compliance status"
+msgstr "Статус відповідності"
+
+msgid ""
+"Your choice, not the plugin’s. Automated testing reaches about a third of "
+"WCAG, so “fully meets” needs the manual checks too."
+msgstr ""
+"Це ваш вибір, а не плагіна. Автоматизоване тестування охоплює приблизно "
+"третину WCAG, тож «повністю відповідає» потребує також ручних перевірок."
+
+msgid ""
+"Your checks still show problems, so a statement that says the site fully "
+"meets WCAG 2.2 AA would not be accurate."
+msgstr ""
+"Ваші перевірки все ще показують проблеми, тож заява, що сайт повністю "
+"відповідає WCAG 2.2 AA, була б неточною."
+
+msgid "Known problems"
+msgstr "Відомі проблеми"
+
+msgid ""
+"List the failures and likely failures from the scan, the manual checks "
+"answered as a problem, and linked documents"
+msgstr ""
+"Перелічіть помилки та ймовірні помилки зі сканування, ручні перевірки, де "
+"вказано проблему, і пов’язані документи"
+
+msgid "Other known problems"
+msgstr "Інші відомі проблеми"
+
+msgid ""
+"One per line, in plain words, with when you expect to fix it if you know."
+msgstr ""
+"По одному в рядку, простими словами, і якщо знаєте — коли очікуєте виправити."
+
+msgid "Disproportionate burden"
+msgstr "Надмірний тягар"
+
+msgid ""
+"Optional. Anything you will not make accessible because the cost would be out"
+" of proportion, and why. Leave empty if there is nothing."
+msgstr ""
+"Необов’язково. Усе, що ви не зробите доступним, бо витрати були б "
+"непропорційними, і чому. Залиште порожнім, якщо такого немає."
+
+msgid "Outside the scope"
+msgstr "Поза сферою застосування"
+
+msgid ""
+"Optional. For example content from other companies that you do not control, "
+"such as an embedded map or a booking widget."
+msgstr ""
+"Необов’язково. Наприклад, контент від інших компаній, яким ви не керуєте, як-"
+"от вбудована карта або віджет бронювання."
+
+msgid "Enforcement procedure"
+msgstr "Процедура оскарження"
+
+msgid ""
+"Optional. Where people can turn if they are not satisfied with your answer: "
+"the authority that supervises accessibility in your country, with its contact"
+" details."
+msgstr ""
+"Необов’язково. Куди можуть звернутися люди, якщо їх не задовольнить ваша "
+"відповідь: орган, що наглядає за доступністю у вашій країні, з контактними "
+"даними."
+
+msgid "Save and update the statement page"
+msgstr "Зберегти та оновити сторінку заяви"
+
+msgid "Save and write the statement page"
+msgstr "Зберегти та записати сторінку заяви"
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid "Preview"
+msgstr "Попередній перегляд"
+
+msgid ""
+"This is the text the button writes, in your site’s language, from what is "
+"saved above and the checks as they are now."
+msgstr ""
+"Це текст, який запише кнопка, мовою вашого сайту, на основі збереженого вище "
+"та поточних перевірок."
+
+msgid "Fully meets WCAG 2.2 AA"
+msgstr "Повністю відповідає WCAG 2.2 AA"
+
+msgid "Partially meets WCAG 2.2 AA"
+msgstr "Лише частково відповідає WCAG 2.2 AA"
+
+msgid "Does not meet WCAG 2.2 AA yet"
+msgstr "Поки що не відповідає WCAG 2.2 AA"
+
+msgid ""
+"%1$s wants everyone to be able to use %2$s, including people who use a screen"
+" reader, only a keyboard, magnification or other assistive technology. This "
+"statement describes how accessible the website is today and how to tell us "
+"about a problem."
+msgstr ""
+"%1$s хоче, щоб кожен міг користуватися %2$s, зокрема люди, які використовують"
+" екранний читач, лише клавіатуру, збільшення або інші допоміжні технології. У"
+" цій заяві описано, наскільки доступним є вебсайт сьогодні, і як повідомити "
+"нам про проблему."
+
+msgid ""
+"The website fully meets WCAG 2.2 level AA, the standard that the European "
+"accessibility requirements (EN 301 549) refer to."
+msgstr ""
+"Вебсайт повністю відповідає рівню AA WCAG 2.2 — стандарту, на який "
+"посилаються європейські вимоги щодо доступності (EN 301 549)."
+
+msgid ""
+"The website does not yet meet WCAG 2.2 level AA, the standard that the "
+"European accessibility requirements (EN 301 549) refer to. The main problems "
+"are listed below."
+msgstr ""
+"Вебсайт поки що не відповідає рівню AA WCAG 2.2 — стандарту, на який "
+"посилаються європейські вимоги щодо доступності (EN 301 549). Основні "
+"проблеми наведено нижче."
+
+msgid ""
+"The website partially meets WCAG 2.2 level AA, the standard that the European"
+" accessibility requirements (EN 301 549) refer to. The parts that do not meet"
+" it yet are listed below."
+msgstr ""
+"Вебсайт частково відповідає рівню AA WCAG 2.2 — стандарту, на який "
+"посилаються європейські вимоги щодо доступності (EN 301 549). Частини, які ще"
+" не відповідають йому, наведено нижче."
+
+msgid "%1$s (WCAG %2$s), on %3$s page."
+msgid_plural "%1$s (WCAG %2$s), on %3$s pages."
+msgstr[0] "%1$s (WCAG %2$s), на %3$s сторінці."
+msgstr[1] "%1$s (WCAG %2$s), на %3$s сторінках."
+msgstr[2] "%1$s (WCAG %2$s), на %3$s сторінках."
+
+msgid "Not met yet: %1$s (WCAG %2$s)."
+msgstr "Поки що не відповідає: %1$s (WCAG %2$s)."
+
+msgid ""
+"Some linked documents (PDF and office files) may not be accessible. Ask us "
+"and we will send the content in a form you can use."
+msgstr ""
+"Деякі пов’язані документи (PDF і файли Office) можуть бути недоступними. "
+"Зверніться до нас, і ми надішлемо вміст у зручному для вас форматі."
+
+msgid "Content that is not accessible"
+msgstr "Невідповідний доступності вміст"
+
+msgid "Content outside the scope of the requirements"
+msgstr "Вміст поза сферою дії вимог"
+
+msgid "How this statement was prepared"
+msgstr "Як було підготовлено цю заяву"
+
+msgid "This statement was prepared on %1$s and last reviewed on %2$s."
+msgstr "Цю заяву підготовлено %1$s, а востаннє переглянуто %2$s."
+
+msgid "This statement was prepared on %s."
+msgstr "Цю заяву підготовлено %s."
+
+msgid "It is based on our own assessment."
+msgstr "Вона ґрунтується на нашій власній оцінці."
+
+msgid ""
+"It is based on our own assessment, including an automated check of %1$s "
+"published page on %2$s."
+msgid_plural ""
+"It is based on our own assessment, including an automated check of %1$s "
+"published pages on %2$s."
+msgstr[0] ""
+"Вона ґрунтується на нашій власній оцінці, зокрема автоматизованій перевірці "
+"%1$s опублікованої сторінки на %2$s."
+msgstr[1] ""
+"Вона ґрунтується на нашій власній оцінці, зокрема автоматизованій перевірці "
+"%1$s опублікованих сторінок на %2$s."
+msgstr[2] ""
+"Вона ґрунтується на нашій власній оцінці, зокрема автоматизованій перевірці "
+"%1$s опублікованих сторінок на %2$s."
+
+msgid ""
+"A person has also reviewed %1$s of the %2$s requirements that automated "
+"testing cannot check."
+msgstr ""
+"Також людина перевірила %1$s із %2$s вимог, які не може перевірити "
+"автоматичне тестування."
+
+msgid "Feedback and contact"
+msgstr "Зворотний зв’язок і контакт"
+
+msgid ""
+"If you meet a barrier on the website, or need content in a different format, "
+"please tell us:"
+msgstr ""
+"Якщо ви зіткнулися на вебсайті з бар’єром або вам потрібен вміст в іншому "
+"форматі, будь ласка, повідомте нам:"
+
+msgid "Email:"
+msgstr "Електронна пошта:"
+
+msgid "Phone:"
+msgstr "Телефон:"
+
+msgid "We aim to reply %s."
+msgstr "Ми прагнемо відповісти %s."
+
+msgid ""
+"The suggested wording is now in the Enforcement procedure field and saved. "
+"Check that it fits your business before you write the page."
+msgstr ""
+"Запропонований текст тепер у полі «Процедура примусового виконання» та "
+"збережений. Перевірте, чи він підходить для вашого бізнесу, перш ніж писати "
+"сторінку."
+
+msgid ""
+"This is a writing aid, not legal advice. It does not decide whether the rules"
+" apply to you or what your statement must contain where you are, and it does "
+"not certify the site. The statement is published under your name, so read it "
+"and correct it before you publish it."
+msgstr ""
+"Це допомога в написанні заяви, а не юридична консультація. Вона не визначає, "
+"чи стосуються вас ці правила і що має містити ваша заява там, де ви працюєте,"
+" і не сертифікує сайт. Заява публікується від вашого імені, тож прочитайте й "
+"виправте її перед публікацією."
+
+msgid ""
+"Optional. Where people can turn if they are not satisfied with your answer: "
+"the authority that supervises accessibility in your country, with its contact"
+" details. One paragraph per line; web addresses and email addresses become "
+"links."
+msgstr ""
+"Необов’язково. Куди люди можуть звернутися, якщо їх не задовольняє ваша "
+"відповідь: орган, що наглядає за доступністю у вашій країні, з його "
+"контактними даними. По одному абзацу в кожному рядку; вебадреси та адреси "
+"електронної пошти стануть посиланнями."
+
+msgid "Use the wording for %s"
+msgstr "Використати текст для %s"
+
+msgid ""
+"Checked against the Danish authorities’ own pages in November 2026. It "
+"replaces what is in the field. Danish public bodies are under a different law"
+" and publish their statement through Digitaliseringsstyrelsen’s own solution "
+"(was.digst.dk), not with this page."
+msgstr ""
+"Перевірено за офіційними сторінками данської влади в листопаді 2026 року. Це "
+"замінює вміст поля. Державні органи Данії діють за іншим законом і публікують"
+" свою заяву через власне рішення Digitaliseringsstyrelsen (was.digst.dk), а "
+"не на цій сторінці."
+
+msgid "Denmark: a business that sells to consumers"
+msgstr "Данія: бізнес, що продає споживачам"
+
+msgid ""
+"If you are not satisfied with our answer, you can send a tip to the Danish "
+"Business Authority (Erhvervsstyrelsen), which supervises the accessibility "
+"requirements for products and services in Denmark:"
+msgstr ""
+"Якщо ви не задоволені нашою відповіддю, ви можете надіслати повідомлення до "
+"Данського агентства з питань бізнесу (Erhvervsstyrelsen), яке наглядає за "
+"вимогами доступності для продуктів і послуг у Данії:"
+
+msgid ""
+"This rule is hidden on every page: it is still checked, but not reported or "
+"counted."
+msgstr ""
+"Це правило приховане на кожній сторінці: воно все ще перевіряється, але не "
+"відображається і не враховується."
+
+msgid "Report this rule again"
+msgstr "Показати це правило знову"
+
+msgid "Hide this rule on every page"
+msgstr "Приховати це правило на кожній сторінці"
+
+msgid "Show this again on every page"
+msgstr "Показувати це знову на кожній сторінці"
+
+msgid "Not a problem? Hide it"
+msgstr "Не проблема? Приховати це"
+
+msgid "Why (optional, kept with the decision)"
+msgstr "Чому (необов’язково, зберігається разом із рішенням)"
+
+msgid "Hide on this page"
+msgstr "Приховати на цій сторінці"
+
+msgid "Hide this element on every page"
+msgstr "Приховати цей елемент на кожній сторінці"
+
+msgid "Hidden on every page by %1$s on %2$s."
+msgstr "Приховано на кожній сторінці користувачем %1$s %2$s."
+
+msgid "Hidden by %1$s on %2$s."
+msgstr "Приховано користувачем %1$s %2$s."
+
+msgid "Hidden on every page."
+msgstr "Приховано на кожній сторінці."
+
+msgid "Hidden."
+msgstr "Приховано."
+
+msgid "%1$s Reason: %2$s"
+msgstr "%1$s Причина: %2$s"
+
+msgid "A site behind a password"
+msgstr "Сайт за паролем"
+
+msgid ""
+"For a staging site behind basic auth (the browser’s own username and password"
+" box). The scanner sends them only to this site’s own address, never to "
+"another host. Leave empty on a public site."
+msgstr ""
+"Для staging-сайту за базовою аутентифікацією (власне вікно браузера з іменем "
+"користувача та паролем). Сканер надсилає їх лише на власну адресу цього "
+"сайту, ніколи — на інший хост. Залиште порожнім для публічного сайту."
+
+msgid "Username"
+msgstr "Ім’я користувача"
+
+msgid "Password"
+msgstr "Пароль"
+
+msgid "A password is saved. Leave the field empty to keep it."
+msgstr "Пароль збережено. Залиште поле порожнім, щоб зберегти його."
+
+msgid "Stored in your database and sent with each scan request to this site."
+msgstr ""
+"Зберігається у вашій базі даних і надсилається з кожним запитом сканування на"
+" цей сайт."
+
+msgid "Forget the username and password"
+msgstr "Забути ім’я користувача та пароль"
+
+msgid ""
+"Maintenance mode is different: it answers every visitor with HTTP 503, and "
+"the scan cannot get past it. Switch it off while you scan, or let requests "
+"with the X-Lynbro-Accessibility header through it if your maintenance plugin "
+"allows that."
+msgstr ""
+"Режим технічного обслуговування відрізняється: він відповідає кожному "
+"відвідувачу HTTP 503, і сканування не може його обійти. Вимкніть його під час"
+" сканування або дозвольте запитам із заголовком X-Lynbro-Accessibility "
+"проходити через нього, якщо ваш плагін техобслуговування це підтримує."
+
+msgid ""
+"The page still asks for a password (HTTP 401). Check the username and "
+"password under Settings, “A site behind a password”."
+msgstr ""
+"Сторінка все ще запитує пароль (HTTP 401). Перевірте ім’я користувача та "
+"пароль у «Налаштування», «Сайт за паролем»."
+
+msgid ""
+"The page asks for a username and password (HTTP 401). If this is a staging "
+"site behind basic auth, enter them under Settings, “A site behind a "
+"password”."
+msgstr ""
+"Сторінка запитує ім’я користувача та пароль (HTTP 401). Якщо це staging-сайт "
+"за базовою аутентифікацією, введіть їх у «Налаштування» → «Сайт за паролем»."
+
+msgid ""
+"The site answered HTTP 503, which is what maintenance mode sends. Switch "
+"maintenance mode off while you scan, or let requests with the X-Lynbro-"
+"Accessibility header through it."
+msgstr ""
+"Сайт відповів HTTP 503, тобто режим технічного обслуговування. Вимкніть режим"
+" техобслуговування під час сканування або дозвольте запитам із заголовком "
+"X-Lynbro-Accessibility проходити через нього."
+
+msgid ""
+"This page is protected with a password, so the scanner only sees the password"
+" form. It was not checked."
+msgstr ""
+"Ця сторінка захищена паролем, тож сканер бачить лише форму введення пароля. "
+"Її не було перевірено."
+
+msgid "Checking page %1$s of %2$s: %3$s"
+msgstr "Перевірка сторінки %1$s із %2$s: %3$s"
+
+msgid "Checked so far: %1$s of %2$s."
+msgstr "Перевірено наразі: %1$s із %2$s."
+
+msgid "Finished. Pages checked in the browser: %s."
+msgstr "Завершено. Сторінок перевірено в браузері: %s."
+
+msgid ""
+"Stopped. Pages checked in the browser: %s. Start again to carry on with the "
+"pages not checked yet."
+msgstr ""
+"Зупинено. Сторінок перевірено в браузері: %s. Почніть знову, щоб продовжити з"
+" неперевіреними сторінками."
+
+msgid ""
+"%1$s contrast, focus and target-size findings recorded; %2$s markup findings "
+"looked up at desktop and phone width."
+msgstr ""
+"Зафіксовано результатів щодо контрастності, фокусу та розміру цільових "
+"елементів: %1$s; знайдено розміткових результатів: %2$s для ширини екрана "
+"десктопа й телефону."
+
+msgid ""
+"These pages could not be checked: they did not load in time, or the results "
+"could not be saved."
+msgstr ""
+"Ці сторінки не вдалося перевірити: вони не завантажилися вчасно або "
+"результати не вдалося зберегти."
+
+msgid ""
+"The pages do not load inside this screen, so nothing could be checked. A "
+"security plugin or the server probably sends \"X-Frame-Options: DENY\" or a "
+"Content-Security-Policy \"frame-ancestors\" rule for the whole site. Allowing"
+" the site to frame itself (SAMEORIGIN / 'self') fixes it; until then, use "
+"\"Check in browser\" on each page of the report."
+msgstr ""
+"Сторінки не завантажуються в цьому вікні, тож нічого не вдалося перевірити. "
+"Плагін безпеки або сервер, імовірно, надсилає для всього сайту \"X-Frame-"
+"Options: DENY\" або правило Content-Security-Policy \"frame-ancestors\". "
+"Дозвіл на вбудовування сайту самого в себе (SAMEORIGIN / 'self') це "
+"виправляє; до того часу використовуйте \"Перевірити в браузері\" на кожній "
+"сторінці звіту."
+
+msgid "Open this page in the report"
+msgstr "Відкрити цю сторінку у звіті"
+
+msgid "Browser check"
+msgstr "Перевірка в браузері"
+
+msgid "Check every page in the browser"
+msgstr "Перевірити кожну сторінку в браузері"
+
+msgid ""
+"Contrast, a visible focus ring and the size of tap targets come from the "
+"stylesheet, so they are measured in a browser, not read from the markup. This"
+" screen opens each page of the report here, at desktop width (1280 pixels) "
+"and at phone width (390 pixels), measures it and moves on."
+msgstr ""
+"Контрастність, видиме кільце фокусу та розмір елементів для натискання "
+"залежать від таблиці стилів, тож їх вимірюють у браузері, а не читають із "
+"розмітки. Цей екран відкриває кожну сторінку звіту тут, за ширини десктопа "
+"(1280 пікселів) і за ширини телефону (390 пікселів), вимірює її та переходить"
+" далі."
+
+msgid ""
+"It also looks every markup finding up on the painted page. A finding on an "
+"element that is not on screen at either width when the page loads (a block "
+"the theme hides, a closed menu or pop-up) stops counting, and so does the "
+"phone copy of a block a page builder prints twice, once for desktop and once "
+"for phones. Both stay listed on the page's report with the reason."
+msgstr ""
+"Він також шукає кожен результат у розмітці на відмальованій сторінці. "
+"Результат на елементі, який не видно на екрані за жодної з цих ширин під час "
+"завантаження сторінки (блок, який приховує тема, закрите меню або спливаюче "
+"вікно), не враховується, як і телефонна копія блока, який конструктор "
+"сторінок виводить двічі — окремо для десктопа та для телефонів. Обидва "
+"залишаються у звіті сторінки з поясненням."
+
+msgid ""
+"It runs in this browser tab, a few seconds per page. Keep the tab open and in"
+" front until it says it has finished; a browser slows down tabs it is not "
+"showing."
+msgstr ""
+"Це працює в цій вкладці браузера, по кілька секунд на сторінку. Тримайте "
+"вкладку відкритою й на передньому плані, доки не з’явиться повідомлення про "
+"завершення; браузер уповільнює вкладки, які не відображає."
+
+msgid "Checked in the browser so far: %1$s of %2$s scanned pages."
+msgstr "Перевірено в браузері наразі: проскановано сторінок %1$s із %2$s."
+
+msgid "Only this page: %s"
+msgstr "Лише ця сторінка: %s"
+
+msgid "Check other pages"
+msgstr "Перевірити інші сторінки"
+
+msgid "Which pages"
+msgstr "Які сторінки"
+
+msgid "Pages not checked in the browser yet"
+msgstr "Сторінки, ще не перевірені в браузері"
+
+msgid "Every scanned page, the ones checked longest ago first"
+msgstr "Усі проскановані сторінки, спершу ті, що були перевірені найдовше тому"
+
+msgid "Show these pages"
+msgstr "Показати ці сторінки"
+
+msgid ""
+"Every scanned page has been checked in the browser. Choose \"Every scanned "
+"page\" to check them again."
+msgstr ""
+"Усі проскановані сторінки вже перевірено в браузері. Виберіть \"Усі "
+"проскановані сторінки\", щоб перевірити їх знову."
+
+msgid ""
+"There are no scanned pages to check. Run a scan on the Overview tab first."
+msgstr ""
+"Немає просканованих сторінок для перевірки. Спершу запустіть сканування на "
+"вкладці Огляд."
+
+msgid "Check %s page in the browser"
+msgid_plural "Check %s pages in the browser"
+msgstr[0] "Перевірити %s сторінку в браузері"
+msgstr[1] "Перевірити %s сторінок у браузері"
+msgstr[2] "Перевірити %s сторінок у браузері"
+
+msgid "Desktop, 1280 pixels"
+msgstr "Десктоп, 1280 пікселів"
+
+msgid "Phone, 390 pixels"
+msgstr "Телефон, 390 пікселів"
+
+msgid ""
+"Contrast, focus and target size have been measured on %1$s of %2$s pages."
+msgstr ""
+"Контрастність, фокус і розмір цільових елементів виміряно на %1$s із %2$s "
+"сторінок."
+
+msgid "Check in the browser, at desktop and phone width"
+msgstr "Перевірити в браузері, за ширини десктопа та телефону"
+
+msgid "Open the page with the check running"
+msgstr "Відкрити сторінку з активною перевіркою"
+
+msgid "%s more listed, not counted"
+msgstr "Ще %s у списку, не враховано"
+
+msgid ""
+"Not counted: the browser check found this element off screen when the page "
+"loads, at desktop width and at phone width, so browsers leave it out of what "
+"a screen reader gets. If it is a menu, tab or pop-up that opens, check it "
+"while it is open."
+msgstr ""
+"Не враховано: під час завантаження сторінки ця перевірка виявила цей елемент "
+"поза екраном, за ширини десктопа та телефону, тож браузери не передають його "
+"до того, що отримує екранний читач. Якщо це меню, вкладка або спливаюче "
+"вікно, що відкривається, перевірте його, коли воно відкрите."
+
+msgid ""
+"Not counted: this is the phone copy of a block the page also prints for "
+"desktop, with the same problem. The desktop copy is counted; fixing the block"
+" fixes both."
+msgstr ""
+"Не враховано: це телефонна копія блока, який сторінка також виводить для "
+"десктопа, з тією самою проблемою. Десктопна копія враховується; виправлення "
+"блока виправить обидві."
+
+msgid "Is %s doing its job?"
+msgstr "Чи %s виконує свою роботу?"
+
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Ви вже користуєтеся ним кілька тижнів. Якщо він вам підходить, короткий "
+"відгук на WordPress.org допоможе іншим власникам сайтів знайти його — чесні, "
+"навіть критичні відгуки важливі."
+
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Ви вже користуєтеся ним кілька тижнів. Якщо він вам підходить — або якщо "
+"чогось не вистачає — повідомте нам на нашій публічній дорожній карті. Саме "
+"так ми вирішуємо, що розробляти далі."
+
+msgid "Write a review"
+msgstr "Написати відгук"
+
+msgid "(opens in a new tab)"
+msgstr "(відкривається у новій вкладці)"
+
+msgid "Share feedback"
+msgstr "Поділитися відгуком"
+
+msgid "Maybe later"
+msgstr "Можливо, пізніше"
+
+msgid "Don't ask again"
+msgstr "Більше не питати"
+
+msgid "Something not working? Ask for help"
+msgstr "Щось не працює? Попросіть допомогу"
+
+msgid "WooCommerce is active"
+msgstr "WooCommerce активний"
+
+msgid "a form plugin is active"
+msgstr "активний плагін форм"
+
+msgid "the site is set up for Denmark"
+msgstr "сайт налаштовано для Данії"
+
+msgid "comments are open"
+msgstr "коментарі відкриті"
+
+msgid "tracking tags are active"
+msgstr "активні теги відстеження"
+
+msgid "visitors can create accounts"
+msgstr "відвідувачі можуть створювати облікові записи"
+
+msgid "Suggested because %l."
+msgstr "Рекомендовано, оскільки %l."
+
+msgid "Suggested for this site"
+msgstr "Рекомендовано для цього сайту"
+
+msgid "Hide suggestions"
+msgstr "Сховати рекомендації"
+
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Інші плагіни Lynbro, які підходять для цього сайту. Нічого не встановлюється,"
+" доки ви не натиснете."
+
+msgid "All Lynbro plugins"
+msgstr "Усі плагіни Lynbro"
+
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent "
+"anywhere."
+msgstr ""
+"Відібрано з того, що вже використовується на цьому сайті — читається лише "
+"тут, нічого нікуди не надсилається."
+
+msgid "Image Optimizer"
+msgstr "Оптимізатор зображень"
+
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Конвертація у WebP та AVIF, оптимізація розміру та відкладене завантаження — "
+"все на вашому сервері."
+
+msgid "AI Studio"
+msgstr "AI Студія"
+
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no "
+"credits in between."
+msgstr ""
+"Створюйте та ілюструйте пости за допомогою AI на власному ключі OpenAI — без "
+"посередників і додаткових кредитів."
+
+msgid "Analytics"
+msgstr "Аналітика"
+
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Самостійна аналітика без cookies з воронками. Дані відвідувачів не залишають "
+"вашу базу даних."
+
+msgid "Tags"
+msgstr "Теги"
+
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel та інші без коду — кожен тег чекає "
+"на згоду."
+
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Форми з безкоштовним збереженням записів без обмежень, серверною перевіркою "
+"умовної логіки та підписаними вебхуками."
+
+msgid "Verify"
+msgstr "Перевірка"
+
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a "
+"one-time code by e-mail or SMS."
+msgstr ""
+"Виявляйте помилки в e-mail та телефонних номерах і підтверджуйте їх "
+"одноразовим кодом через e-mail або SMS."
+
+msgid "Cache"
+msgstr "Кеш"
+
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Надійне очищення кешу nginx FastCGI та Redis з перевіркою кожного очищення."
+
+msgid "Translate"
+msgstr "Переклад"
+
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Запускайте сайт кількома мовами з машинним перекладом на власному ключі "
+"OpenAI — без лімітів і оплати за слова."
+
+msgid "Shield"
+msgstr "Захист"
+
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes "
+"and the hardening switches every site needs."
+msgstr ""
+"Заголовки безпеки, HTTPS з HSTS, невеликий фаєрвол від атак та необхідні "
+"налаштування захисту."
+
+msgid "Anti-Spam"
+msgstr "Антиспам"
+
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Перевірка спаму на вашому сервері. Без акаунтів і підписок, кожне блокування "
+"з поясненням — і жодне повідомлення не втрачається."
+
+msgid "Login Guard"
+msgstr "Захист входу"
+
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with "
+"three ways back in."
+msgstr ""
+"Перенесення wp-login.php, обмеження невдалих входів і двофакторна "
+"автентифікація через додаток — з трьома способами відновлення."
+
+msgid "Cookie Consent"
+msgstr "Згода на cookies"
+
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject "
+"button and 35 languages."
+msgstr ""
+"Банер для GDPR та ePrivacy з Consent Mode v2, рівнозначною кнопкою Відхилити "
+"та 35 мовами."
+
+msgid "Activity Log"
+msgstr "Журнал активності"
+
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Хто, що, коли і звідки — фіксується на вашому сервері, з пошуком, експортом і"
+" видаленням за розкладом."
+
+msgid "Data Retention"
+msgstr "Зберігання даних"
+
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a "
+"schedule — with a dry run before every deletion."
+msgstr ""
+"Знаходьте, де зберігаються персональні дані у вашій базі, і видаляйте їх за "
+"розкладом — з тестовим запуском перед кожним видаленням."
+
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Скануйте кожну сторінку на відповідність WCAG 2.2 AA та виправляйте те, що "
+"можна безпечно. Без оверлеїв і лімітів сторінок."
+
+msgid "SEO"
+msgstr "SEO"
+
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Легка SEO з безкоштовною схемою LocalBusiness, sitemap та соціальними "
+"картками. Нічого не відправляється назовні."
+
+msgid "SMTP Mailer"
+msgstr "SMTP-розсилка"
+
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"E-mail WordPress через власний SMTP сервер — з журналом, повторною "
+"відправкою, резервним підключенням і сповіщеннями про збої."
+
+msgid "Social Feed"
+msgstr "Соціальна стрічка"
+
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr ""
+"Стрічка Instagram на вашому сайті без збереження Meta-токена у WordPress."
+
+msgid "Reviews Cache"
+msgstr "Кеш відгуків"
+
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "Показуйте свої Google-відгуки без API-ключа у WordPress."
+
+msgid "Links"
+msgstr "Посилання"
+
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Знаходьте биті посилання та керуйте редиректами на своєму сервері з "
+"поясненням кожного рішення."
+
+msgid "Danadresse Autofill"
+msgstr "Danadresse автозаповнення"
+
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, Gravity,"
+" Fluent, Formidable and EDD."
+msgstr ""
+"Автозаповнення та перевірка данських адрес для WooCommerce, WPForms, Gravity,"
+" Fluent, Formidable та EDD."
+
+msgid "Soge Lookup"
+msgstr "Soge Lookup"
+
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Пошук данських транспортних засобів (DMR) та компаній (CVR) за номером, VIN "
+"або CVR."
+
+msgid "CVR Checkout"
+msgstr "CVR Checkout"
+
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES) "
+"validation and an EAN/GLN field."
+msgstr ""
+"Данська B2B оплата для WooCommerce: автозаповнення компанії за CVR, перевірка"
+" CVR/EU-VAT (VIES) та поле EAN/GLN."
+
+msgid "Danish Shipping"
+msgstr "Danish Shipping"
+
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Безкоштовний вибір пункту видачі для PostNord і GLS Denmark на сторінці "
+"оформлення WooCommerce, а також зручні способи доставки."
+
+msgid "API Auth"
+msgstr "API Auth"
+
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Tokens для REST API з можливістю відкликання, з правами доступу та "
+"журналом відмов."
