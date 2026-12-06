@@ -239,7 +239,11 @@ function lynbro_a11y_scan_target( $target ) {
 		return array( 'page_id' => $page_id, 'status' => $response['status'], 'counts' => array(), 'note' => '' );
 	}
 
-	$doc = lynbro_a11y_load_document( $response['body'] );
+	// Script and style bodies are never checked, and parsed raw they leak
+	// JavaScript strings into the page as elements.
+	$kept = array();
+	$body = lynbro_a11y_protect_raw_text( $response['body'], $kept );
+	$doc  = lynbro_a11y_load_document( null === $body ? $response['body'] : $body );
 	if ( ! $doc ) {
 		lynbro_a11y_update_page_summary( $page_id, $response['status'], __( 'The page came back empty or could not be parsed as HTML.', 'lynbro-accessibility-checker' ) );
 		return array( 'page_id' => $page_id, 'status' => $response['status'], 'counts' => array(), 'note' => '' );
@@ -273,7 +277,9 @@ function lynbro_a11y_scan_target( $target ) {
  * @return array<int,array<string,mixed>> Findings.
  */
 function lynbro_a11y_scan_html( $html ) {
-	$doc = lynbro_a11y_load_document( $html );
+	$kept      = array();
+	$protected = lynbro_a11y_protect_raw_text( $html, $kept );
+	$doc       = lynbro_a11y_load_document( null === $protected ? $html : $protected );
 	if ( ! $doc ) {
 		return array();
 	}

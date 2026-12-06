@@ -4,7 +4,7 @@ Tags: accessibility, wcag, a11y, eaa, accessibility checker
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.2.3
+Stable tag: 0.2.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -318,6 +318,14 @@ screen makes.
 
 == Changelog ==
 
+= 0.2.4 =
+* Content fixes no longer break inline scripts. With "Say when a link opens a new window" (or another content fix) on, a post holding an inline script with HTML in a JavaScript string reached visitors with the script cut short and the rest of the post missing. Script and style blocks now pass through untouched.
+* The scan no longer reports images and links that exist only inside JavaScript strings of a theme.
+* Link text, alt text and new-window notes are compared in any case and language: "Детальніше", "Читати далі →", "LÆS MERE" and alt="Фото" are reported; "(відкривається в новому вікні)" — the note the plugin itself adds on Ukrainian sites — and German, Swedish, Norwegian, Dutch, French, Spanish and Polish notes count as warnings.
+* No more false "button with no name" for a submit or reset button without a value attribute (the browser labels it).
+* aria-hidden: a link that is itself hidden from screen readers but still focusable is reported; hidden form fields inside a hidden region are not.
+* A viewport with user-scalable=0 is reported like user-scalable=no.
+
 = 0.2.3 =
 * Readme and screens: the description says plainly that the scan covers the WCAG criteria software can test (the rest is the manual checklist), and that the one request leaving the site is the optional WordPress.org directory lookup on Lynbro → Our plugins.
 
@@ -358,6 +366,10 @@ screen makes.
 * First release.
 
 == Upgrade Notice ==
+
+= 0.2.4 =
+
+Update if you use the content fixes: posts with inline scripts are no longer cut short. Fewer false findings and more languages understood in the scan.
 
 = 0.2.3 =
 

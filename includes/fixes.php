@@ -262,7 +262,13 @@ function lynbro_a11y_filter_content( $content ) {
 		return $content;
 	}
 
-	$doc = lynbro_a11y_load_document( '<div id="lynbro-a11y-root">' . $content . '</div>' );
+	$kept      = array();
+	$protected = lynbro_a11y_protect_raw_text( $content, $kept );
+	if ( null === $protected ) {
+		return $content;
+	}
+
+	$doc = lynbro_a11y_load_document( '<div id="lynbro-a11y-root">' . $protected . '</div>' );
 	if ( ! $doc ) {
 		return $content;
 	}
@@ -293,6 +299,7 @@ function lynbro_a11y_filter_content( $content ) {
 	foreach ( $root->childNodes as $child ) {
 		$out .= $doc->saveHTML( $child );
 	}
+	$out = lynbro_a11y_restore_raw_text( $out, $kept );
 
 	return $out;
 }
@@ -484,7 +491,13 @@ function lynbro_a11y_filter_search_form( $form ) {
 		return $form;
 	}
 
-	$doc = lynbro_a11y_load_document( '<div id="lynbro-a11y-root">' . $form . '</div>' );
+	$kept      = array();
+	$protected = lynbro_a11y_protect_raw_text( $form, $kept );
+	if ( null === $protected ) {
+		return $form;
+	}
+
+	$doc = lynbro_a11y_load_document( '<div id="lynbro-a11y-root">' . $protected . '</div>' );
 	if ( ! $doc ) {
 		return $form;
 	}
@@ -511,6 +524,7 @@ function lynbro_a11y_filter_search_form( $form ) {
 	foreach ( $root->childNodes as $child ) {
 		$out .= $doc->saveHTML( $child );
 	}
+	$out = lynbro_a11y_restore_raw_text( $out, $kept );
 	return $out;
 }
 add_filter( 'get_search_form', 'lynbro_a11y_filter_search_form', 20 );

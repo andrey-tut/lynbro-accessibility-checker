@@ -75,6 +75,48 @@ function lynbro_a11y_load_document( $html ) {
 }
 
 /**
+ * Take script and style blocks out of HTML before libxml sees it.
+ *
+ * libxml ends a script at the first "</", not at "</script>", so markup inside
+ * a JavaScript string ('<div>…</div>') cut the script short: the scanner
+ * reported elements that were only JavaScript, and a content fix that wrote
+ * the post back gave visitors a broken script and lost everything after it
+ * (found 2026-12-04). Each block becomes a comment, which libxml keeps as it
+ * is, and lynbro_a11y_restore_raw_text() puts the original bytes back.
+ *
+ * @param string             $html HTML.
+ * @param array<int,string>  $kept Receives the blocks taken out, by number.
+ * @return string|null HTML with placeholders, or null when the pattern could not run.
+ */
+function lynbro_a11y_protect_raw_text( $html, &$kept ) {
+	$kept = array();
+	$out  = preg_replace_callback(
+		'#<(script|style)\b[^>]*>.*?</\1\s*>#is',
+		static function ( $m ) use ( &$kept ) {
+			$kept[] = $m[0];
+			return '<!--lynbro-a11y-keep-' . ( count( $kept ) - 1 ) . '-->';
+		},
+		(string) $html
+	);
+	return is_string( $out ) ? $out : null;
+}
+
+/**
+ * Put back the blocks lynbro_a11y_protect_raw_text() took out.
+ *
+ * @param string            $html HTML with placeholders.
+ * @param array<int,string> $kept The blocks.
+ * @return string
+ */
+function lynbro_a11y_restore_raw_text( $html, $kept ) {
+	$map = array();
+	foreach ( $kept as $i => $block ) {
+		$map[ '<!--lynbro-a11y-keep-' . $i . '-->' ] = $block;
+	}
+	return $map ? strtr( (string) $html, $map ) : (string) $html;
+}
+
+/**
  * An XPath object bound to a document.
  *
  * @param DOMDocument $doc Parsed document.
@@ -136,6 +178,34 @@ function lynbro_a11y_attr( $el, $name ) {
 function lynbro_a11y_text( $node ) {
 	$text = preg_replace( '/\s+/u', ' ', (string) $node->textContent );
 	return trim( (string) $text );
+}
+
+/**
+ * Lower-case text written by people, in any language.
+ *
+ * strtolower() only knows A–Z, so "Детальніше", "Фото" and "LÆS MERE" never
+ * matched the lower-case word lists and passed the scan they should fail.
+ *
+ * @param string $text Text.
+ * @return string
+ */
+function lynbro_a11y_lower( $text ) {
+	$text = (string) $text;
+	return function_exists( 'mb_strtolower' ) ? mb_strtolower( $text, 'UTF-8' ) : strtolower( $text );
+}
+
+/**
+ * Text with leading and trailing punctuation, arrows and quote marks removed.
+ *
+ * trim() with a character list works on bytes, so a list holding "→" or "»"
+ * also cut the last byte off a Cyrillic letter that happens to share it.
+ *
+ * @param string $text Text.
+ * @return string
+ */
+function lynbro_a11y_trim_punctuation( $text ) {
+	$text = (string) preg_replace( '/\s+/u', ' ', (string) $text );
+	return (string) preg_replace( '/^[\s\p{P}\p{S}]+|[\s\p{P}\p{S}]+$/u', '', $text );
 }
 
 /**
@@ -269,6 +339,11 @@ function lynbro_a11y_accessible_name( $el, $xpath ) {
 			$value = lynbro_a11y_attr( $el, 'value' );
 			if ( '' !== $value ) {
 				return $value;
+			}
+			// With no value attribute at all the browser labels the button itself
+			// ("Submit", "Reset"), and screen readers read that label.
+			if ( 'button' !== $type && ! $el->hasAttribute( 'value' ) ) {
+				return 'submit' === $type ? 'Submit' : 'Reset';
 			}
 		}
 		if ( 'image' === $type ) {

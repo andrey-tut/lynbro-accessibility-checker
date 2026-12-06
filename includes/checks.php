@@ -141,8 +141,12 @@ function lynbro_a11y_check_document( $doc, $xpath ) {
 
 	foreach ( lynbro_a11y_query( $xpath, '//meta[translate(@name,"VIEWPORT","viewport")="viewport"]' ) as $meta ) {
 		$content = strtolower( lynbro_a11y_attr( $meta, 'content' ) );
-		if ( false !== strpos( str_replace( ' ', '', $content ), 'user-scalable=no' ) ) {
-			$out[] = lynbro_a11y_finding( 'viewport_zoom_blocked', $meta, __( 'The viewport says user-scalable=no.', 'lynbro-accessibility-checker' ) );
+		if ( preg_match( '/user-scalable\s*=\s*(no|0)\b/', $content, $scalable ) ) {
+			$out[] = lynbro_a11y_finding(
+				'viewport_zoom_blocked',
+				$meta,
+				sprintf( /* translators: %s: the user-scalable value found, "no" or "0". */ __( 'The viewport says user-scalable=%s.', 'lynbro-accessibility-checker' ), $scalable[1] )
+			);
 			continue;
 		}
 		if ( preg_match( '/maximum-scale\s*=\s*([0-9.]+)/', $content, $m ) && (float) $m[1] < 2 ) {
@@ -412,8 +416,7 @@ function lynbro_a11y_link_text_without( $link, $ignore ) {
  * @return bool
  */
 function lynbro_a11y_alt_is_meaningless( $alt, $src ) {
-	$normalised = strtolower( trim( $alt ) );
-	$normalised = trim( $normalised, ".,:;!?-_ \t" );
+	$normalised = lynbro_a11y_lower( lynbro_a11y_trim_punctuation( $alt ) );
 
 	if ( '' === $normalised ) {
 		return false; // Empty alt is a decision, not a mistake; handled elsewhere.
@@ -560,9 +563,7 @@ function lynbro_a11y_check_links( $doc, $xpath ) {
  * @return bool
  */
 function lynbro_a11y_text_is_ambiguous( $text ) {
-	$normalised = strtolower( trim( (string) $text ) );
-	$normalised = trim( $normalised, " \t\n.,:;!?→>«»\"'" );
-	$normalised = preg_replace( '/\s+/u', ' ', $normalised );
+	$normalised = lynbro_a11y_lower( lynbro_a11y_trim_punctuation( $text ) );
 
 	$phrases = array(
 		'click here', 'click', 'here', 'read more', 'more', 'learn more', 'find out more',
@@ -595,9 +596,18 @@ function lynbro_a11y_text_is_ambiguous( $text ) {
  * @return bool
  */
 function lynbro_a11y_announces_new_window( $link, $name ) {
-	$haystack = strtolower( $name . ' ' . lynbro_a11y_attr( $link, 'title' ) . ' ' . lynbro_a11y_attr( $link, 'aria-label' ) );
-	foreach ( array( 'new window', 'new tab', 'nyt vindue', 'ny fane', 'нове вікно', 'новая вкладка' ) as $phrase ) {
-		if ( false !== strpos( $haystack, $phrase ) ) {
+	$haystack = lynbro_a11y_lower( $name . ' ' . lynbro_a11y_attr( $link, 'title' ) . ' ' . lynbro_a11y_attr( $link, 'aria-label' ) );
+	$phrases  = array(
+		'new window', 'new tab', 'nyt vindue', 'ny fane', 'nytt vindu', 'nytt fönster', 'ny flik',
+		'neuen fenster', 'neuem fenster', 'neuen tab', 'nieuw venster', 'nouvelle fenêtre', 'nouvel onglet',
+		'nueva ventana', 'nueva pestaña', 'nowym oknie', 'nowej karcie',
+		'нове вікно', 'новому вікні', 'нова вкладка', 'новій вкладці',
+		'новое окно', 'новом окне', 'новая вкладка', 'новой вкладке',
+	);
+	// The note our own fix appends, in the site's language, always counts.
+	$phrases[] = lynbro_a11y_lower( trim( __( '(opens in a new window)', 'lynbro-accessibility-checker' ), '() ' ) );
+	foreach ( $phrases as $phrase ) {
+		if ( '' !== $phrase && false !== strpos( $haystack, $phrase ) ) {
 			return true;
 		}
 	}
@@ -919,7 +929,7 @@ function lynbro_a11y_check_aria( $doc, $xpath ) {
 	foreach ( lynbro_a11y_query( $xpath, '//body//*[translate(@aria-hidden,"TRUE","true")="true"]' ) as $hidden ) {
 		$focusable = lynbro_a11y_query(
 			$xpath,
-			'.//a[@href] | .//button | .//input | .//select | .//textarea | .//*[@tabindex]',
+			'descendant-or-self::a[@href] | descendant-or-self::button | descendant-or-self::input[not(translate(@type,"HIDEN","hiden")="hidden")] | descendant-or-self::select | descendant-or-self::textarea | descendant-or-self::*[@tabindex]',
 			$hidden
 		);
 		foreach ( $focusable as $el ) {

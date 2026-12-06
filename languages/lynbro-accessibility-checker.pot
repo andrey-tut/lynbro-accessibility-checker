@@ -1,14 +1,14 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the lynbro-accessibility-checker 0.2.2 package.
+# This file is distributed under the same license as the lynbro-accessibility-checker 0.2.4 package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: lynbro-accessibility-checker 0.2.2\n"
+"Project-Id-Version: lynbro-accessibility-checker 0.2.4\n"
 "Report-Msgid-Bugs-To: https://soge.dk\n"
-"POT-Creation-Date: 2026-11-11 15:05+0100\n"
+"POT-Creation-Date: 2026-12-04 00:36+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -25,10 +25,10 @@ msgstr ""
 #: admin/ajax.php:71 admin/ajax.php:101 admin/ajax.php:125 admin/ajax.php:145
 #: admin/dashboard.php:21 admin/export.php:25 admin/fixes-page.php:22
 #: admin/manual-page.php:20 admin/report-page.php:22 admin/settings-page.php:21
-#: admin/statement-page.php:84 includes/lynbro-core/lynbro-core.php:764
-#: includes/lynbro-core/lynbro-core.php:1534
-#: includes/lynbro-core/lynbro-core.php:1739
-#: includes/lynbro-core/lynbro-core.php:1765
+#: admin/statement-page.php:84 includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
 msgid "Insufficient permissions."
 msgstr ""
 
@@ -71,9 +71,9 @@ msgstr ""
 msgid ""
 "The pages do not load inside this screen, so nothing could be checked. A "
 "security plugin or the server probably sends \"X-Frame-Options: DENY\" or a "
-"Content-Security-Policy \"frame-ancestors\" rule for the whole site. Allowing"
-" the site to frame itself (SAMEORIGIN / 'self') fixes it; until then, use "
-"\"Check in browser\" on each page of the report."
+"Content-Security-Policy \"frame-ancestors\" rule for the whole site. "
+"Allowing the site to frame itself (SAMEORIGIN / 'self') fixes it; until "
+"then, use \"Check in browser\" on each page of the report."
 msgstr ""
 
 #: admin/browser-page.php:172 admin/browser-page.php:251 admin/dashboard.php:52
@@ -99,9 +99,9 @@ msgstr ""
 #: admin/browser-page.php:185
 msgid ""
 "Contrast, a visible focus ring and the size of tap targets come from the "
-"stylesheet, so they are measured in a browser, not read from the markup. This"
-" screen opens each page of the report here, at desktop width (1280 pixels) "
-"and at phone width (390 pixels), measures it and moves on."
+"stylesheet, so they are measured in a browser, not read from the markup. "
+"This screen opens each page of the report here, at desktop width (1280 "
+"pixels) and at phone width (390 pixels), measures it and moves on."
 msgstr ""
 
 #: admin/browser-page.php:188
@@ -115,8 +115,8 @@ msgstr ""
 
 #: admin/browser-page.php:191
 msgid ""
-"It runs in this browser tab, a few seconds per page. Keep the tab open and in"
-" front until it says it has finished; a browser slows down tabs it is not "
+"It runs in this browser tab, a few seconds per page. Keep the tab open and "
+"in front until it says it has finished; a browser slows down tabs it is not "
 "showing."
 msgstr ""
 
@@ -178,7 +178,7 @@ msgstr ""
 
 #: admin/columns.php:45 admin/columns.php:50 admin/columns.php:202
 #: admin/dashboard.php:31 admin/menu.php:51 admin/menu.php:67
-#: includes/lynbro-core/lynbro-core.php:523
+#: includes/lynbro-core/lynbro-core.php:531
 msgid "Accessibility"
 msgstr ""
 
@@ -264,9 +264,9 @@ msgstr ""
 
 #: admin/dashboard.php:42
 msgid ""
-"Every published page, checked against WCAG 2.2 AA. There is no page limit and"
-" never will be — a scan that stops at twenty pages is a scan that hides the "
-"other four hundred."
+"Every published page, checked against WCAG 2.2 AA. There is no page limit "
+"and never will be — a scan that stops at twenty pages is a scan that hides "
+"the other four hundred."
 msgstr ""
 
 #: admin/dashboard.php:49 admin/statement-page.php:213
@@ -343,11 +343,11 @@ msgstr ""
 
 #: admin/dashboard.php:139
 msgid ""
-"There is no percentage here on purpose. No automated scan can tell you a site"
-" is accessible — automation reaches about a third of WCAG, and anyone selling"
-" you a compliance score is selling you the thing American regulators have "
-"started fining people for. The counts are the counts; the rest is on the "
-"Manual checks tab."
+"There is no percentage here on purpose. No automated scan can tell you a "
+"site is accessible — automation reaches about a third of WCAG, and anyone "
+"selling you a compliance score is selling you the thing American regulators "
+"have started fining people for. The counts are the counts; the rest is on "
+"the Manual checks tab."
 msgstr ""
 
 #: admin/dashboard.php:145
@@ -519,8 +519,8 @@ msgstr ""
 
 #: admin/fixes-page.php:120
 msgid ""
-"Pick something that stands out against your background. An outline nobody can"
-" see is the problem, not the fix."
+"Pick something that stands out against your background. An outline nobody "
+"can see is the problem, not the fix."
 msgstr ""
 
 #: admin/fixes-page.php:128
@@ -536,8 +536,8 @@ msgid ""
 "Heading levels are not on this list, and that is deliberate. Changing an h4 "
 "to an h3 means deciding what the author meant by it, and a plugin that "
 "quietly renumbers your headings has made a decision it cannot explain to you "
-"afterwards. The same goes for writing alt text nobody wrote, and for guessing"
-" at link text. The scan tells you where those are; you make the call."
+"afterwards. The same goes for writing alt text nobody wrote, and for "
+"guessing at link text. The scan tells you where those are; you make the call."
 msgstr ""
 
 #: admin/manual-page.php:34 admin/menu.php:25
@@ -551,8 +551,8 @@ msgstr ""
 #: admin/manual-page.php:40
 msgid ""
 "Automated testing reaches roughly a third of WCAG. Everything below needs "
-"somebody to open the site and look — which is exactly what a tool selling you"
-" a compliance badge is not telling you."
+"somebody to open the site and look — which is exactly what a tool selling "
+"you a compliance badge is not telling you."
 msgstr ""
 
 #: admin/manual-page.php:46
@@ -669,7 +669,7 @@ msgid "Check in browser"
 msgstr ""
 
 #: admin/report-page.php:126 admin/report-page.php:173
-#: admin/report-page.php:209 includes/fixes.php:385
+#: admin/report-page.php:209 includes/checks.php:608 includes/fixes.php:392
 msgid "(opens in a new window)"
 msgstr ""
 
@@ -778,8 +778,8 @@ msgstr ""
 #: admin/report-page.php:431
 msgid ""
 "Not counted: this is the phone copy of a block the page also prints for "
-"desktop, with the same problem. The desktop copy is counted; fixing the block"
-" fixes both."
+"desktop, with the same problem. The desktop copy is counted; fixing the "
+"block fixes both."
 msgstr ""
 
 #: admin/report-page.php:446
@@ -909,9 +909,9 @@ msgstr ""
 
 #: admin/settings-page.php:150
 msgid ""
-"These control how much your server does at a time, never how much of the site"
-" is scanned. A scan always covers everything; these only decide how long it "
-"takes."
+"These control how much your server does at a time, never how much of the "
+"site is scanned. A scan always covers everything; these only decide how long "
+"it takes."
 msgstr ""
 
 #: admin/settings-page.php:154
@@ -936,8 +936,8 @@ msgstr ""
 
 #: admin/settings-page.php:177
 msgid ""
-"Of the PHP memory limit. The scan pauses and carries on next tick rather than"
-" dying halfway."
+"Of the PHP memory limit. The scan pauses and carries on next tick rather "
+"than dying halfway."
 msgstr ""
 
 #: admin/settings-page.php:181
@@ -976,9 +976,9 @@ msgstr ""
 
 #: admin/settings-page.php:207
 msgid ""
-"For a staging site behind basic auth (the browser’s own username and password"
-" box). The scanner sends them only to this site’s own address, never to "
-"another host. Leave empty on a public site."
+"For a staging site behind basic auth (the browser’s own username and "
+"password box). The scanner sends them only to this site’s own address, never "
+"to another host. Leave empty on a public site."
 msgstr ""
 
 #: admin/settings-page.php:212
@@ -1020,8 +1020,8 @@ msgstr ""
 #: admin/settings-page.php:251
 msgid ""
 "Everything this plugin knows is in your own database; the scan results are "
-"not sent to any outside service. The export is the whole report as a file you"
-" can keep, hand to a supplier, or send to an assessor."
+"not sent to any outside service. The export is the whole report as a file "
+"you can keep, hand to a supplier, or send to an assessor."
 msgstr ""
 
 #: admin/settings-page.php:255
@@ -1091,10 +1091,10 @@ msgstr ""
 
 #: admin/statement-page.php:138
 msgid ""
-"This is a writing aid, not legal advice. It does not decide whether the rules"
-" apply to you or what your statement must contain where you are, and it does "
-"not certify the site. The statement is published under your name, so read it "
-"and correct it before you publish it."
+"This is a writing aid, not legal advice. It does not decide whether the "
+"rules apply to you or what your statement must contain where you are, and it "
+"does not certify the site. The statement is published under your name, so "
+"read it and correct it before you publish it."
 msgstr ""
 
 #: admin/statement-page.php:145
@@ -1202,8 +1202,8 @@ msgstr ""
 
 #: admin/statement-page.php:262
 msgid ""
-"Optional. Anything you will not make accessible because the cost would be out"
-" of proportion, and why. Leave empty if there is nothing."
+"Optional. Anything you will not make accessible because the cost would be "
+"out of proportion, and why. Leave empty if there is nothing."
 msgstr ""
 
 #: admin/statement-page.php:266
@@ -1223,9 +1223,9 @@ msgstr ""
 #: admin/statement-page.php:276
 msgid ""
 "Optional. Where people can turn if they are not satisfied with your answer: "
-"the authority that supervises accessibility in your country, with its contact"
-" details. One paragraph per line; web addresses and email addresses become "
-"links."
+"the authority that supervises accessibility in your country, with its "
+"contact details. One paragraph per line; web addresses and email addresses "
+"become links."
 msgstr ""
 
 #: admin/statement-page.php:282
@@ -1236,9 +1236,9 @@ msgstr ""
 #: admin/statement-page.php:288
 msgid ""
 "Checked against the Danish authorities’ own pages in November 2026. It "
-"replaces what is in the field. Danish public bodies are under a different law"
-" and publish their statement through Digitaliseringsstyrelsen’s own solution "
-"(was.digst.dk), not with this page."
+"replaces what is in the field. Danish public bodies are under a different "
+"law and publish their statement through Digitaliseringsstyrelsen’s own "
+"solution (was.digst.dk), not with this page."
 msgstr ""
 
 #: admin/statement-page.php:298
@@ -1268,138 +1268,139 @@ msgstr ""
 msgid "lang=\"%s\" is not a language tag."
 msgstr ""
 
-#: includes/checks.php:145
-msgid "The viewport says user-scalable=no."
+#: includes/checks.php:148
+#, php-format
+msgid "The viewport says user-scalable=%s."
 msgstr ""
 
-#: includes/checks.php:152
+#: includes/checks.php:156
 #, php-format
 msgid "The viewport caps zoom at %s."
 msgstr ""
 
-#: includes/checks.php:225
+#: includes/checks.php:229
 #, php-format
 msgid "An h%d with no text."
 msgstr ""
 
-#: includes/checks.php:239
+#: includes/checks.php:243
 #, php-format
 msgid "h%1$d is followed by h%2$d."
 msgstr ""
 
-#: includes/checks.php:257
+#: includes/checks.php:261
 #, php-format
 msgid "%d first-level heading on this page."
 msgid_plural "%d first-level headings on this page."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/checks.php:291
+#: includes/checks.php:295
 msgid "The image is the only content of the link, and has no alt attribute."
 msgstr ""
 
-#: includes/checks.php:302
+#: includes/checks.php:306
 msgid "The image is the only content of the link, and its alt text is empty."
 msgstr ""
 
-#: includes/checks.php:311
+#: includes/checks.php:315
 #, php-format
 msgid "The alt text is \"%s\"."
 msgstr ""
 
-#: includes/checks.php:321
+#: includes/checks.php:325
 #, php-format
 msgid "The alt text is %d characters long."
 msgstr ""
 
-#: includes/checks.php:470
+#: includes/checks.php:473
 #, php-format
 msgid "Image: %s"
 msgstr ""
 
-#: includes/checks.php:507 includes/checks.php:531
+#: includes/checks.php:510 includes/checks.php:534
 #, php-format
 msgid "The link points at %s."
 msgstr ""
 
-#: includes/checks.php:516 includes/checks.php:522 includes/checks.php:536
+#: includes/checks.php:519 includes/checks.php:525 includes/checks.php:539
 #, php-format
 msgid "The link reads \"%s\"."
 msgstr ""
 
-#: includes/checks.php:640
+#: includes/checks.php:650
 #, php-format
 msgid "The only hint is the placeholder \"%s\"."
 msgstr ""
 
-#: includes/checks.php:656
+#: includes/checks.php:666
 #, php-format
 msgid "This field asks for something autocomplete=\"%s\" would fill in."
 msgstr ""
 
-#: includes/checks.php:669
+#: includes/checks.php:679
 #, php-format
 msgid "The label points at id \"%s\", which is not on the page."
 msgstr ""
 
-#: includes/checks.php:681
+#: includes/checks.php:691
 #, php-format
 msgid "id=\"%1$s\" is on %2$d elements."
 msgstr ""
 
-#: includes/checks.php:702
+#: includes/checks.php:712
 #, php-format
 msgid "Field name=\"%s\"."
 msgstr ""
 
-#: includes/checks.php:705
+#: includes/checks.php:715
 #, php-format
 msgid "An input of type \"%s\"."
 msgstr ""
 
-#: includes/checks.php:788
+#: includes/checks.php:798
 #, php-format
 msgid "A table with %d rows and no th cells."
 msgstr ""
 
-#: includes/checks.php:847
+#: includes/checks.php:857
 #, php-format
 msgid "%d audio player on this page."
 msgid_plural "%d audio players on this page."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/checks.php:874
+#: includes/checks.php:884
 #, php-format
 msgid "The frame loads from %s."
 msgstr ""
 
-#: includes/checks.php:910
+#: includes/checks.php:920
 #, php-format
 msgid "%1$s points at \"%2$s\", which is not on the page."
 msgstr ""
 
-#: includes/checks.php:935
+#: includes/checks.php:945
 #, php-format
 msgid "A <%s> inside aria-hidden=\"true\" can still be tabbed to."
 msgstr ""
 
-#: includes/checks.php:948
+#: includes/checks.php:958
 #, php-format
 msgid "role=\"%s\" is not an ARIA role."
 msgstr ""
 
-#: includes/checks.php:961
+#: includes/checks.php:971
 #, php-format
 msgid "tabindex=\"%s\"."
 msgstr ""
 
-#: includes/checks.php:1010
+#: includes/checks.php:1020
 #, php-format
 msgid "A <%s> element."
 msgstr ""
 
-#: includes/checks.php:1048
+#: includes/checks.php:1058
 #, php-format
 msgid "Contrast is %1$s:1 where %2$s:1 is needed (%3$s on %4$s)."
 msgstr ""
@@ -1416,8 +1417,8 @@ msgstr ""
 
 #: includes/fixes.php:38
 msgid ""
-"It never invents alt text. An image with nothing saved in the library is left"
-" alone and stays in the report."
+"It never invents alt text. An image with nothing saved in the library is "
+"left alone and stays in the report."
 msgstr ""
 
 #: includes/fixes.php:42
@@ -1488,8 +1489,8 @@ msgstr ""
 
 #: includes/fixes.php:67
 msgid ""
-"Gives an untitled embed in your content a title naming what it is — \"YouTube"
-" video\", \"Google Maps map\" and so on."
+"Gives an untitled embed in your content a title naming what it is — "
+"\"YouTube video\", \"Google Maps map\" and so on."
 msgstr ""
 
 #: includes/fixes.php:68
@@ -1526,8 +1527,8 @@ msgstr ""
 
 #: includes/fixes.php:80
 msgid ""
-"Runs in the browser, because by the time WordPress knows the theme skipped it"
-" the tag has already been sent."
+"Runs in the browser, because by the time WordPress knows the theme skipped "
+"it the tag has already been sent."
 msgstr ""
 
 #: includes/fixes.php:84
@@ -1564,47 +1565,47 @@ msgstr ""
 msgid "Skip to content"
 msgstr ""
 
-#: includes/fixes.php:439 includes/fixes.php:440 includes/fixes.php:441
+#: includes/fixes.php:446 includes/fixes.php:447 includes/fixes.php:448
 msgid "YouTube video"
 msgstr ""
 
-#: includes/fixes.php:442
+#: includes/fixes.php:449
 msgid "Vimeo video"
 msgstr ""
 
-#: includes/fixes.php:443 includes/fixes.php:444
+#: includes/fixes.php:450 includes/fixes.php:451
 msgid "Google Maps map"
 msgstr ""
 
-#: includes/fixes.php:445
+#: includes/fixes.php:452
 msgid "OpenStreetMap map"
 msgstr ""
 
-#: includes/fixes.php:446
+#: includes/fixes.php:453
 msgid "Spotify player"
 msgstr ""
 
-#: includes/fixes.php:447
+#: includes/fixes.php:454
 msgid "SoundCloud player"
 msgstr ""
 
-#: includes/fixes.php:448
+#: includes/fixes.php:455
 msgid "Facebook post"
 msgstr ""
 
-#: includes/fixes.php:449
+#: includes/fixes.php:456
 msgid "Instagram post"
 msgstr ""
 
-#: includes/fixes.php:450
+#: includes/fixes.php:457
 msgid "Dailymotion video"
 msgstr ""
 
-#: includes/fixes.php:502
+#: includes/fixes.php:515
 msgid "Search"
 msgstr ""
 
-#: includes/fixes.php:536
+#: includes/fixes.php:550
 msgid "Comment"
 msgstr ""
 
@@ -1721,384 +1722,424 @@ msgid ""
 msgstr ""
 
 #: includes/lynbro-core/lynbro-core.php:495
-msgid "Translate"
+msgid "Booking"
 msgstr ""
 
 #: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:500
 msgid ""
 "Run your site in several languages, with machine translation on your own "
 "OpenAI key — nothing metered, nothing sold by the word."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:499
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:507
 msgid "Shield"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:500
+#: includes/lynbro-core/lynbro-core.php:508
 msgid ""
 "Security headers, HTTPS with HSTS, a small firewall against injection probes "
 "and the hardening switches every site needs."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:503
+#: includes/lynbro-core/lynbro-core.php:511
 msgid "Anti-Spam"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:504
+#: includes/lynbro-core/lynbro-core.php:512
 msgid ""
 "Spam checks that run on your own server. No account, no subscription, every "
 "block says why — and a held message is never lost."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:507
+#: includes/lynbro-core/lynbro-core.php:515
 msgid "Login Guard"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:508
+#: includes/lynbro-core/lynbro-core.php:516
 msgid ""
 "Move wp-login.php, limit failed sign-ins and add app-based two-factor — with "
 "three ways back in."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:511
+#: includes/lynbro-core/lynbro-core.php:519
 msgid "Cookie Consent"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:512
+#: includes/lynbro-core/lynbro-core.php:520
 msgid ""
 "A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject "
 "button and 35 languages."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:515
+#: includes/lynbro-core/lynbro-core.php:523
 msgid "Activity Log"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:516
+#: includes/lynbro-core/lynbro-core.php:524
 msgid ""
 "Who did what, when and from where — written down on your own server, "
 "searchable, exportable, and deleted on your schedule."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:519
+#: includes/lynbro-core/lynbro-core.php:527
 msgid "Data Retention"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:520
+#: includes/lynbro-core/lynbro-core.php:528
 msgid ""
 "Find where personal data actually sits in your database, then delete it on a "
 "schedule — with a dry run before every deletion."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:524
+#: includes/lynbro-core/lynbro-core.php:532
 msgid ""
 "Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
 "overlay, no page limit."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:527
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:539
 msgid "SEO"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:528
+#: includes/lynbro-core/lynbro-core.php:540
 msgid ""
 "Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
 "phones home."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:531
+#: includes/lynbro-core/lynbro-core.php:543
 msgid "SMTP Mailer"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:532
+#: includes/lynbro-core/lynbro-core.php:544
 msgid ""
 "WordPress email through your own SMTP server — with an email log, resend, a "
 "backup connection and failure alerts."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:535
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the "
+"last edit and approval by typing the exact recipient count."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:551
 msgid "Social Feed"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:536
+#: includes/lynbro-core/lynbro-core.php:552
 msgid ""
 "An Instagram feed on your site without a Meta token stored in WordPress."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:539
+#: includes/lynbro-core/lynbro-core.php:555
 msgid "Reviews Cache"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:540
+#: includes/lynbro-core/lynbro-core.php:556
 msgid "Show your Google reviews without putting an API key in WordPress."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:543
+#: includes/lynbro-core/lynbro-core.php:559
 msgid "Links"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:544
+#: includes/lynbro-core/lynbro-core.php:560
 msgid ""
 "Find broken links and manage redirects on your own server, with the reason "
 "for every verdict."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:547
+#: includes/lynbro-core/lynbro-core.php:563
 msgid "Danadresse Autofill"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:548
+#: includes/lynbro-core/lynbro-core.php:564
 msgid ""
-"Danish address autocomplete and validation for WooCommerce, WPForms, Gravity,"
-" Fluent, Formidable and EDD."
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:551
+#: includes/lynbro-core/lynbro-core.php:567
 msgid "Soge Lookup"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:552
+#: includes/lynbro-core/lynbro-core.php:568
 msgid ""
 "Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
 "number."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:555
+#: includes/lynbro-core/lynbro-core.php:571
 msgid "CVR Checkout"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:556
+#: includes/lynbro-core/lynbro-core.php:572
 msgid ""
 "Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES) "
 "validation and an EAN/GLN field."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:559
+#: includes/lynbro-core/lynbro-core.php:575
 msgid "Danish Shipping"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:560
+#: includes/lynbro-core/lynbro-core.php:576
 msgid ""
 "Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
 "checkout, plus clean shipping methods."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:563
+#: includes/lynbro-core/lynbro-core.php:579
 msgid "API Auth"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:564
+#: includes/lynbro-core/lynbro-core.php:580
 msgid ""
 "JSON Web Tokens for the REST API that you can actually revoke, with scopes "
 "and a journal of refusals."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:775
+#: includes/lynbro-core/lynbro-core.php:791
 msgid "Lynbro plugins"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:776
+#: includes/lynbro-core/lynbro-core.php:792
 msgid ""
 "Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no "
 "credits, your data stays on your site."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:783
+#: includes/lynbro-core/lynbro-core.php:799
 msgid "More from Lynbro"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:784
+#: includes/lynbro-core/lynbro-core.php:800
 msgid ""
 "The rest of the suite. What is already on this site is marked; nothing "
 "installs without you asking for it."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:808
+#: includes/lynbro-core/lynbro-core.php:824
 msgid "Active"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:810
+#: includes/lynbro-core/lynbro-core.php:826
 msgid "Installed"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:812
+#: includes/lynbro-core/lynbro-core.php:828
 msgid "On WordPress.org"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:814
+#: includes/lynbro-core/lynbro-core.php:830
 msgid "Coming soon"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:821
+#: includes/lynbro-core/lynbro-core.php:837
 msgid "Activate"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:823
-#: includes/lynbro-core/lynbro-core.php:1447
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
 msgid "Install now"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:826
-#: includes/lynbro-core/lynbro-core.php:1451
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
 msgid "View on WordPress.org"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:828
-#: includes/lynbro-core/lynbro-core.php:1453
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
 msgid "Learn more"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:837
+#: includes/lynbro-core/lynbro-core.php:853
 msgid "About Lynbro"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:838
+#: includes/lynbro-core/lynbro-core.php:854
 msgid ""
 "Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
-"free cores — no credits, no paywalls on the essentials, your data on your own"
-" site. Made in Denmark."
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:840
+#: includes/lynbro-core/lynbro-core.php:856
 msgid "Visit Lynbro"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:841
+#: includes/lynbro-core/lynbro-core.php:857
 msgid "Suggest a feature or report a bug"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:843
+#: includes/lynbro-core/lynbro-core.php:859
 msgid ""
-"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — nothing"
-" is sent from your site."
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:869
+#: includes/lynbro-core/lynbro-core.php:885
 #, php-format
 msgid ""
 "Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on "
 "this site)."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1334
+#: includes/lynbro-core/lynbro-core.php:1350
 #, php-format
 msgid "Is %s doing its job?"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1338
+#: includes/lynbro-core/lynbro-core.php:1354
 msgid ""
 "You have used it for a couple of weeks now. If it works for you, a short "
 "review on WordPress.org helps other site owners find it — honest ones, "
 "critical ones included."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1340
+#: includes/lynbro-core/lynbro-core.php:1356
 msgid ""
 "You have used it for a couple of weeks now. If it works for you — or if "
 "something is missing — tell us on our public roadmap. That is how we decide "
 "what to build next."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1345
+#: includes/lynbro-core/lynbro-core.php:1361
 msgid "Write a review"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1345
-#: includes/lynbro-core/lynbro-core.php:1347
-#: includes/lynbro-core/lynbro-core.php:1353
-#: includes/lynbro-core/lynbro-core.php:1451
-#: includes/lynbro-core/lynbro-core.php:1453
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
 msgid "(opens in a new tab)"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1347
+#: includes/lynbro-core/lynbro-core.php:1363
 msgid "Share feedback"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1349
+#: includes/lynbro-core/lynbro-core.php:1365
 msgid "Maybe later"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1350
+#: includes/lynbro-core/lynbro-core.php:1366
 msgid "Don't ask again"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1353
+#: includes/lynbro-core/lynbro-core.php:1369
 msgid "Something not working? Ask for help"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1407
+#: includes/lynbro-core/lynbro-core.php:1423
 msgid "WooCommerce is active"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1408
+#: includes/lynbro-core/lynbro-core.php:1424
 msgid "a form plugin is active"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1409
+#: includes/lynbro-core/lynbro-core.php:1425
 msgid "the site is set up for Denmark"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1410
+#: includes/lynbro-core/lynbro-core.php:1426
 msgid "comments are open"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1411
+#: includes/lynbro-core/lynbro-core.php:1427
 msgid "tracking tags are active"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1412
+#: includes/lynbro-core/lynbro-core.php:1428
 msgid "visitors can create accounts"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1421
+#: includes/lynbro-core/lynbro-core.php:1437
 msgid "Suggested because %l."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1475
-#: includes/lynbro-core/lynbro-core.php:1506
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
 msgid "Suggested for this site"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1476
+#: includes/lynbro-core/lynbro-core.php:1492
 msgid "Hide suggestions"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1478
+#: includes/lynbro-core/lynbro-core.php:1494
 msgid ""
 "Other Lynbro plugins that fit what this site uses. Nothing is installed "
 "unless you click."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1479
+#: includes/lynbro-core/lynbro-core.php:1495
 msgid "All Lynbro plugins"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1507
+#: includes/lynbro-core/lynbro-core.php:1523
 msgid ""
 "Picked from what this site already uses — read on this site, nothing is sent "
 "anywhere."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1626
+#: includes/lynbro-core/lynbro-core.php:1642
 msgid "Tools"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1627
+#: includes/lynbro-core/lynbro-core.php:1643
 msgid ""
 "Export this plugin&#8217;s settings as a JSON backup, or reset them to "
 "defaults. 100% local — nothing leaves your site."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1633
+#: includes/lynbro-core/lynbro-core.php:1649
 msgid "Export settings (JSON)"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1635
+#: includes/lynbro-core/lynbro-core.php:1651
 msgid "Reset all settings to defaults?"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1639
+#: includes/lynbro-core/lynbro-core.php:1655
 msgid "Reset to defaults"
 msgstr ""
 
@@ -2109,8 +2150,8 @@ msgstr ""
 #: includes/manual.php:40
 msgid ""
 "Open each video and read the captions along with the audio. Automatic "
-"captions are usually wrong about names, prices and Danish place names — which"
-" is exactly the part that matters."
+"captions are usually wrong about names, prices and Danish place names — "
+"which is exactly the part that matters."
 msgstr ""
 
 #: includes/manual.php:45
@@ -2130,8 +2171,8 @@ msgstr ""
 
 #: includes/manual.php:52
 msgid ""
-"Turn off the site stylesheet, or read the page in reader mode. If the sidebar"
-" arrives in the middle of an article, the source order is wrong."
+"Turn off the site stylesheet, or read the page in reader mode. If the "
+"sidebar arrives in the middle of an article, the source order is wrong."
 msgstr ""
 
 #: includes/manual.php:57
@@ -2282,8 +2323,8 @@ msgstr ""
 
 #: includes/manual.php:142
 msgid ""
-"New in WCAG 2.2. A password field must allow pasting, and a CAPTCHA that asks"
-" people to recognise objects or transcribe text fails this outright."
+"New in WCAG 2.2. A password field must allow pasting, and a CAPTCHA that "
+"asks people to recognise objects or transcribe text fails this outright."
 msgstr ""
 
 #: includes/manual.php:244
@@ -2379,8 +2420,8 @@ msgstr ""
 
 #: includes/rules.php:78
 msgid ""
-"Screen reader users jump straight to the main content instead of listening to"
-" the menu on every page. With no <main> there is nothing to jump to."
+"Screen reader users jump straight to the main content instead of listening "
+"to the menu on every page. With no <main> there is nothing to jump to."
 msgstr ""
 
 #: includes/rules.php:79
@@ -2402,8 +2443,8 @@ msgstr ""
 
 #: includes/rules.php:88
 msgid ""
-"Add a link to the main content as the first focusable element on the page, or"
-" switch on the skip link fix."
+"Add a link to the main content as the first focusable element on the page, "
+"or switch on the skip link fix."
 msgstr ""
 
 #: includes/rules.php:97
@@ -2507,14 +2548,14 @@ msgstr ""
 
 #: includes/rules.php:154
 msgid ""
-"Alt text is read out in one uninterrupted breath. Past roughly 150 characters"
-" people stop being able to hold it."
+"Alt text is read out in one uninterrupted breath. Past roughly 150 "
+"characters people stop being able to hold it."
 msgstr ""
 
 #: includes/rules.php:155
 msgid ""
-"Shorten the alt text to the essentials and put the detail in the page text or"
-" a caption, where everyone can read it."
+"Shorten the alt text to the essentials and put the detail in the page text "
+"or a caption, where everyone can read it."
 msgstr ""
 
 #: includes/rules.php:162
@@ -2539,8 +2580,8 @@ msgstr ""
 
 #: includes/rules.php:172
 msgid ""
-"An <input type=\"image\"> is a button. Without alt text nobody using a screen"
-" reader knows what pressing it does."
+"An <input type=\"image\"> is a button. Without alt text nobody using a "
+"screen reader knows what pressing it does."
 msgstr ""
 
 #: includes/rules.php:173
@@ -2631,11 +2672,11 @@ msgstr ""
 
 #: includes/rules.php:233
 msgid ""
-"A new tab moves the keyboard focus somewhere else and breaks the back button."
-" Sighted people notice; screen reader users often do not. This is a level AAA"
-" criterion, so it is not required for the AA conformance the European "
-"Accessibility Act works to — it is here because it is cheap to fix and people"
-" notice."
+"A new tab moves the keyboard focus somewhere else and breaks the back "
+"button. Sighted people notice; screen reader users often do not. This is a "
+"level AAA criterion, so it is not required for the AA conformance the "
+"European Accessibility Act works to — it is here because it is cheap to fix "
+"and people notice."
 msgstr ""
 
 #: includes/rules.php:234
@@ -2651,8 +2692,8 @@ msgstr ""
 #: includes/rules.php:246
 msgid ""
 "A PDF or Office file linked from the page is part of its content, and the "
-"same rules apply to it. Scanned or untagged PDFs have no headings, no reading"
-" order and no text a screen reader can find."
+"same rules apply to it. Scanned or untagged PDFs have no headings, no "
+"reading order and no text a screen reader can find."
 msgstr ""
 
 #: includes/rules.php:247
@@ -2668,14 +2709,14 @@ msgstr ""
 
 #: includes/rules.php:255
 msgid ""
-"A button announced only as \"button\" gives no reason to press it — and it is"
-" usually the one that submits the form."
+"A button announced only as \"button\" gives no reason to press it — and it "
+"is usually the one that submits the form."
 msgstr ""
 
 #: includes/rules.php:256
 msgid ""
-"Put text in the button, or give it an aria-label. For <input type=\"submit\">"
-" use the value attribute."
+"Put text in the button, or give it an aria-label. For <input "
+"type=\"submit\"> use the value attribute."
 msgstr ""
 
 #: includes/rules.php:263
@@ -2684,8 +2725,8 @@ msgstr ""
 
 #: includes/rules.php:264
 msgid ""
-"Without href an anchor is not focusable. Anyone who cannot use a mouse cannot"
-" reach it at all."
+"Without href an anchor is not focusable. Anyone who cannot use a mouse "
+"cannot reach it at all."
 msgstr ""
 
 #: includes/rules.php:265
@@ -2716,8 +2757,8 @@ msgstr ""
 
 #: includes/rules.php:284
 msgid ""
-"The placeholder disappears the moment someone starts typing, so anyone who is"
-" interrupted has lost the question. It is also usually too faint to read."
+"The placeholder disappears the moment someone starts typing, so anyone who "
+"is interrupted has lost the question. It is also usually too faint to read."
 msgstr ""
 
 #: includes/rules.php:285
@@ -2732,8 +2773,8 @@ msgstr ""
 
 #: includes/rules.php:293
 msgid ""
-"The label looks right on screen and is connected to nothing. Clicking it does"
-" not focus the field, and screen readers do not pair them."
+"The label looks right on screen and is connected to nothing. Clicking it "
+"does not focus the field, and screen readers do not pair them."
 msgstr ""
 
 #: includes/rules.php:294
@@ -2833,9 +2874,9 @@ msgstr ""
 
 #: includes/rules.php:352
 msgid ""
-"Add a <track kind=\"captions\"> to the video, or captions in the platform you"
-" host it on. Only you can confirm the captions are correct — automatic ones "
-"usually are not."
+"Add a <track kind=\"captions\"> to the video, or captions in the platform "
+"you host it on. Only you can confirm the captions are correct — automatic "
+"ones usually are not."
 msgstr ""
 
 #: includes/rules.php:359
@@ -2844,8 +2885,8 @@ msgstr ""
 
 #: includes/rules.php:360
 msgid ""
-"Spoken audio with no written version excludes anyone who cannot hear it — and"
-" anyone in an open-plan office."
+"Spoken audio with no written version excludes anyone who cannot hear it — "
+"and anyone in an open-plan office."
 msgstr ""
 
 #: includes/rules.php:361
@@ -2945,8 +2986,8 @@ msgstr ""
 
 #: includes/rules.php:419
 msgid ""
-"Darken the text or lighten the background until the ratio is at least 4.5:1 —"
-" or 3:1 for text at 24px, or 19px bold."
+"Darken the text or lighten the background until the ratio is at least 4.5:1 "
+"— or 3:1 for text at 24px, or 19px bold."
 msgstr ""
 
 #: includes/rules.php:428
@@ -2956,8 +2997,8 @@ msgstr ""
 #: includes/rules.php:429
 msgid ""
 "This one is measured with the colours the browser actually painted, "
-"stylesheet and all. Below 4.5:1 a large share of your visitors over fifty are"
-" straining to read it."
+"stylesheet and all. Below 4.5:1 a large share of your visitors over fifty "
+"are straining to read it."
 msgstr ""
 
 #: includes/rules.php:430
@@ -3078,8 +3119,8 @@ msgstr ""
 
 #: includes/scanner.php:213
 msgid ""
-"This server has no DOM extension for PHP, so pages cannot be parsed. Ask your"
-" host to enable ext-dom."
+"This server has no DOM extension for PHP, so pages cannot be parsed. Ask "
+"your host to enable ext-dom."
 msgstr ""
 
 #: includes/scanner.php:214
@@ -3093,11 +3134,11 @@ msgstr ""
 
 #: includes/scanner.php:238
 msgid ""
-"This page is protected with a password, so the scanner only sees the password"
-" form. It was not checked."
+"This page is protected with a password, so the scanner only sees the "
+"password form. It was not checked."
 msgstr ""
 
-#: includes/scanner.php:244
+#: includes/scanner.php:248
 msgid "The page came back empty or could not be parsed as HTML."
 msgstr ""
 
@@ -3136,10 +3177,10 @@ msgstr ""
 #: includes/statement.php:344
 #, php-format
 msgid ""
-"%1$s wants everyone to be able to use %2$s, including people who use a screen"
-" reader, only a keyboard, magnification or other assistive technology. This "
-"statement describes how accessible the website is today and how to tell us "
-"about a problem."
+"%1$s wants everyone to be able to use %2$s, including people who use a "
+"screen reader, only a keyboard, magnification or other assistive technology. "
+"This statement describes how accessible the website is today and how to tell "
+"us about a problem."
 msgstr ""
 
 #: includes/statement.php:355
@@ -3157,9 +3198,9 @@ msgstr ""
 
 #: includes/statement.php:361
 msgid ""
-"The website partially meets WCAG 2.2 level AA, the standard that the European"
-" accessibility requirements (EN 301 549) refer to. The parts that do not meet"
-" it yet are listed below."
+"The website partially meets WCAG 2.2 level AA, the standard that the "
+"European accessibility requirements (EN 301 549) refer to. The parts that do "
+"not meet it yet are listed below."
 msgstr ""
 
 #: includes/statement.php:372
@@ -3259,11 +3300,7 @@ msgstr ""
 
 #. Description of the plugin
 #: lynbro-accessibility-checker.php
-msgid ""
-"Scan your whole site against the WCAG 2.2 AA criteria software can test, see "
-"each problem found with the element that causes it and how to fix it, and "
-"switch on the fixes that can be made safely. No overlay, no account, no page "
-"limit."
+msgid "Scan your whole site against the WCAG 2.2 AA criteria software can test, see each problem found with the element that causes it and how to fix it, and switch on the fixes that can be made safely. No overlay, no account, no page limit."
 msgstr ""
 
 #. Author of the plugin
