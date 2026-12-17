@@ -4,7 +4,7 @@ Tags: accessibility, wcag, a11y, eaa, accessibility checker
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.2.4
+Stable tag: 0.2.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -317,6 +317,11 @@ screen makes.
   [Privacy Policy](https://wordpress.org/about/privacy/)
 
 == Changelog ==
+
+= 0.2.5 =
+* Better Ukrainian translation: every string was checked a second time by a native-language review against the WordPress.org glossary for the language — Russian loan-words and literal phrasing replaced, plural forms checked, the same terms used throughout.
+* On a phone, wide lists in the plugin screens show each row as a card with labels, so nothing hides past the edge of the screen.
+* Fixes screen: the skip-link setting no longer makes the page wider than a phone screen.
 
 = 0.2.4 =
 * Content fixes no longer break inline scripts. With "Say when a link opens a new window" (or another content fix) on, a post holding an inline script with HTML in a JavaScript string reached visitors with the script cut short and the rest of the post missing. Script and style blocks now pass through untouched.
